@@ -42712,8 +42712,9 @@ var Title = {
     ui2.handle.z = 100;
     const words2 = (t, x, y, style) => game.text(t, x, y, { z: 200, color: "#2a1c24", ...style });
     const big = { color: "#fff3d6", stroke: { color: "#1c1420", width: 3 }, shadow: { color: "#000000aa", x: 4, y: 4 } };
-    words2("PHILOSOPHER LIMBO", W / 2, 170, { size: 72, font: "serif-bold", ...big });
+    words2("PHILOSOPHY ROYALE", W / 2, 170, { size: 72, font: "serif-bold", ...big });
     words2("Your name", W / 2, 340, { size: 24, font: "serif-bold", ...big });
+    words2("Created by Matt Wetzel and Hersh Sangani", W - 24, H - 26, { size: 18, font: "sans-bold", align: "right", ...big });
     const typed = words2("", W / 2, BOX.y + BOX.h / 2, { size: 30, font: "sans-bold" });
     const go = words2("START", W / 2, START.y + START.h / 2, { size: 30, font: "serif-bold" });
     words2("Type to change it \xB7 Enter to start", W / 2, 604, { size: 18, font: "sans-bold", ...big });
