@@ -42738,7 +42738,7 @@ var Title = {
       texts.splice(0).forEach((t) => t.destroy());
       typed = null;
       words2("PHILOSOPHY ROYALE", W / 2, 170, { size: 72, font: "serif-bold", ...big });
-      words2("Created by Matt Wetzel and Hersh Sangani", W - 24, H - 26, { size: 18, font: "sans-bold", align: "right", ...big });
+      words2("Created by Hersh Sangani and Matt Wetzel", W - 24, H - 26, { size: 18, font: "sans-bold", align: "right", ...big });
       if (mode === "saved") {
         middle(CONTINUE, `Continue as ${run.name}`);
         middle(NEW, "Start new game", 26);
