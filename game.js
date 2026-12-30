@@ -38695,7 +38695,7 @@ var ROOMS = [
   room(3, "IV \xB7 The Twentieth Century", "plank", "#8c2f3b")
 ];
 var RUGS = ROOMS.map((r) => ({ x: ARCH_X - 80, y: r.y + 130, w: 160, h: r.h - 190, color: r.carpet }));
-var SPAWN = { x: ARCH_X, y: WORLD_H - 160 };
+var SPAWN = { x: ARCH_X, y: WORLD_H - 540 };
 
 // game/art/library.ts
 var INK = "#1c1420";
@@ -41452,10 +41452,10 @@ function pose(i) {
   const k = i - IDLE, s = deterministicMath.sin(k / WALK * deterministicMath.PI * 2);
   return { bob: k % 3 === 1 ? -1 : 0, a: deterministicMath.round(s * 3), b: -deterministicMath.round(s * 3) };
 }
-function student(p, dir, at) {
+function student(p, dir, at, girl = false) {
   const y = at.bob;
   const hair = "#5a3624", hairLit = "#7d5032", skin = "#f0bf98", skinDark = "#d19a76";
-  const knit = "#d99a2b", knitLit = "#f0b946", knitDark = "#a86f1f", jeans = "#3b4a73", jeansDark = "#2b365a", shoe = "#e8e2d4", sole = "#a83a3a", bag = "#7a4a2c", bagDark = "#56321f";
+  const knit = "#d99a2b", knitLit = "#f0b946", knitDark = "#a86f1f", jeans = "#3b4a73", jeansDark = "#2b365a", shoe = "#e8e2d4", sole = "#a83a3a", tie = "#c94b3a", bag = "#7a4a2c", bagDark = "#56321f";
   if (dir === "side") {
     for (const [swing, c] of [[at.b, jeansDark], [at.a, jeans]]) {
       p.poly([14, 34 + y, 20, 34 + y, 20 + swing, 44, 15 + swing, 44], c);
@@ -41478,6 +41478,11 @@ function student(p, dir, at) {
     p.oval(14, 5 + y, 5, 3, hairLit);
     p.rect(22, 6 + y, 4, 4, hair);
     p.rect(10, 2 + y, 3, 2, hair);
+    if (girl) {
+      p.rect(8, 8 + y, 6, 17, hair);
+      p.oval(8, 24 + y, 4, 5, hair);
+      p.rect(9, 9 + y, 5, 2, tie);
+    }
     p.rect(20, 12 + y, 6, 1, INK2);
     p.rect(20, 16 + y, 6, 1, INK2);
     p.rect(20, 12 + y, 1, 5, INK2);
@@ -41514,6 +41519,11 @@ function student(p, dir, at) {
     p.rect(16, 27 + y, 3, 3, "#e3b04b");
     p.line(11, 23 + y, 9, 21 + y, bagDark, 2);
     p.line(22, 23 + y, 24, 21 + y, bagDark, 2);
+    if (girl) {
+      p.oval(17, 20 + y, 5, 8, hair);
+      p.oval(15, 17 + y, 2, 4, hairLit);
+      p.rect(13, 12 + y, 9, 3, tie);
+    }
   } else {
     p.oval(17, 8 + y, 10, 6.5, hair);
     p.rect(7, 8 + y, 3, 9, hair);
@@ -41533,6 +41543,13 @@ function student(p, dir, at) {
     p.rect(16, 14 + y, 3, 1, INK2);
     p.rect(15, 20 + y, 5, 1, "#a0604c");
     p.rect(16, 18 + y, 2, 1, skinDark);
+    if (girl) {
+      p.rect(5, 9 + y, 5, 18, hair);
+      p.rect(24, 9 + y, 5, 18, hair);
+      p.oval(8, 26 + y, 3, 3, hair);
+      p.oval(26, 26 + y, 3, 3, hair);
+      p.rect(8, 6 + y, 18, 2, tie);
+    }
     p.line(10, 22 + y, 23, 33 + y, bagDark, 2);
     p.rect(22, 31 + y, 6, 7, bag);
     p.rect(22, 31 + y, 6, 2, bagDark);
@@ -41761,7 +41778,8 @@ function thinker(look) {
 }
 function paintPeople() {
   const everyone2 = [
-    ["student", student],
+    ["student", (p, dir, at) => student(p, dir, at)],
+    ["student-girl", (p, dir, at) => student(p, dir, at, true)],
     ["aristotle", aristotle],
     ...PHILOSOPHERS.filter((who) => who.look).map((who) => [who.id, thinker(who.look)])
   ];
@@ -41833,8 +41851,11 @@ function paintArt() {
 // game/run.ts
 var DEFAULT_NAME = "Grad Student";
 var NAME_MAX = 16;
+var playerArt = () => run.girl ? "student-girl" : "student";
 var run = {
   name: DEFAULT_NAME,
+  /** Which grad student you are. */
+  girl: false,
   /** Whether the title offers to continue. */
   saved: false,
   x: SPAWN.x,
@@ -41852,12 +41873,13 @@ var run = {
   look: () => null
 };
 function keepProgress() {
-  const { name, beaten, x, y } = run;
-  game.save.write("progress", { name, beaten, x, y });
+  const { name, girl, beaten, x, y } = run;
+  game.save.write("progress", { name, girl, beaten, x, y });
 }
 function loadProgress() {
   const p = game.save.read("progress", {});
   if (typeof p.name === "string" && p.name) run.name = p.name.slice(0, NAME_MAX);
+  run.girl = p.girl === true;
   if (Array.isArray(p.beaten)) run.beaten = p.beaten.filter((id2) => typeof id2 === "string");
   const { x = NaN, y = NaN } = p;
   if (x > 0 && x < WORLD_W && y > 0 && y < WORLD_H) {
@@ -41869,6 +41891,7 @@ function loadProgress() {
 function startOver() {
   game.save.remove("progress");
   run.name = DEFAULT_NAME;
+  run.girl = false;
   run.note = "";
   run.beaten = [];
   run.x = SPAWN.x;
@@ -41988,7 +42011,7 @@ var Battle = {
     const foeDais = game.spawn({ id: "foe-dais", texture: "dais", layer: "hud", x: W + 300, y: there.dais, z: 10 });
     const myDais = game.spawn({ id: "my-dais", texture: "dais", layer: "hud", x: -300, y: here.dais, z: 10, scale: 1.25 });
     const them = game.spawn({ id: "them", texture: `portrait-${foe.id}`, layer: "hud", x: W + 300, y: there.y, z: 20, scale: THEIR_SCALE });
-    const me = game.spawn({ id: "me", texture: "portrait-student", layer: "hud", x: -300, y: here.y, z: 30, scale: MY_SCALE });
+    const me = game.spawn({ id: "me", texture: `portrait-${playerArt()}`, layer: "hud", x: -300, y: here.y, z: 30, scale: MY_SCALE });
     const ease2 = { duration: 0.9, ease: "easeOutBack" };
     game.tween.to(them, { x: there.x }, ease2);
     game.tween.to(foeDais, { x: there.x }, ease2);
@@ -42402,27 +42425,29 @@ function buildLibrary() {
   addSolid(WORLD_W - 20, WORLD_H, 40, WORLD_H);
   game.spawn({ id: "front-wall", layer: "world", x: WORLD_W / 2, y: WORLD_H - 20, width: WORLD_W, height: 40, tint: "#2c1a15" });
   addSolid(WORLD_W / 2, WORLD_H, WORLD_W, 40);
-  stand("door", SPAWN.x, WORLD_H - 2);
+  stand("door", ARCH_X, WORLD_H - 2);
   for (const [step, room2] of ROOMS.entries()) {
     if (step === ROOMS.length - 1) break;
-    const wallY = room2.y, next = ROOMS[step + 1];
+    const wallY = room2.y;
     let from = 40;
     for (const gap of [ARCH_X - ARCH_W / 2, WORLD_W - 40]) {
       const length2 = gap - from;
       const count = deterministicMath.ceil(length2 / 64);
       for (let i = 0; i < count; i++) {
-        const piece = length2 / count, x2 = from + piece * (i + 0.5);
-        const s = game.spawn({ id: "mid-wall", texture: "mid-wall", layer: "world", x: x2, y: wallY - MID_H / 2, width: piece + 0.5, height: MID_H });
+        const piece = length2 / count, x = from + piece * (i + 0.5);
+        const s = game.spawn({ id: "mid-wall", texture: "mid-wall", layer: "world", x, y: wallY - MID_H / 2, width: piece + 0.5, height: MID_H });
         s.z = 0;
-        lib.covers.push({ sprite: s, x: x2, baseY: wallY, halfW: piece / 2 + 20, height: MID_H });
+        lib.covers.push({ sprite: s, x, baseY: wallY, halfW: piece / 2 + 20, height: MID_H });
       }
       addSolid(from + length2 / 2, wallY, length2, 30);
       from = gap + ARCH_W;
     }
     for (const side of [-1, 1]) stand("pillar", ARCH_X + side * (ARCH_W / 2 + 14), wallY + 8, [40, 30]);
-    const x = ARCH_X - 300, y = wallY - MID_H / 2;
-    game.spawn({ id: "plaque", layer: "world", x, y, width: next.name.length * 10 + 36, height: 30, tint: "#1c1420", z: 2e3 });
-    game.text(next.name, x, y, { size: 18, font: "serif-bold", color: "#f7d67a", layer: "fx", z: 195e3 });
+  }
+  for (const room2 of ROOMS) {
+    const x = room2.y > BACK ? ARCH_X - 300 : ARCH_X + 260, y = room2.y - MID_H / 2;
+    game.spawn({ id: "plaque", layer: "world", x, y, width: room2.name.length * 10 + 36, height: 30, tint: "#1c1420", z: 2e3 });
+    game.text(room2.name, x, y, { size: 18, font: "serif-bold", color: "#f7d67a", layer: "fx", z: 195e3 });
   }
   const [ancients, moderns, nineteenth, twentieth] = ROOMS.map((r) => r.y);
   const candles = (x, y) => {
@@ -42538,7 +42563,7 @@ var Library = {
         f.flip = false;
       }
     };
-    const me = figure("student", run.x, run.y);
+    const me = figure(playerArt(), run.x, run.y);
     me.dir = run.x === SPAWN.x && run.y === SPAWN.y ? "up" : "down";
     const thinkers = PHILOSOPHERS.map((who) => ({ who, f: figure(who.id, who.x, who.y), goal: who.x + who.pace, wait: 2 }));
     game.rig.deadzone = 10;
@@ -42751,8 +42776,9 @@ var Library = {
 };
 
 // game/scenes/Title.ts
-var BOX = { x: 390, y: 376, w: 500, h: 72 };
-var START = { x: 500, y: 490, w: 280, h: 76 };
+var BOX = { x: 390, y: 296, w: 500, h: 68 };
+var PICK = [{ x: 450, y: 388, w: 180, h: 136, girl: false, label: "M" }, { x: 650, y: 388, w: 180, h: 136, girl: true, label: "F" }];
+var START = { x: 500, y: 548, w: 280, h: 68 };
 var CONTINUE = { x: 390, y: 356, w: 500, h: 80 };
 var NEW = { x: 440, y: 476, w: 400, h: 68 };
 var WARNING = { x: 300, y: 250, w: 680, h: 300 };
@@ -42774,6 +42800,7 @@ var Title = {
     const big = { color: "#fff3d6", stroke: { color: "#1c1420", width: 3 }, shadow: { color: "#000000aa", x: 4, y: 4 } };
     const middle = (a, t, size = 30) => words2(t, a.x + a.w / 2, a.y + a.h / 2, { size, font: "serif-bold" });
     let mode = run.saved ? "saved" : "name";
+    let figures = [];
     let typed = null;
     let name = run.name;
     let fresh = true;
@@ -42783,6 +42810,7 @@ var Title = {
       mode = next;
       texts.splice(0).forEach((t) => t.destroy());
       typed = hint = null;
+      figures.splice(0).forEach((f) => f.destroy());
       words2("PHILOSOPHY ROYALE", W / 2, 170, { size: 72, font: "serif-bold", ...big });
       words2("Created by Hersh Sangani and Matt Wetzel", W - 24, H - 26, { size: 18, font: "sans-bold", align: "right", ...big });
       if (mode === "saved") {
@@ -42795,10 +42823,12 @@ var Title = {
         middle(ERASE, "Yes, erase it", 26);
         middle(CANCEL, "Cancel", 26);
       } else {
-        words2("Your name", W / 2, 340, { size: 24, font: "serif-bold", ...big });
+        words2("Your name", W / 2, 262, { size: 24, font: "serif-bold", ...big });
         typed = words2("", W / 2, BOX.y + BOX.h / 2, { size: 30, font: "sans-bold" });
         middle(START, "START");
-        hint = words2("Type to change it \xB7 Enter to start", W / 2, 604, { size: 18, font: "sans-bold", ...big });
+        figures = PICK.map((a) => game.spawn({ id: "pick", texture: a.girl ? "student-girl" : "student", layer: "hud", x: a.x + a.w / 2, y: a.y + 54, z: 150 }));
+        PICK.forEach((a) => words2(a.label, a.x + a.w / 2, a.y + a.h - 25, { size: 20, font: "serif-bold" }));
+        hint = words2("Type your name \xB7 \u2190 \u2192 to choose \xB7 Enter to start", W / 2, 648, { size: 18, font: "sans-bold", ...big });
       }
     };
     show3(mode);
@@ -42808,7 +42838,7 @@ var Title = {
       game.sound.play("pick");
       game.scenes.go("library");
     };
-    run.look = () => ({ name, title: mode });
+    run.look = () => ({ name, girl: run.girl, title: mode });
     game.step("title", (dt) => {
       clock += dt;
       if (touching() && hint) hint.text = "Tap START to begin";
@@ -42830,6 +42860,7 @@ var Title = {
           button(ctx, CANCEL);
         } else {
           panel(ctx, BOX.x, BOX.y, BOX.w, BOX.h, "#fffaf0");
+          for (const a of PICK) panel(ctx, a.x, a.y, a.w, a.h, a.girl === run.girl ? "#ffe08a" : "#f6efdc", a.girl === run.girl ? "#c94b3a" : "#c99a4b");
           button(ctx, START);
         }
       });
@@ -42864,6 +42895,18 @@ var Title = {
           fresh = false;
         }
         if (clicked(BOX)) fresh = false;
+        for (const a of PICK) if (clicked(a) && run.girl !== a.girl) {
+          run.girl = a.girl;
+          game.sound.play("move");
+        }
+        if (game.input.keyPressed("ArrowLeft") && run.girl) {
+          run.girl = false;
+          game.sound.play("move");
+        }
+        if (game.input.keyPressed("ArrowRight") && !run.girl) {
+          run.girl = true;
+          game.sound.play("move");
+        }
         if (typed) typed.text = name + (clock % 1 < 0.5 ? "|" : " ");
         if (enter || clicked(START)) {
           run.name = name.trim() || DEFAULT_NAME;
@@ -42907,6 +42950,7 @@ game.scenes.register(Library);
 game.scenes.register(Battle);
 await game.assets.load([
   { kind: "image", key: "portrait-student", url: "portraits/student.webp" },
+  { kind: "image", key: "portrait-student-girl", url: "portraits/student-girl.webp" },
   ...PORTRAIT_IDS.map((id2) => ({ kind: "image", key: `portrait-${id2}`, url: `portraits/${id2}.webp` }))
 ]);
 await game.start();
