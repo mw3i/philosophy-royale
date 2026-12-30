@@ -39143,21 +39143,21 @@ var SOCRATES = {
       "I know only that I know nothing. Surely you cannot claim to know more than that?",
       "I know I'm standing here talking to you. Not knowing everything isn't knowing nothing.",
       "Hm. A modest claim, and therefore a dangerous one. You have left me little to pull on.",
-      "Then you do know one thing, so you don't know nothing.",
-      "A fine quibble. I know my ignorance. Is that the same as knowing what justice is?",
-      "I know loads of things. I have a master's degree.",
-      "Splendid! Then tell me what knowledge is. No? We have all evening.",
+      "Some things I know from experience, like that fire burns, so your profession of ignorance is put on.",
+      "You accuse my manner and leave the claim. And I spoke of fine and good things, not ovens.",
+      "Nobody can be certain of anything, so you're right, and I know exactly as little as you do.",
+      "Then how are you certain that nobody can be? You overshot me.",
       "Cool, me neither. Great talk.",
       "Ignorance that does not trouble itself is the only shameful kind."
     ],
     [
       "No one does wrong willingly. Whoever does evil simply does not know what is good.",
-      "I know exercise is good and I skip it anyway. Knowing and doing can come apart.",
+      "I know exercise is good for me and I still skip it. So knowing and doing can come apart.",
       "You knew, and did otherwise? Either your knowledge is feeble or my theory is. Alas.",
-      "Some people are just born bad.",
-      "Born so? Then they are not willing it either. You have helped me.",
-      "Criminals know it's illegal, so they know it's bad.",
-      "Is the legal the same as the good? My own trial suggests otherwise.",
+      "Wrongdoers do know better; they just care more about themselves than about what is good.",
+      "Then they take their own advantage to be the greater good. You have walked into my house.",
+      "People do wrong from strong desire, so the answer is to remove desire, not to teach anyone.",
+      "A man without desire will not even seek the good. And why does desire persuade him?",
       "I do wrong willingly all the time and it's great.",
       "Great? Then you call it good, and do it thinking so. Thank you for the example."
     ],
@@ -39165,10 +39165,10 @@ var SOCRATES = {
       "The unexamined life is not worth living for a human being.",
       "Plenty of people who never do philosophy live lives full of love and worth.",
       "A grandmother who loves well and never asks why... You would call her life worthless? I flinch.",
-      "Examining too much makes you miserable.",
-      "Is pleasantness then the measure of worth? A happy oyster would outrank us all.",
-      "I examine my life constantly, mostly at 3am.",
-      "Fretting is not examining. You go round; you do not go down.",
+      "Examination matters, but only to philosophers. Other people are suited to other kinds of good life.",
+      "I said for a human being. Is a cobbler not one? You shrink the claim to escape it.",
+      "A life has worth because the one living it values it, and no examination can add to that.",
+      "And if he values what ruins him? Valuing is the very thing I would examine.",
       "Living isn't worth anything either way.",
       "Then why did you eat breakfast? Come, you do not believe yourself."
     ],
@@ -39176,10 +39176,10 @@ var SOCRATES = {
       "To learn what courage is, we must first have its definition. Without it, how could you call anyone brave?",
       "We spot brave acts long before we can define them. Examples can come first.",
       "Children recognise a friend before they define friendship... My method had the order backward?",
-      "Courage is standing firm in battle.",
-      "And the general who wisely retreats? Laches tried that one.",
-      "Look it up in a dictionary.",
-      "Who wrote this dictionary, and may I question him?",
+      "We could define courage as facing danger despite fear, and then judge each case against that.",
+      "So the fool who faces a flood out of showing off is brave? Your definition needs a second visit.",
+      "Definitions are impossible, so words like courage mean only what each speaker wants them to mean.",
+      "Then we cannot even disagree about it. Yet here we are, disagreeing.",
       "Courage is emailing my supervisor.",
       "That is heroic, but it is an instance, and not a flattering definition."
     ],
@@ -39187,21 +39187,21 @@ var SOCRATES = {
       "Is something pious because the gods love it, or do the gods love it because it is pious? You must choose.",
       "The second. So goodness doesn't depend on the gods, and reason can study it without them.",
       "You took the horn and walked off with my dinner guest! Euthyphro never managed that.",
-      "Both at once.",
-      "Then each explains the other, and we have gone in a circle. Again, please.",
-      "Whatever the gods love. Obviously.",
-      "So if they loved betrayal, betrayal would be pious? Think!",
+      "The gods love it because it is pious, but we still need the gods to tell us which things those are.",
+      "A fair messenger, perhaps. But you have told me who reports piety, not what it is.",
+      "They love it, and their love makes it pious, since a god's will is the only standard there could be.",
+      "Then had they loved perjury, it would be holy. Do you accept the bill?",
       "I don't believe in gods, so the question is nonsense.",
       "Swap the gods for your society's approval. The question bites just as hard."
     ],
     [
       "Writing weakens memory. A book cannot answer questions; it only repeats itself.",
-      "Readers argue with books for centuries, and what you said survives only because Plato wrote it.",
+      "Readers argue with books for centuries, and your words survive only because Plato wrote them.",
       "That boy wrote it DOWN? All of it? Even the part about the rooster?",
-      "But I remember things fine.",
-      "What did you read last Tuesday? As I thought.",
-      "Books are good because libraries are pretty.",
-      "So are peacocks. I do not take instruction from them.",
+      "Writing helps memory, because anything written down can be reread exactly as the author meant it.",
+      "Reread exactly, but as he meant it? Ask the page. It is very quiet.",
+      "Speech is no better, since a speaker can also repeat himself and dodge every question put to him.",
+      "He can dodge, and you can catch him. You may chase a man. Chase a scroll.",
       "Nobody reads anyway.",
       "Then we agree the books are silent, for different reasons."
     ],
@@ -39209,10 +39209,10 @@ var SOCRATES = {
       "The wise should rule. We would not choose a ship's captain by lottery or by vote, would we?",
       "A captain's goal is agreed. In a city the goal itself is disputed, so the ruled need a say.",
       "The passengers choose the harbour... Then steering is a craft, but choosing where is not.",
-      "Voting is good because majorities are always right.",
-      "A majority voted to kill me. Care to revise?",
-      "Fine, but who picks the wise?",
-      "A good question, but a question is not yet a refutation. I ask those for a living.",
+      "The wise should rule, but since everyone is a little wise, everyone should have an equal say.",
+      "Everyone is a little medical. Shall we all cut you open together?",
+      "Experts in war and building are fine, but there is no such thing as knowing what is good for a city.",
+      "No such knowledge at all? Then voting finds nothing either. You have sunk the whole ship.",
       "I should rule. I'm very wise.",
       "Your wisdom is remarkable, chiefly for being invisible."
     ],
@@ -39220,10 +39220,10 @@ var SOCRATES = {
       "A good man cannot be harmed, for no one can make his soul worse.",
       "Torture and isolation can break a good person's mind and character. The soul isn't armoured.",
       "I drank calmly and assumed all could. Perhaps I was lucky in my constitution.",
-      "He can be harmed. You were executed.",
-      "My body was. You have missed which part of me I meant.",
-      "Souls don't exist.",
-      "Then say 'character' and the question stands. You have only changed the word.",
+      "He can't be harmed because goodness is rewarded after death, which makes up for anything done now.",
+      "Repaid is not the same as unharmed. And you assume what I only hoped.",
+      "Harm is whatever hurts, so a good man is harmed like any other, and there's nothing more to say.",
+      "A surgeon hurts. You have defined your way past the question of the soul.",
       "Good men don't exist either.",
       "Then no one is harmed and no one helped. You are dodging."
     ],
@@ -39231,10 +39231,10 @@ var SOCRATES = {
       "It is better to suffer injustice than to do it.",
       "If suffering it never matters, you give tyrants a free hand. Resisting can be a duty.",
       "I spoke of choosing between two, and you ask why we must only choose. Fair.",
-      "Doing it is better if you don't get caught.",
-      "Gyges and his ring again. The unpunished tyrant is the sickest of all.",
-      "Both are equally bad.",
-      "Equal? Would you rather be robbed, or be the robber? Consider slowly.",
+      "Suffering injustice is better only if the gods are watching and will pay you back for it later.",
+      "Then virtue is a loan at interest. I claim it is better even unseen.",
+      "It can't be better to suffer, since a person who never fights back teaches others to be unjust.",
+      "Refusing to do injustice is not refusing to resist it. You have merged two things.",
       "I prefer neither, thanks.",
       "Who asked what you prefer? The dilemma is not a menu."
     ],
@@ -39242,21 +39242,21 @@ var SOCRATES = {
       "All learning is recollection. The soul knew everything before birth, and questions only remind it.",
       "Your questions smuggle in the answers. The slave boy followed your leading, not his memory.",
       "I did draw the diagonal myself... One might say I did rather a lot of the remembering.",
-      "I definitely don't remember calculus.",
-      "You have merely not yet been questioned long enough.",
-      "We learn everything from experience, full stop.",
-      "And where did you experience perfect equality? Do not say 'full stop' to me.",
+      "Learning is recollection, because otherwise no one could ever know an answer on finding it.",
+      "Just so! You argue my side. I expected a fight.",
+      "We learn by being told things by people who know, as children learn their letters from teachers.",
+      "And the first teacher? Also, a parrot is told things. Has it learned?",
       "I remember being a Roman once.",
       "Rome is a village. You were a very dull villager."
     ],
     [
       "My inner voice only ever warns me off. It did not stop me going to my trial, so death is no evil.",
-      "Silence isn't a guarantee. A voice that says nothing tells you nothing either way.",
+      "Silence is no guarantee. A voice that says nothing tells you nothing either way about death.",
       "I took quiet for consent. My landlord does the same, and I have always objected.",
-      "Voices aren't real.",
-      "It was real enough to keep me out of politics. Argue with what it says.",
-      "Death is bad because it's scary.",
-      "To fear it is to claim to know it. Who is the wise one now?",
+      "The voice never warned you, but that only shows it was not paying attention to your trial.",
+      "A divine sign that dozes? It stopped me in mid-sentence often enough.",
+      "Death is no evil because no one has ever come back to complain about how it went for them.",
+      "Silence from the dead fits bliss, misery and nothing equally well. It proves none.",
       "Maybe it was on mute.",
       "Divine signs do not have settings."
     ],
@@ -39264,10 +39264,10 @@ var SOCRATES = {
       "If you cannot give an account of what you believe, then you do not really believe it wisely. So why hold it at all?",
       "We must act before every account is finished. Held loosely and revised, a belief is fine.",
       "Loosely held... that is nearly what I do, and I never noticed I was holding anything.",
-      "Because I feel strongly.",
-      "So did the men who voted against me.",
-      "My professor said so.",
-      "Excellent! Bring me the professor.",
+      "If you can't give an account, you should suspend judgement entirely and hold no beliefs at all.",
+      "Then do not believe that you should. Sit down quietly, and do not believe in chairs.",
+      "Beliefs that have served us well need no account; their usefulness is justification enough.",
+      "Useful to whom, toward what end, and how do you know? That is three accounts you owe.",
       "You can't give an account either, so there.",
       "I have said so from the start. That is rather the point of me."
     ]
@@ -39293,10 +39293,10 @@ var PLATO = {
       "The things you see are only copies. The truly real are the Forms, eternal and unchanging.",
       "You give no account of how a copy relates to its Form that doesn't just restate the puzzle.",
       "Participation... imitation... I confess I have used both words and explained neither.",
-      "I can't see any Forms, so they don't exist.",
-      "You cannot see the number seven either. Look up from your nose.",
-      "Science only studies physical things.",
-      "Science studies laws that no one has ever tripped over.",
+      "Forms explain sameness, but we can't perceive them, so we could never come to know anything about them.",
+      "I say we grasp them by reason, not sense. You assume the only road is the eye.",
+      "There are no Forms; things are alike simply because we have agreed to call them by the same name.",
+      "Were two sticks unequal until we agreed? Your agreement had to notice something.",
       "The cave sounds cozy, actually.",
       "So say all the prisoners. It is rather the problem."
     ],
@@ -39304,10 +39304,10 @@ var PLATO = {
       "Every large thing is large by sharing in the Form of Largeness.",
       "Then Largeness and large things need another Largeness to share, and so on forever.",
       "The Third Man. I raised it against myself in the Parmenides and hoped no one would press.",
-      "Large things are just large.",
-      "'Just' is where you stopped thinking. What makes them all one thing?",
-      "Largeness is relative, so it's fake.",
-      "Relative in the copies, yes. That is why the Form is not.",
+      "Largeness is itself perfectly large, so it needs nothing further, and the chain stops right there.",
+      "A perfectly large Largeness sits beside large things as one more large thing. Now group them.",
+      "Largeness is a relation between things, so a lone large object could not be large at all.",
+      "An interesting thing about relations. You have not touched the regress I fear.",
       "My thesis is large and participates in nothing.",
       "It participates abundantly in Delay."
     ],
@@ -39315,10 +39315,10 @@ var PLATO = {
       "Knowledge is of what never changes. About the changing world there can only be opinion.",
       "Medicine tracks changing bodies and still predicts and cures. That is knowledge.",
       "A doctor who knows the fever will break... I would be ungrateful to call that guessing.",
-      "Everything changes, so nobody knows anything.",
-      "Then you do not know that everything changes. Heraclitus would wince.",
-      "Opinions are just as good as knowledge.",
-      "Is that your opinion? Then I may disregard it.",
+      "Opinion can be true, and a true opinion that guides action well is every bit as good as knowledge.",
+      "As good on the road to Larissa, until it wanders off. It is not tied down.",
+      "Knowledge needs certainty, and nothing is certain, so there is only opinion about anything at all.",
+      "You grant my premise and throw away the unchanging. And are you certain of this?",
       "I know my coffee changes temperature.",
       "You believe it. And you let it, which is worse."
     ],
@@ -39326,10 +39326,10 @@ var PLATO = {
       "Justice in the city is each class doing its own work and not meddling in another's.",
       "That would call a frozen caste system just, so long as everyone stays in their lane.",
       "I did permit moving between classes... rarely. Very rarely. Point taken.",
-      "Justice is giving people what they're owed.",
-      "Cephalus said so, and I returned a madman his sword. Next.",
-      "Justice is whatever the strong say it is.",
-      "Thrasymachus! I spent a whole book on you.",
+      "Each doing their own work is efficient, but efficiency makes a city rich, not just.",
+      "Then say what justice is and why it differs. You have only said what it is not.",
+      "Justice is whatever the city's own laws require, so a city can't be unjust by following them.",
+      "Then no law can be criticised, including the one that condemns a good man.",
       "Meddling is fun, so your city is boring.",
       "It is meant to be healthy. Fevered cities are very entertaining."
     ],
@@ -39337,10 +39337,10 @@ var PLATO = {
       "Philosophers must be kings, for only they have seen the Good.",
       "Nobody can check who has seen it, so your kings answer to no one.",
       "Who tests the examiner... I went to Syracuse to try it. We need not discuss Syracuse.",
-      "Kings are bad because crowns are uncomfortable.",
-      "They are not to enjoy it. That is in the design.",
-      "Philosophers can't even run a meeting.",
-      "Meetings are a shadow of governance. Still, I take the jab.",
+      "Philosophers would make poor kings, since anyone who loves wisdom would much rather be studying.",
+      "That is why they must be compelled. Reluctant rulers are the only safe ones.",
+      "Kings who see the Good would be fine, but seeing it is impossible, because goodness is pure taste.",
+      "Is it pure taste that your view is true? You have helped yourself to a great deal.",
       "I accept the job.",
       "You have volunteered, which disqualifies you at once."
     ],
@@ -39348,10 +39348,10 @@ var PLATO = {
       "Poets should be banished. They copy copies and inflame the passions.",
       "Your dialogues are dramas with characters and myths. You teach by the very art you exile.",
       "That is... exposition. Exposition with a very vivid charioteer. Oh dear.",
-      "Poetry is nice, though.",
-      "So are sweets, and I would not have a confectioner raise the young.",
-      "Poets have to eat too.",
-      "They may eat elsewhere. With garlands.",
+      "Poetry is only fiction, and everyone knows it's fiction, so it can't affect how anyone behaves.",
+      "Then why do grown men weep in the theatre at a man who never lived?",
+      "Poets should stay, because they are inspired by the gods and so know the truth better than we do.",
+      "Inspired, yes, which is to say out of their minds, and unable to explain a line.",
       "Roses are red, violets are blue.",
       "Guards! Escort this one to the border."
     ],
@@ -39359,21 +39359,21 @@ var PLATO = {
       "The soul has three parts: reason, spirit and appetite. In the just person, reason rules.",
       "If each part wants and decides, you've put three little people inside one. That explains nothing.",
       "And does the charioteer have a charioteer? I would prefer you had not asked.",
-      "There's only one part and it's appetite.",
-      "Then what is it in you that resists a second cake?",
-      "Brain scans show more than three regions.",
-      "Count the stones of a house as you like; I asked about its rooms.",
+      "The soul is one thing, so when we seem torn we are only changing our minds very quickly in turn.",
+      "The thirsty man who refuses to drink does both at once. Quickness will not save you.",
+      "Reason shouldn't rule, because reason without appetite would never want anything or get anything done.",
+      "Reason has its own desire, for truth. And ruling is not the same as removing.",
       "My reason resigned last semester.",
       "Then appetite governs, and I see it keeps poor office hours."
     ],
     [
       "Women of the guardian class should rule alongside men. In return, guardians have no families of their own.",
-      "Take away particular families and you don't spread love to all. You thin it for everyone.",
+      "Abolishing particular families doesn't spread love to everyone. It only thins it out for all.",
       "My own student said the same: watery affection. Must you both be right?",
-      "Women can't rule.",
-      "I argued the opposite in 375 BC. Do catch up.",
-      "Families are annoying anyway.",
-      "Spoken after a holiday, I think. It is not an argument.",
+      "Guardians should keep families, because people only work hard for what belongs to them alone.",
+      "You defend the family with selfishness, the very disease I am treating.",
+      "Women are on average weaker, so although some might rule, the class as a whole should not.",
+      "I granted the average and asked about the one before you. An average guards nothing.",
       "Can I keep my cat?",
       "The cat will be held in common."
     ],
@@ -39381,10 +39381,10 @@ var PLATO = {
       "Learning is remembering what the soul saw before it was born.",
       "A mind built to reason can work out geometry afresh. No earlier life is needed.",
       "An inborn power instead of an inborn memory... cheaper, and no transport of souls.",
-      "I don't remember being born.",
-      "Precisely. You have forgotten much.",
-      "Babies know nothing at all.",
-      "Then how do they ever begin? You owe me an answer.",
+      "We learn geometry from diagrams we see, so it all comes from the senses and from nowhere else.",
+      "Your diagram's lines have width. A line has none. Where did you see one?",
+      "The slave boy just guessed until he hit upon the answer, which is how all discovery really goes.",
+      "A guesser cannot say why. By the end the boy could see why.",
       "I remember everything, I'm very gifted.",
       "Remember the diagonal of a unit square, then. I am waiting."
     ],
@@ -39392,10 +39392,10 @@ var PLATO = {
       "Calculate as we may, the tyrant is the most wretched of men: exactly 729 times less happy than the king.",
       "Happiness has no unit. Your arithmetic dresses up a judgement you already made.",
       "It was a very handsome number... Nine cubed. I will miss it.",
-      "I make it 728.",
-      "Show your working. No? Sit down.",
-      "Tyrants have great parties.",
-      "And cannot attend them without tasting for poison.",
+      "The tyrant is wretched, but only because someone will eventually overthrow and punish him.",
+      "And the tyrant never caught? My claim is that he is wretched in his chair.",
+      "Tyrants are the happiest, since happiness is getting what you want and no one gets more of it.",
+      "Does he get what he wants, or only what seems good? A leaky jar is very busy.",
       "Math is for Pythagoreans.",
       "It is for anyone who would enter my school. It says so on the door."
     ],
@@ -39403,10 +39403,10 @@ var PLATO = {
       "The noble lie, that citizens are born with gold, silver or bronze in them, is needed to keep the city united.",
       "A unity that needs people deceived isn't justice. Reasons they can accept would be.",
       "I who hunted sophists for deceiving... prescribed a deception. That one stings.",
-      "Lying is always wrong because it's mean.",
-      "The doctor deceives to heal. Why not the ruler? Argue it.",
-      "Metals can't be inside people.",
-      "You have some iron in you, I am told. But it was a story.",
+      "A lie is justified if it works, and this one would surely work on people who are raised with it.",
+      "You ask only whether it works. I had hoped you would ask works for what.",
+      "Unity is not worth wanting at all, since a city full of quarrels is a city full of new ideas.",
+      "Two cities at war inside one wall. Invent something while it burns.",
       "I'd like to be platinum.",
       "You are papyrus."
     ],
@@ -39414,10 +39414,10 @@ var PLATO = {
       "The Good is like the sun: it makes all else knowable and real, though it is beyond being itself.",
       "A comparison isn't an account. You've told us what the Good is like, never what it is.",
       "I said I could give only its offspring... and have been coasting on the loan ever since.",
-      "The sun is just a ball of gas.",
-      "A simile survives your astronomy.",
-      "Goodness is whatever I enjoy.",
-      "Then the Good is a pastry. We are done with you.",
+      "The sun comparison shows the Good is a physical source of energy that keeps the world going.",
+      "You took the picture for the thing. That is the one error it was drawn to prevent.",
+      "Something beyond being can't exist, so the Good is nothing, and your whole system rests on nothing.",
+      "Beyond being in dignity and power, I said. You argue from a pun on a word.",
       "Beyond being sounds expensive.",
       "It is free. That you cannot afford it is another matter."
     ]
@@ -39442,10 +39442,10 @@ var ARISTOTLE = {
       "All men by nature desire to know. You are a scholar. So you desire to know whatever I tell you. Agreed?",
       "Wanting to know isn't wanting to believe you. Knowing needs reasons, not just a teacher.",
       "Hm. You distinguish appetite for truth from appetite for authority. Plato would have liked you. Annoying.",
-      "Nobody can know anything, so the desire is pointless.",
-      "Do you KNOW that? Then you have refuted yourself before lunch.",
-      "Agreed. You're Aristotle, after all.",
-      "Appeal to authority! And to MY authority. Flattering, and fallacious.",
+      "A scholar does desire to know, so I should hear you out and accept whatever survives your own method.",
+      "Survives MY testing? Then I am judge of my own case. You give away more than you think.",
+      'I agree we desire to know, but some people plainly prefer comfortable lies, so your "all" is too strong.',
+      "They desire to know even while fleeing one truth. They use their eyes for pleasure, do they not?",
       "No. I mostly desire a nap and a stipend.",
       "Desires of the nutritive soul. Even a cabbage could keep up with you."
     ],
@@ -39453,10 +39453,10 @@ var ARISTOTLE = {
       "Every art and every action aims at some good. Therefore there is one single good at which all things aim.",
       "That doesn't follow. Each road leading somewhere doesn't mean all roads lead to one place.",
       "A quantifier, moved while I wasn't looking... I, who INVENTED logic. Continue.",
-      "Some actions aim at evil, so you're wrong.",
-      "Even the thief aims at what seems good to him. Book Three.",
-      "Good is just a word people made up.",
-      "So is 'horse', yet one kicked me. Words pick out things.",
+      "Arts do aim at goods, but people disagree about which goods matter most, so no one good can be highest.",
+      "Disagreement about the target does not show there is none. Physicians also quarrel.",
+      'Every art serves some good, and since "good" is one word, there must be one thing they all name.',
+      "Splendid! Though I myself say good is said in many ways. You agree too hard.",
       "The one good is obviously pizza.",
       "Pizza is pursued for the sake of fullness. It cannot be final. Also, what is it?"
     ],
@@ -39464,10 +39464,10 @@ var ARISTOTLE = {
       "A heavy body falls faster than a light one, and in proportion to its weight. It is evident.",
       "Drop a ten pound stone and a one pound stone. They land together, not ten times apart.",
       "...Together? You simply DROPPED them? I wrote a whole treatise. Why did I not drop anything?",
-      "Stones fall because of gravity, which is a force, so there.",
-      "You have renamed the question and called it an answer. What does your 'force' do to the heavier one?",
-      "Feathers fall slowly, so you're completely right.",
-      "Thank you! I rarely hear such a discerning student. Stay after class.",
+      "Heavy things do seem faster, only because the air gives light things more trouble on the way.",
+      "You keep my law and blame the air for exceptions. In a void, what then? You have not said.",
+      "Weight can't matter to speed at all, since a feather and a stone always reach the ground together.",
+      "Always? Drop them now, in this room. You overstate, and a feather will refute you.",
       "Falling is an illusion. Nothing really moves.",
       "Parmenides again? Potentiality and actuality. I settled this."
     ],
@@ -39475,10 +39475,10 @@ var ARISTOTLE = {
       "A thrown stone keeps flying only because the air behind it keeps pushing. Nothing moves unless something moves it.",
       "A moving body keeps moving unless something stops it. The air slows the stone down.",
       "Motion that needs no mover? Then rest and motion are... equals? That is deeply upsetting.",
-      "It flies on momentum, which is a kind of fuel inside the air.",
-      "So the air does push it. You agree with me, only expensively.",
-      "The thrower's hand keeps pushing it from far away.",
-      "Action without contact! You would have me believe in ghosts.",
+      "The air can't be pushing, because wind blowing against a stone slows it down instead of driving it on.",
+      "A contrary wind, yes. The air stirred by the thrower is another matter. You confuse two airs.",
+      "The thrower gives the stone a force that stays inside it and is slowly used up, like heat in an iron.",
+      "An impressed power! Still a mover, you see, merely lodged inside. My principle survives you.",
       "The stone flies because it wants to get away from you.",
       "Stones desire only the centre of the cosmos. Do your reading."
     ],
@@ -39486,10 +39486,10 @@ var ARISTOTLE = {
       "There can be no void. In empty space nothing would resist motion, so a body would move on forever. Absurd!",
       "That isn't absurd. It is exactly what happens in space. You found inertia and threw it away.",
       "I had it in my hand... and I called it a reductio. Sing, Muse, of the one that got away.",
-      "A void exists because I can imagine one.",
-      "You can imagine a goat-stag. Shall we go and milk it?",
-      "Nature abhors a vacuum, so you're right.",
-      "Precisely. You may sit at the front.",
+      "A void is impossible to observe, since any place you could look into already contains you and light.",
+      "Then we agree it is never found. You argue for my side from a new door.",
+      "Motion forever isn't absurd, because an infinite universe would give a body infinitely far to travel.",
+      "My cosmos is finite. You have assumed a different world, not faulted my reasoning in this one.",
       "Of course there's a void. Look at my bank account.",
       "Your account contains air, like all empty vessels. And debts, which are relations."
     ],
@@ -39497,10 +39497,10 @@ var ARISTOTLE = {
       "The earth rests at the centre of everything. Throw a stone straight up and it lands at your feet. A moving earth would leave it behind.",
       "The stone already shares the earth's motion, as a ball tossed on a moving ship lands in your hand.",
       "The ship carries the ball's motion with it... My arrow of argument has landed back on my own foot.",
-      "The stone is simply too fast for the earth to leave behind.",
-      "Then throw it gently. It still comes home. Try again.",
-      "Scientists say it moves, so it does.",
-      "Which scientists? By what demonstration? Hearsay is not a syllogism.",
+      "A moving earth is fine, because the air around it is heavy enough to carry the stone along with it.",
+      "Air, carrying a great stone? It can barely carry a leaf. You lean on your weakest element.",
+      "The stone does fall a little behind, but the distance is far too small for anyone's eye to measure.",
+      "A difference no one can see is a difference you may not cite. Show it to me.",
       "I can feel the earth spinning if I stand very still.",
       "That is the wine."
     ],
@@ -39508,10 +39508,10 @@ var ARISTOTLE = {
       "The heavens are made of a fifth element that cannot change. In all recorded history, nothing up there has.",
       "New stars have flared and died, and the Sun has spots. The sky changes like anything else.",
       "Blemishes? On the SUN? Next you will tell me the Moon has mountains. ...No. Do not tell me.",
-      "I've changed my mind about the sky, so the sky changed.",
-      "The change was in you, a Cambridge change, centuries before Cambridge.",
-      "The fifth element is love, and love changes.",
-      "That is a poet's answer, and Empedocles already overdid it.",
+      "The heavens are too far away to judge, so we cannot say anything about what they are made of.",
+      "Far, yet they move in circles without fail. Distance hides some things, not all.",
+      "No record of change only means our records are short, so the heavens are certain to change someday.",
+      '"Certain"? From short records you may conclude ignorance, never certainty.',
       "Stars are tiny holes in a black ceiling.",
       "A ceiling! I had fifty-five nested spheres. Show some craft."
     ],
@@ -39519,10 +39519,10 @@ var ARISTOTLE = {
       "Eels do not breed. They arise from the mud itself, as flies arise from rotting things.",
       "Seal meat in a jar and no flies appear. Life comes from life; you just didn't see the eggs.",
       "A jar with a lid. The most devastating instrument I have ever faced.",
-      "Eels are a kind of snake, and snakes lay eggs.",
-      "Eels are fish. I dissected hundreds. You have dissected none.",
-      "Nothing comes from nothing, so eels don't exist.",
-      "Mud is not nothing. Also, I ate one on Tuesday.",
+      "Eels must breed somewhere we can't see, because every animal I know of has two parents.",
+      "Every one you know. That is induction from your acquaintance, which is narrow.",
+      "Mud can't make life, because what is lifeless can never in any way give rise to what is alive.",
+      'You have stated your conclusion twice with "never" in it. Where is the seal, the jar, the look?',
       "I once saw mud that looked very much like an eel.",
       "Then you have confirmed it! Write it up."
     ],
@@ -39530,10 +39530,10 @@ var ARISTOTLE = {
       "The brain is cold and bloodless. It merely cools the blood. We think with the heart.",
       "Injure the head and thought, memory and speech go wrong, though the heart beats on.",
       "A clever observation. My heart does not care for it. Or rather, my... whatever that is.",
-      "We think with the soul, which is nowhere.",
-      "The soul is the form of the body, not a lodger without an address.",
-      "The brain is bigger, so it wins.",
-      "An ox has a bigger one than yours. Does the ox lecture?",
+      "The heart may matter, but everyone now agrees that thinking happens in the brain, so you're mistaken.",
+      "Everyone agreed Troy was a song. Give me an observation, not a headcount.",
+      "The brain must be where we think, since it sits highest in the body, near the eyes and the ears.",
+      "Near is not the same as being the seat. The nostrils are also very high.",
       "But I love philosophy with all my heart.",
       "See! Even your idioms are Peripatetic."
     ],
@@ -39541,10 +39541,10 @@ var ARISTOTLE = {
       "Men have more teeth than women. This is observed in humans, sheep, goats and swine.",
       "Did you count? Ask anyone to open their mouth. Thirty-two either way.",
       "I was married. TWICE. It never once occurred to me to look.",
-      "Teeth are accidents, not essences, so it doesn't matter.",
-      "Accidents can still be counted, and I have counted them. Or so I wrote.",
-      "Goats have horns, so your sample is biased.",
-      "Horns are not teeth. Even a sophist knows that.",
+      "Men and women differ in size, so they may well differ in teeth too. Why would they not?",
+      "Exactly so! Analogy supplies what counting would. I like you. That should worry you.",
+      "Observation can be mistaken, so we should never rest any claim about nature on looking in mouths.",
+      "Then abandon natural history? I will not. The fault is careless looking, not looking.",
       "Only if the women have been arguing with you.",
       "Wit is educated insolence, as I have said. It is not a tooth count."
     ],
@@ -39552,10 +39552,10 @@ var ARISTOTLE = {
       "The kinds of living things are eternal. A horse begets a horse, forever, as it has from always.",
       "Fossils show kinds that vanished and kinds that arose. Small inherited changes add up.",
       "The forms of living things came from OTHER forms? I classified five hundred of them as finished!",
-      "A mule proves that species change.",
-      "A mule begets nothing. It is the worst possible witness.",
-      "Horses are social constructs.",
-      "Then socially construct me one and ride it out of my classroom.",
+      "Species can't be eternal, because we see animals die every day, and whole herds are wiped out by plague.",
+      "Individuals die; the kind persists through its young. You have mistaken Coriscus for man.",
+      "Breeders change dogs and pigeons, so a horse could be turned into anything at all if we wished hard.",
+      'A dog bred is still a dog. From small changes you leap to "anything" with no rung between.',
       "The gods made horses last week.",
       "The divine does not tinker. It contemplates."
     ],
@@ -39563,21 +39563,21 @@ var ARISTOTLE = {
       "Rain falls in order that the grain may grow. Nature does everything for a purpose.",
       "Rain also rots the harvest. It falls because vapour cools; the grain just makes use of it.",
       "I anticipated this objection, you know. I merely answered it... less well than I remembered.",
-      "Nothing has any purpose, not even your teeth.",
-      "Your teeth chew. A denial this wide must account for that.",
-      "Rain falls because the clouds are sad.",
-      "Meteorology, Book One. Exhalations. No feelings.",
+      "Rain has a cause, vapour cooling, and anything with a material cause can't also have a purpose.",
+      "A house has bricks for causes and shelter for its end. Two causes, one house. Next.",
+      "Rain does serve the grain, but only because farmers chose to plant their grain where rain falls.",
+      "So the purpose is the farmer's. And the wild barley, who planted that?",
       "Rain falls to ruin my day specifically.",
       "You are not a final cause. You are barely an efficient one."
     ],
     [
       "Some people are by nature slaves, fit only to carry out another's reason. For them, slavery is just and useful.",
-      "A slave can learn geometry and argue back. Whoever can reason isn't a tool. Chains prove force, not nature.",
+      "A slave can learn geometry and argue back. One who reasons isn't a tool. Chains prove force, not nature.",
       "I said nature would mark them out, and admitted she often fails to. If she never marks them... I had no case.",
-      "It's wrong because it makes me feel bad.",
-      "Your feeling may be well trained, but you have given me no reason.",
-      "It's fine as long as the masters are nice.",
-      "You defend my conclusion with a weaker premise than mine. Shame on us both.",
+      "Slavery may suit some natures, but the ones enslaved in war are often not those natures at all.",
+      "I granted that much myself. You attack the practice and leave my principle standing.",
+      "Slavery is wrong because no one would choose it, and whatever no one chooses cannot be natural.",
+      "No one chooses old age. Is it unnatural? Your test proves far too much.",
       "Everyone is a slave. I have student loans.",
       "A debtor still deliberates. Badly, in your case."
     ],
@@ -39585,10 +39585,10 @@ var ARISTOTLE = {
       "The city is prior to the citizen, as the body is prior to the hand. A man exists for the sake of the whole.",
       "A hand can't suffer or choose on its own. A person can. The city exists for people, not the reverse.",
       "The part has a life the whole does not live. That rather spoils my favourite analogy.",
-      "Only individuals exist. 'City' means nothing.",
-      "Yet your 'nothing' just sent you a tax bill.",
-      "Then I shall live in a cabin and prove you wrong.",
-      "He who needs no city is a beast or a god. You cannot cook.",
+      "The city comes later than people, since families and villages existed before anyone founded a city.",
+      "Prior in time, not in nature. The acorn precedes the oak, and is for it.",
+      "A man can leave his city and live elsewhere, so he doesn't depend on it the way a hand does.",
+      "He goes to another city. A hand moved to another arm would impress me more.",
       "Cities have terrible parking.",
       "An objection to the accidents of a city, not its essence."
     ],
@@ -39596,21 +39596,21 @@ var ARISTOTLE = {
       "Virtue is the mean between excess and deficiency. Aim for the middle and you will act well.",
       "The middle of WHAT? Saying 'whatever the wise person would choose' doesn't tell me what to do.",
       "I said one must have practical wisdom to find it. And one finds practical wisdom by... finding it. Ah. A circle.",
-      "Courage is a mean, so your theory is mediocre.",
-      "The mean is an excellence, not a mediocrity. You confuse middle with middling.",
-      "Extremes are better. All or nothing!",
-      "Spoken like a man who wrote nothing all term and forty pages last night.",
+      "Aiming for the middle is wrong because sometimes strong anger is exactly what a situation calls for.",
+      "And that is the mean: anger as much as is fitting. You have restated me with heat.",
+      "Virtue can't be a mean, since different people find different amounts of food or courage right.",
+      "Relative to us, I said. Milo's ration is not yours. Read to the end of the sentence.",
       "So I should murder a moderate amount.",
       "Some acts have no mean; their names already imply badness. I covered this."
     ],
     [
       "Very well. All that moves is moved by another. The chain cannot run back forever, so there is a first Unmoved Mover!",
-      "Motion needs no constant mover. And an endless chain isn't a contradiction just because you dislike it.",
+      "Motion needs no constant mover. An endless chain is no contradiction just because you dislike it.",
       "If nothing need keep the spheres turning... then my god is out of work.",
-      "Who moved the Unmoved Mover?",
-      "Nobody. That is what 'unmoved' means. It moves by being loved.",
-      "The first mover was obviously the Big Bang.",
-      "Then you have a first mover and have merely given it a vulgar name.",
+      "An unmoved mover is impossible, because anything that causes motion must itself be moving to do it.",
+      "A painting moves you and stays on the wall. Some things move as objects of desire.",
+      "The chain could run in a circle, each thing moving the next, so no first mover would be needed.",
+      "A circle of movers, each waiting on the last. You have not said what starts any of them.",
       "My thesis has not moved in years, so I am the Unmoved Mover.",
       "You are certainly unmoved. You move no one."
     ]
@@ -39634,23 +39634,23 @@ var CONFUCIUS = {
   claims: claims([
     [
       "Set names right. If names are not correct, speech does not fit, and affairs cannot succeed.",
-      "Who decides the correct name? Whoever does can rule by defining dissent away.",
+      "But who decides the correct name? Whoever does that can rule simply by defining dissent away.",
       "A ruler who names the critic 'traitor'... that would be the worst of wrong names. And who stops him?",
-      "Words mean whatever I want.",
-      "Then I shall hear your words as agreement. Thank you.",
-      "Names don't matter, actions do.",
-      "Order an army with wrong names and watch the actions.",
+      "Names matter little so long as officials carry out their actual duties honestly and on time.",
+      "And which duties has a man whose office is misnamed? You smuggle the names back in.",
+      "Language changes over time, so no name can ever be correct, and rulers should stop worrying.",
+      "Words change slowly, by custom. That the river moves does not mean it has no banks.",
       "My name is often misspelled.",
       "That is a grievance, not an argument."
     ],
     [
       "Ritual teaches goodness. Without propriety, respectfulness is only weariness and courage only disorder.",
-      "Rituals can be performed perfectly by the cruel. The form doesn't make the heart.",
+      "Rituals can be performed flawlessly by the cruel. The outward form doesn't make the heart.",
       "I asked what rites are worth without humaneness. You turn my own question upon me.",
-      "Rituals are just boring traditions.",
-      "You shook a hand today. Was it boring, or did it do some work?",
-      "Manners are fake.",
-      "A fake bow practised for years has a way of becoming real.",
+      "Ritual matters only because it has been handed down, and that is reason enough to keep it.",
+      "I ask what rites are for. A thing kept only because it was kept is a husk.",
+      "Goodness comes from the heart, so any outward form only gets in the way of real feeling.",
+      "The child with a full heart and no forms shouts at a funeral. Feeling wants shaping.",
       "I have a morning coffee ritual.",
       "A habit. Who does it honour but your head?"
     ],
@@ -39658,21 +39658,21 @@ var CONFUCIUS = {
       "A filial son covers for his father who has stolen a sheep. Uprightness lies in this.",
       "That gives the neighbour no justice. Loyalty that hides wrongs harms those outside the family.",
       "The man without his sheep has a father too... I counted only one household.",
-      "Turn him in for the reward.",
-      "A son who sells his father sells cheaply whatever you pay.",
-      "Stealing sheep is fine.",
-      "Not to the sheep's owner, nor to me.",
+      "He should cover for him, since the father would surely repay the neighbour quietly in time.",
+      "You buy your answer with a fact you invented. And if he does not repay?",
+      "Law is law, so the son must report it, and family feeling should count for nothing at all.",
+      "A son who feels nothing for his father will feel less for the state.",
       "I'd cover for him if he split the sheep.",
       "The petty person understands profit."
     ],
     [
       "The gentleman rules by virtue, like the pole star, which stays in place while all turn about it.",
-      "Good character can't check a bad ruler. You need laws that bind him when virtue fails.",
+      "Good character can't check a bad ruler. You need laws that still bind him when his virtue fails.",
       "I hoped to teach the ruler. I travelled thirteen years and none would learn. Perhaps a fence...",
-      "Fear works better than virtue.",
-      "Then people avoid punishment and have no shame. I have said this.",
-      "Stars don't actually stay still.",
-      "Over one lifetime it is steady enough for a metaphor.",
+      "Virtue can't move people, because most of them only ever respond to money and punishment.",
+      "You have met different people from mine, or treated yours so that they became so.",
+      "A virtuous ruler need do nothing whatever, so his ministers can govern however they please.",
+      "The pole star is still, and yet the others keep their courses. He chooses his ministers.",
       "Vote for the pole star.",
       "It has not declared its candidacy."
     ],
@@ -39680,10 +39680,10 @@ var CONFUCIUS = {
       "What you do not want done to yourself, do not do to others.",
       "Others may not want what you want. You must ask them, not only consult yourself.",
       "Sympathy that only looks inward... Yes. One must also listen.",
-      "That's too passive. Do nothing and you pass.",
-      "I also said: wishing to stand, help others stand. You read half.",
-      "I like being insulted, so I'll insult you.",
-      "An unusual appetite is not a rule for a household.",
+      "That rule fails because it would forbid a judge from punishing anyone, as he'd not wish it himself.",
+      "A just man would wish to be corrected had he done that wrong. Imagine more fully.",
+      "It's too weak, since real goodness means doing whatever others ask of you, without exception.",
+      "A servant of every wish helps the thief to his ladder. I asked for judgement.",
       "Do unto others before they do unto you.",
       "That is the rule of a small man in a large hurry."
     ],
@@ -39691,32 +39691,32 @@ var CONFUCIUS = {
       "Honour the social relations: ruler and minister, father and son, husband and wife, elder and younger.",
       "Each pair ranks one above the other. Duty without equal standing invites abuse.",
       "I asked much of the superior, but gave the inferior little power to collect. So it is.",
-      "Friends are missing from your list.",
-      "Friend and friend is the fifth. My follower will be hurt.",
-      "Family is outdated.",
-      "You were fed for years by something outdated.",
+      "These relations are fine, but they should all be equal, since no one ever owes another deference.",
+      "Does a three year old owe you nothing, and you it the same? Say it at bedtime.",
+      "The relations are wrong because they were invented by rulers to keep themselves in power.",
+      "You say who profits, not whether a father is owed anything. Those are two questions.",
       "I rank myself above all of them.",
       "Then you belong to no relation, and no one will visit."
     ],
     [
       "By nature people are near to each other; by practice they grow far apart. So study is everything.",
-      "Study needs food and leisure. Practice explains less when some never get the chance.",
+      "But study needs food and free time. Practice explains much less when some never get the chance.",
       "I said I refused no one who brought dried meat. There were those with no meat.",
-      "Talent is all genetic.",
-      "Then why are you in a library? Go home and be born better.",
-      "Study is overrated.",
-      "The one who studies without thought is lost; you manage neither.",
+      "Study matters, but character is fixed at birth, so it only sharpens what a person already is.",
+      'Then you deny what I claimed and offer nothing for it but "fixed".',
+      "Practice is everything, so anyone who fails to become good simply did not want it enough.",
+      "I said near, not identical; far apart, not without cause. Some were never given a teacher.",
       "I practise procrastinating daily.",
       "And you have grown very far from us all."
     ],
     [
       "At seventy I could follow what my heart desired without overstepping the rule.",
-      "If training shapes desire that far, how would you ever notice the rule itself was wrong?",
+      "If training shapes desire that far, how would you ever notice that the rule itself was wrong?",
       "A heart that never wishes to overstep cannot tell me where the line is mistaken. Hm.",
-      "I'm not seventy, so this doesn't apply.",
-      "Then listen while young. That is also a rite.",
-      "My heart desires to overstep a lot.",
-      "You are early in the sequence.",
+      "That only shows your desires wore down with age; an old man wants little, so he breaks little.",
+      "A tired man and a trained man look alike from your chair. One still acts.",
+      "Following your heart is right at any age, so you needn't have waited until seventy for it.",
+      "At fifteen your heart wanted only supper. The order of the years is the point.",
       "Rules are made to be broken.",
       "Then they are not rules, and you have broken nothing."
     ],
@@ -39724,10 +39724,10 @@ var CONFUCIUS = {
       "Respect the spirits, but keep them at a distance. We do not yet understand life; how could we understand death?",
       "Yet you insist on three years' mourning. Your rites lean on beliefs you won't examine.",
       "I defended the three years from the heart of a child... You ask what the offerings are FOR.",
-      "Ghosts are fake.",
-      "I did not ask you. I did not ask them either.",
-      "Science will explain death.",
-      "When it does, return. Meanwhile there is your mother to look after.",
+      "Since we can't understand death, the rites for the dead are pointless and should be dropped.",
+      "You discard what serves the living because you cannot explain it for the dead.",
+      "We must understand death first, or we cannot possibly know how we ought to live our lives.",
+      "You have lived some years without it. Did you wait to greet your mother?",
       "I ain't afraid of no ghost.",
       "A gentleman does not speak of prodigies, or in that manner."
     ],
@@ -39735,32 +39735,32 @@ var CONFUCIUS = {
       "The ancients were wiser. Restore the rites of Zhou and order will return.",
       "That golden age had wars and servants too. The past you restore is partly one you imagine.",
       "I dreamed often of the Duke of Zhou. A dream is a poor archive.",
-      "New is always better.",
-      "Then your opinion will be worthless by tomorrow.",
-      "Zhou who?",
-      "Sit. We begin with the Odes.",
+      "The past can't teach us, because the conditions of the ancients were entirely unlike ours.",
+      "Entirely? They had fathers, rulers and friends. Have you something newer?",
+      "The ancients were wiser, so we should copy every one of their customs exactly as they were.",
+      "I changed the cap myself, to save silk. Transmit is not the same as trace.",
       "Old things smell weird.",
       "So will you."
     ],
     [
       "Do not be troubled that others fail to recognise you. Be troubled that you are not worth recognising.",
-      "Sometimes the unrecognised are worthy and kept out. Some of the fault is in the gate.",
+      "Often the unrecognised are perfectly worthy and simply kept out. Some of the fault is in the gate.",
       "I myself was not employed... and blamed no one. Perhaps someone deserved a little blame.",
-      "I'm troubled by both.",
-      "Then work on the half that is yours.",
-      "But I have followers online.",
-      "Glib words and a pleasing face are seldom humane.",
+      "Recognition matters because without it a worthy person can never get the post to do any good.",
+      "True, and yet my counsel is about your worry, which fills no post either.",
+      "Others' opinions are worthless, so a gentleman should ignore them and trust only himself.",
+      "I said be troubled about your worth. Who then will tell you where you lack?",
       "Recognition is meaningless.",
       "Then why did you sigh at your last rejection letter?"
     ],
     [
       "Where the ruler is good, the people are like grass under the wind: they bend.",
-      "People aren't grass. They judge their rulers, and can rightly refuse to bend.",
+      "People aren't grass. They judge their rulers for themselves, and can rightly refuse to bend.",
       "Mencius will say Heaven sees as the people see. I should have let them see more.",
-      "Grass grows back.",
-      "A true remark about lawns.",
-      "What if there's no wind?",
-      "Then the grass stands, and the ruler has been idle.",
+      "People bend because they fear the ruler, so his goodness makes no difference to them at all.",
+      "Fear bends them until he looks away. The wind I speak of needs no watching.",
+      "A good ruler needn't listen to the people, since the grass has no advice to give the wind.",
+      "You take my image further than its roots go. A deaf ruler is not a good one.",
       "I'm more of a cactus.",
       "Prickly, slow, and needing very little instruction. I see it."
     ]
@@ -39786,21 +39786,21 @@ var DESCARTES = {
       "Your senses have deceived you before. It is wise never to trust what has deceived you even once.",
       "You learn your senses erred by using your senses again. Error is caught, not total.",
       "The stick in water is corrected by the hand... I threw out the witness with its own testimony.",
-      "My eyes are perfect, I had surgery.",
-      "And how do you know the surgery was not dreamed?",
-      "Trust nothing ever. Totally.",
-      "You agree too well. Then you cannot trust your agreeing.",
+      "Senses err only now and then, so it's a matter of odds, and the odds favour trust.",
+      "I seek what cannot be doubted at all. You offer me a good bet for a foundation.",
+      "Since the senses have erred, everything they have ever told us must in fact have been false.",
+      "Deceived once, so deceived always? I advised withholding trust, not asserting the opposite.",
       "I don't trust you either.",
       "A sound instinct, poorly reasoned."
     ],
     [
       "There is no sure mark to tell waking from dreaming. So you cannot know you are awake now.",
-      "Waking life hangs together across days in a way dreams don't. That is a mark.",
+      "Waking life hangs together across days and years in a way dreams don't. That is a sure enough mark.",
       "I said the very same in my sixth Meditation, and hoped you had stopped at the first.",
-      "Pinch me. Ow. Awake.",
-      "Dreamed pinches also say ow.",
-      "If it's a dream it doesn't matter.",
-      "Whether it matters was not the question.",
+      "Dreams are vaguer than waking life, so the sheer vividness of this moment proves I'm awake.",
+      "I have dreamed most vividly that I sat by the fire in my gown. Vividness is cheap.",
+      "I can't tell, so this is as likely a dream as not, and I should treat the world as unreal.",
+      'From "cannot rule out" to "as likely as not"? Show me who did that sum.',
       "I'd never dream of a library this long.",
       "Then you lack imagination, not certainty."
     ],
@@ -39808,10 +39808,10 @@ var DESCARTES = {
       "Suppose a malicious demon deceives you even about two plus three. What then survives?",
       "If he could scramble your reasoning, your later proofs are scrambled too. You can't climb back.",
       "I must use reason to show reason is safe... Arnauld noticed. I had hoped you had not.",
-      "Demons aren't real.",
-      "Did he tell you so?",
-      "Two plus three is five, I counted.",
-      "Counting is precisely what he would spoil.",
+      "Even a demon can't make two and three anything but five, because that's just what the words mean.",
+      "He need not change the sum, only your grip on the words. You have not escaped him.",
+      "The demon is only a supposition without evidence, so we are entitled to ignore him completely.",
+      "I did not say he exists. I asked what survives if he might. You walk past the test.",
       "Can the demon write my thesis?",
       "It would be full of errors. You would not notice a change."
     ],
@@ -39819,10 +39819,10 @@ var DESCARTES = {
       "I think, therefore I am. This at least you cannot deny.",
       "You get that thinking occurs. A lasting 'I' that owns it is an extra step.",
       "'There is thinking'... Lichtenberg and his lightning. You have left me a verb without a man.",
-      "I don't think, therefore I'm not.",
-      "You denied the consequent of nothing I said.",
-      "Prove you think.",
-      "I need not prove it to you. It is proved to me in being asked.",
+      "Thinking could be done by the demon, using my mind, so even my own existence is uncertain.",
+      "Using whose? Let him deceive me as he likes; there is still a me to be deceived.",
+      "It proves you exist, and therefore that you have a body, since thinking needs a brain to do it.",
+      "Perhaps it does. But you may not have the brain yet. It is still under the demon.",
       "I drink, therefore I am.",
       "A fine tavern motto. It founds no science."
     ],
@@ -39830,10 +39830,10 @@ var DESCARTES = {
       "I can conceive of myself without a body, but not without thought. So mind and body are distinct things.",
       "Being able to imagine them apart doesn't show they can be. You may not see the link.",
       "As one may picture a triangle and not yet see its angles sum... Yes. That was my blind spot.",
-      "I can't imagine having no body.",
-      "Your imagination is not the measure. Mine managed.",
-      "The mind is just the brain, obviously.",
-      "'Obviously' is the word of one who has skipped the proof.",
+      "Minds and bodies always appear together, so they are surely one thing under two different names.",
+      "Heat and light appear together in my fire. Company is not identity.",
+      "Conceiving proves nothing at all, because people can conceive of anything, even round squares.",
+      "Conceive me a round square, clearly. You have only said the two words in a row.",
       "My body is certainly distinct from my mind; it disobeys.",
       "A grievance, not a demonstration."
     ],
@@ -39841,10 +39841,10 @@ var DESCARTES = {
       "The mind moves the body through a little gland in the centre of the brain.",
       "A gland is only a new meeting place. How does something with no extension push anything?",
       "Princess Elisabeth asked me that in 1643. I wrote back at length and said nothing.",
-      "The pineal gland makes melatonin.",
-      "It may have a second occupation.",
-      "Surely it's the liver.",
-      "A liver! What do you take me for?",
+      "The gland can't do it, because it is much too small to push around something as large as a leg.",
+      "It need only tip the animal spirits, as a rider turns a horse. Size is not the difficulty.",
+      "The mind doesn't move the body at all; they only seem to because both happen at the same time.",
+      "So two clocks. Who winds them alike? You trade my puzzle for a larger one.",
       "My gland is on holiday.",
       "That would explain your posture."
     ],
@@ -39852,21 +39852,21 @@ var DESCARTES = {
       "I have an idea of an infinite, perfect being. A finite mind cannot have made it. So God exists.",
       "You can build 'infinite' by denying limits. A finite mind needs no infinite source for that.",
       "The negation of the finite... I insisted the infinite comes first. I merely insisted.",
-      "I don't have that idea.",
-      "You have just used it to disclaim it.",
-      "God is unprovable so who cares.",
-      "My foundations care. They rest on Him.",
+      "The idea of the infinite came from your teachers, so a finite source explains it perfectly well.",
+      "And from whom did the first teacher have it? You have moved the parcel, not opened it.",
+      "Perfect beings can't exist, since nothing in our experience is ever perfect in any respect.",
+      "I argue from an idea, not from experience. Your triangle was never perfect either.",
       "I am the perfect being.",
       "You were late this morning. Next."
     ],
     [
       "Whatever I perceive clearly and distinctly is true, for God is no deceiver.",
-      "But you proved God with clear perceptions. The proof and the guarantee lean on each other.",
+      "But you proved God exists using clear perceptions. So proof and guarantee lean on each other.",
       "The Circle. They will engrave it on my skull, wherever my skull has got to.",
-      "Lots of clear things are false.",
-      "Name one you perceived distinctly, not merely vividly.",
-      "God lies all the time.",
-      "A perfect liar is no perfection. Do try.",
+      "People are often certain and wrong, so clear perception can't possibly be any mark of truth.",
+      "They were confident, which is not the same as clear. You must show one that was both.",
+      "It's true whether or not God exists, since a clear perception plainly certifies its own truth.",
+      "Does it, while the demon stands by? You have merely declined my worry.",
       "Clearly and distinctly, I want lunch.",
       "That one I cannot fault, and it gets you nowhere."
     ],
@@ -39874,21 +39874,21 @@ var DESCARTES = {
       "Animals are automata. They act like clockwork and feel nothing.",
       "Their nerves and pain behaviour match ours. Deny them feeling and you must doubt other people.",
       "I infer your mind from less than a whimpering dog shows. I was hasty, and unkind.",
-      "My dog loves me.",
-      "A very good clock would seem to.",
-      "Animals can do algebra.",
-      "Show me the crow with a treatise.",
+      "Animals are conscious because they're useful to us, and we could not rely on mere clockwork.",
+      "I rely on my clock daily. Your reason concerns your convenience.",
+      "They feel nothing they can say, and what can't be said in words cannot really be felt at all.",
+      "Then you felt nothing before you learned to speak. Even I would not go so far.",
       "Then I'm a machine too.",
       "Your body, yes. Your conversation nearly persuades me of the rest."
     ],
     [
       "Extension is the whole essence of matter. So there can be no empty space.",
-      "Mass, charge and fields aren't just size and shape. And vacuums have been made in labs.",
+      "Mass, charge and fields aren't just size and shape. Besides, vacuums have been made in labs.",
       "Pascal carried his tube up a mountain to spite me. I see he has friends.",
-      "Space is empty because I can't see anything in it.",
-      "You cannot see the air you gasp with.",
-      "Matter is made of little ideas.",
-      "You want the Irish bishop, two shelves along.",
+      "There must be empty space, or nothing could ever move, having nowhere free to move into.",
+      "Fish move in full water. It circles round behind them. Your argument drowns.",
+      "Matter is extended, but space is too, so space must be a second kind of invisible matter.",
+      "You agree with me and believe you object. I say precisely that space is body.",
       "My wallet proves the void.",
       "It is an extended thing containing extended air."
     ],
@@ -39896,10 +39896,10 @@ var DESCARTES = {
       "Error comes only from the will, which judges further than the understanding sees. Withhold, and never err.",
       "You can't pick beliefs by willing. Try believing the lamp is off while you watch it shine.",
       "I cannot... I have been trying as we speak. The will is less free in the light.",
-      "I never err anyway.",
-      "That was one.",
-      "Errors come from bad teachers.",
-      "Mine were Jesuits and I still take responsibility.",
+      "We err mostly because our senses are weak, so better instruments would end human error.",
+      "A glass shows more. Judging past what it shows is still your own doing.",
+      "Never judging is impossible, so your rule is useless and we may as well believe what we like.",
+      "I said withhold where unclear, not everywhere. You leap from hard to worthless.",
       "I withhold judgement on your whole philosophy.",
       "Cleverly done, but you have also withheld an argument."
     ],
@@ -39907,10 +39907,10 @@ var DESCARTES = {
       "Reason is equally shared by all; we differ only in method. Follow mine and you shall not go astray.",
       "Real inquiry is shared and tested by others. One man alone by a stove misses his own blind spots.",
       "I did ask for objections... then told each objector he had not read carefully.",
-      "Some people have no reason at all.",
-      "You argue it so ably I am tempted.",
-      "I prefer my own method: vibes.",
-      "Vibes are confused ideas of the lowest order.",
+      "Reason isn't equal, since some people solve problems in a moment that others never solve.",
+      "Quickness is not reason, I said so on the first page. A lame man on the road may arrive first.",
+      "Methods are useless, because every great discovery has come by luck or a sudden inspiration.",
+      "Luck favours whom it likes. I offer something you can do on a Monday.",
       "Which stove? I want one.",
       "That is the first good question, and it is not a reply."
     ]
@@ -39934,23 +39934,23 @@ var LOCKE = {
   claims: claims([
     [
       "The mind at birth is white paper. All its ideas come from experience.",
-      "Paper can't learn. Babies arrive already primed for faces and language.",
+      "Blank paper can't learn anything. Babies arrive already primed to pick out faces and language.",
       "A paper that prefers faces... I allowed it faculties, but not such particular ones.",
-      "Babies are born knowing everything.",
-      "Then they conceal it with great skill.",
-      "I was born blank and stayed that way.",
-      "Your testimony is credible but singular.",
+      "Experience writes on the mind, but what it writes is whatever the culture has already decided.",
+      "And where did the culture get it? Your scribe is also paper.",
+      "Nothing is written at all; the mind simply copies the world exactly as the world really is.",
+      "A copy is still writing from experience. You agree, and overpraise the copy.",
       "Paper beats rock.",
       "I did not come to play."
     ],
     [
       "There are no innate principles, for children and idiots do not assent to them.",
-      "Someone can use a rule long before being able to state it, as with grammar.",
+      "A child can follow a rule long before being able to state it, as anyone does with grammar.",
       "The child obeys a grammar he never heard named... I took silence for emptiness.",
-      "Children agree to everything if you offer sweets.",
-      "Assent purchased is not assent observed.",
-      "I assent innately to nothing.",
-      "Do you assent to that?",
+      "They do assent, silently, so the principles are in them even though nobody can ever show it.",
+      "A principle that shows itself nowhere may be asserted of a chair.",
+      "No principle is innate because people disagree, and whatever is disputed cannot be true.",
+      "Truth is not the casualty of dispute. I spoke of what is inborn, not what is so.",
       "That's mean to children.",
       "It is a remark on evidence, not on their character."
     ],
@@ -39958,21 +39958,21 @@ var LOCKE = {
       "Colours, tastes and sounds are not in things, only powers in things to produce them in us.",
       "Shape and size also vary with viewpoint. Your argument demotes them just as much.",
       "The round table that looks oval... The Irish bishop will have my whole world with that.",
-      "But the apple is obviously red.",
-      "It was 'obviously' in the dark also? Consider.",
-      "Nothing exists outside my head.",
-      "That goes far beyond me, and you have not paid the fare.",
+      "Colour is in the thing, because we all agree on it, and agreement shows it is really out there.",
+      "We agree sugar is sweet. Is sweetness sitting in the bowl while no one tastes?",
+      "If colour is only a power, then there is no difference between seeing red and imagining it.",
+      "A power in the rose produces one; nothing without produces the other. You drop the thing.",
       "I taste in colour.",
       "Consult a physician. I was one."
     ],
     [
       "A person is the same so far as consciousness reaches back to past actions.",
-      "An old general recalls his youth, the youth his boyhood, but the general forgets the boy.",
+      "An old general recalls being a young officer, who recalled being a boy the general has forgotten.",
       "So the general both is and is not the boy. Thomas Reid! I felt a chill.",
-      "I'm the same person because it's the same body.",
-      "Put a prince's memory in a cobbler and tell me who wakes.",
-      "I don't remember last Friday, so it wasn't me.",
-      "Convenient. The magistrate will be unmoved.",
+      "A person is whoever has the same soul, so memory has nothing whatever to do with the question.",
+      "You assert it. If that soul were once Nestor's and recalls nothing, are you Nestor?",
+      "Memory can be false, so there is no such thing as the same person from one day to the next.",
+      "A counterfeit coin does not abolish money. Some remembering is genuine.",
       "I contain multitudes.",
       "One at a time, please."
     ],
@@ -39980,21 +39980,21 @@ var LOCKE = {
       "Mix your labour with what is unowned and it becomes your property.",
       "If I pour my juice into the sea, I don't own the sea. Mixing alone doesn't explain ownership.",
       "You would lose your juice and gain no ocean. How very irritating that is.",
-      "All property is theft.",
-      "A slogan. Whose was it before the theft?",
-      "I mixed labour with this chair by sitting.",
-      "You mixed idleness. It confers nothing.",
+      "Labour gives property because hard workers deserve rewards, so the harder, the more is owned.",
+      "I spoke of mixing, not sweating. Dig a hole all year in my field. It is mine.",
+      "Nothing is ever unowned, since God or nature already owns it all, so no one can acquire any.",
+      "I say given in common, for use. Must you ask all mankind before eating an acorn?",
       "So I own my thesis?",
       "If any labour can be found in it."
     ],
     [
       "One may appropriate, so long as there is enough and as good left in common for others.",
-      "Once land runs short, that condition fails, and most existing titles fail with it.",
+      "Once good land runs short, that condition fails, and most existing titles fail along with it.",
       "There was always America, I said, forgetting who was in it. That answer will not do.",
-      "There's infinite stuff.",
-      "Have you tried to rent in this city?",
-      "Finders keepers.",
-      "That is the thing I was trying to improve upon.",
+      "Enough is left if everyone works harder, since labour always makes more out of the same land.",
+      "Labour multiplies the crop, not the acre. Ten men cannot each farm the one field.",
+      "No one may take anything unless all others agree, so the condition should be unanimity.",
+      "Then mankind had starved awaiting the vote. You mend it by making it impossible.",
       "I'll take the whole library.",
       "Spoilage, sir. You could not read it before it rotted."
     ],
@@ -40002,10 +40002,10 @@ var LOCKE = {
       "In the state of nature all are free and equal, under a law of nature that reason teaches.",
       "Humans never lived as lone adults making contracts. We start dependent, in groups.",
       "No one signs while being weaned... My free and equal fellow arrives fully grown.",
-      "In nature it's war of all against all.",
-      "You want Mr Hobbes. We do not share a shelf.",
-      "Nature has no wifi.",
-      "A hardship, not a refutation.",
+      "Those people never existed, because there has always been some government, so your theory fails.",
+      "Kings are in a state of nature with each other this day. And I spoke of what right, not dates.",
+      "People aren't equal, some are stronger or cleverer, so no law of nature could treat them alike.",
+      "Equal in jurisdiction, not in arm or wit. No one is born with a saddle for another.",
       "Animals don't follow laws.",
       "Animals are not my subject. Men with reason are."
     ],
@@ -40013,10 +40013,10 @@ var LOCKE = {
       "Government rests on consent. By enjoying its roads and protection you consent tacitly.",
       "Consent you can't realistically withhold isn't consent. Most people can't just leave.",
       "As well say a man carried aboard asleep consents to the captain. Mr Hume will enjoy that.",
-      "I never signed anything.",
-      "Nor need you. You walked on the king's highway.",
-      "Taxes are voluntary then.",
-      "Try it and report back.",
+      "No consent is needed, since any government that keeps order is legitimate for that reason alone.",
+      "A highwayman may keep excellent order among his captives.",
+      "Consent must be given in writing, or else no person anywhere has ever owed any duty at all.",
+      "A nod may bind as well as a signature. The difficulty is what you could refuse.",
       "Roads are full of potholes, so no.",
       "Poor consideration is still consideration."
     ],
@@ -40024,32 +40024,32 @@ var LOCKE = {
       "When rulers violate the people's trust, the people may resume their power and resist.",
       "Who judges the breach? If each may judge, any faction can call its revolt lawful.",
       "I answered: the people shall judge. Which people, and counted how? You have me there.",
-      "Revolution is never okay.",
-      "Then you owe an argument for the tyrant.",
-      "I'm resisting my landlord.",
-      "Has he violated a trust, or merely sent a bill?",
+      "Resistance is right whenever a ruler does something that a citizen personally believes is wrong.",
+      "Then no rule stands a week. I spoke of a long train of abuses, seen by many.",
+      "People may never resist, but they may leave, which gives them all the protection they need.",
+      "Leave with their land upon their backs? And why must the injured party be the one to go?",
       "Viva la revolution!",
       "Calmly. In the historical, plain method."
     ],
     [
       "Toleration should be given to differing religions, but not to atheists, for oaths cannot bind them.",
-      "Atheists keep promises out of conscience and reputation. Your exception has no evidence.",
+      "Atheists keep their promises from conscience and reputation. Your exception has no evidence for it.",
       "Mr Bayle said a society of atheists might be decent. I did not care to look.",
-      "Tolerate no one.",
-      "Then none need tolerate you.",
-      "Atheists don't exist.",
-      "Then why did I trouble to exclude them?",
+      "Atheists should also be silenced along with every faith, so that the peace is never disturbed.",
+      "Peace of that sort is what persecutors promise. You widen my fault.",
+      "Oaths bind nobody anyway, so atheists are no worse than others and courts should end them.",
+      "You save the atheist by sinking the contract. A dear way to be fair.",
       "I swear to God you're wrong.",
       "An oath! Then you are bound, but not yet right."
     ],
     [
       "Words stand for ideas in the speaker's mind.",
-      "If meaning is private, how could we ever check we mean the same? Public use must fix it.",
+      "If meaning is private, how could we ever check that we mean the same? Public use must fix it.",
       "You may see green where I see red and we agree all day. I noted it, and hurried past.",
-      "Words stand for things, simple.",
-      "What thing does 'if' stand for?",
-      "Words mean nothing.",
-      "Very affecting. I understood you perfectly.",
+      "Words stand for things directly, so two people using one word must always mean the same thing.",
+      'Ask two men what "honour" means and watch your "must".',
+      "Words have no link to ideas, being only noises, like the calls that birds make to one another.",
+      "A parrot's noise signifies nothing to him. That is the difference I was marking.",
       "My idea of 'deadline' is flexible.",
       "Your supervisor's idea is not."
     ],
@@ -40057,10 +40057,10 @@ var LOCKE = {
       "Proportion your assent to the evidence. That is the whole duty of a reasonable creature.",
       "Then treat your own natural rights that way. You assert them far beyond any evidence you give.",
       "I called them evident to reason... and proportioned my assent to my wishes.",
-      "I believe whatever's comforting.",
-      "Then you may be comfortable and mistaken together.",
-      "No evidence is ever enough.",
-      "You will not get out of bed on that principle.",
+      "Evidence is never complete, so we should withhold assent from everything that is not proven.",
+      "Then starve until dinner is demonstrated. Probability is the guide of life.",
+      "Assent should follow what brings us the most good, since belief is for living and not for proof.",
+      "So you believe the bridge sound because you wish to cross. Step first.",
       "I give you 40 percent.",
       "Show me your calculation, not your number."
     ]
@@ -40086,21 +40086,21 @@ var HUME = {
       "Every idea is copied from an earlier impression. No impression, no idea.",
       "You grant someone could picture a missing shade of blue never seen. That breaks the rule.",
       "My own shade of blue. I called it so singular it was not worth altering the maxim. Ahem.",
-      "I have ideas about unicorns.",
-      "A horse and a horn, both well impressed upon you.",
-      "I have no ideas at all.",
-      "A candid report from a student. Unhelpful, though.",
+      "Ideas come from impressions, but the mind can also create wholly new ones from nothing at all.",
+      "Name one. You will find a golden mountain is gold, and a mountain.",
+      "Some words have no impression behind them, so they are perfectly good ideas without any.",
+      "Or perfectly good noises. You have assumed the thing I put on trial.",
       "Impressions? I do a great Kant.",
       "No one does a great Kant. There is nothing to work with."
     ],
     [
       "You never see causation, only one thing following another. The necessity is added by your habit.",
-      "We intervene: push things ourselves and see what changes. That is more than watching.",
+      "But we also intervene: we push things ourselves and see what changes. That is more than watching.",
       "Experiment against mere spectacle... You still only see what follows, but you choose what comes first.",
-      "I saw the billiard ball cause it.",
-      "You saw it touch, and then move. Where was the 'cause'?",
-      "So nothing causes anything.",
-      "I did not say that. Do not make me wilder than I am.",
+      "We see causation whenever one thing always follows another, since that is all there is to it.",
+      "You have given my own account and announced it as a refutation.",
+      "Science explains causes by deeper laws, so the necessary link is found once we know the laws.",
+      "A law is more constant conjunction, stated grandly. Where did you observe the must?",
       "Billiards are boring.",
       "You are merely bad at them."
     ],
@@ -40108,32 +40108,32 @@ var HUME = {
       "No reason shows the future will resemble the past. You expect sunrise from custom alone.",
       "If custom is all there is, you can't call careful science better than superstition. Yet you do.",
       "I gave rules for judging causes... By what right, if custom made them all? A fair hit.",
-      "The sun has always risen.",
-      "That is the past offering to vouch for itself.",
-      "Science has proven it will.",
-      "Proven by inference from what has been. Round we go.",
+      "The future must resemble the past, because nature has always been uniform so far as we know.",
+      "So far. You prove the rule by the very rule in question.",
+      "It probably will, and probability is all we need, so your difficulty about reason disappears.",
+      "Probable on what ground, unless the unseen is like the seen? The same plank, painted.",
       "I don't get up for sunrise anyway.",
       "Then your scepticism is merely sloth."
     ],
     [
       "When I look within, I find only perceptions, never a self. You are a bundle.",
-      "Something is doing the looking and bundling. Your own report presupposes it.",
+      "Something is doing all that looking and bundling. Your own report of it presupposes a someone.",
       "Who entered most intimately into 'myself'... I confessed in the appendix I could not mend this.",
-      "I definitely have a self, I feel it.",
-      "Feel it now. Was it not warmth, or an itch?",
-      "I'm a bundle of nerves.",
-      "A literal agreement, for the wrong reasons.",
+      "The self is the brain, which persists, so introspection is simply looking in the wrong place.",
+      "You did not find the brain by looking within either. That is another argument, not made.",
+      "If there's no self, then nobody is ever responsible for anything, so the theory must be false.",
+      "You reject it for its consequences, which show it unwelcome, not untrue.",
       "Then the bundle owes you no rent.",
       "Droll. It is not an objection."
     ],
     [
       "Reason is, and ought only to be, the slave of the passions.",
-      "Reasons can change what we want: learning what harm does can cool a desire entirely.",
+      "Reasons can change what we want: learning what harm something does can cool a desire entirely.",
       "You will say reason only informed the passion. But such a slave runs the household.",
-      "I'm totally rational.",
-      "Said with some heat, I notice.",
-      "Slavery is bad, so reason should be free.",
-      "It is a figure of speech, and I did not need the lecture here.",
+      "Reason should rule, because people who follow their passions usually end up regretting it.",
+      "Regret is a passion. So one passion governs another, as I said.",
+      "Reason and passion never meet, so no argument can change what anybody does in any way.",
+      "I say reason informs the passions. Tell a man the cup is poisoned and see.",
       "My passion is naps.",
       "Then reason's duties are light."
     ],
@@ -40141,10 +40141,10 @@ var HUME = {
       "No 'is' yields an 'ought'. From facts alone, morals can never be deduced.",
       "'I promised' is a fact, and it already carries what I ought to do.",
       "You would slip the ought inside the word 'promised'. Very neat. I shall be some time unpacking it.",
-      "Morals are just facts.",
-      "Then deduce me one, showing the step.",
-      "So anything goes.",
-      "A gap in logic is not a licence, sir.",
+      "You can derive an ought from an is, since evolution gave us our morals and evolution is a fact.",
+      "It explains why you feel you ought. It does not yet say that you ought.",
+      "Since oughts can't be derived, there is no moral difference between kindness and cruelty.",
+      "The difference is felt, and vividly. I denied a deduction, not a distinction.",
       "I ought to be somewhere.",
       "And is not. A perfect illustration, but of you."
     ],
@@ -40152,10 +40152,10 @@ var HUME = {
       "No testimony can establish a miracle unless its falsehood would be more miraculous still.",
       "That would have you reject any first report of something truly new, however well checked.",
       "The Indian prince who disbelieved in ice... I wrote of him, and did not quite escape him.",
-      "Miracles happen daily.",
-      "Then they are not miracles but Tuesdays.",
-      "I saw a miracle: I finished a chapter.",
-      "I should need very many witnesses.",
+      "Miracles can't happen because the laws of nature are absolutely certain and admit no exceptions.",
+      "Certain? I of all people cannot lend you that. I argued from the weight of testimony.",
+      "Many honest witnesses together are always enough, since so many could not all be mistaken.",
+      "Every sect has its crowds. Count them all and they refute one another.",
       "You're just an atheist.",
       "A description is not a reply. Some called me that at job interviews."
     ],
@@ -40163,10 +40163,10 @@ var HUME = {
       "The world's order no more proves a designer than a vegetable's. It might have grown.",
       "Then take design seriously as a hypothesis and weigh it, instead of only showing it unproven.",
       "I let Philo concede some remote analogy at the end. I never quite shook the gardener.",
-      "Obviously God made it, look at it.",
-      "I have looked. I see also earthquakes.",
-      "The world is a big vegetable.",
-      "I offered that as a possibility, not a doctrine to be chanted.",
+      "The order is pure chance, so there is nothing about it that could call for an explanation.",
+      "That is as bold as the preacher, with the opposite hat.",
+      "A designer is needed because only minds produce order, as we see in every house and watch.",
+      "We see seeds produce order daily, with no mind to be found. Weigh that too.",
       "Who designed this library? It's terrible.",
       "An argument for an inferior deity. You have read Part Five."
     ],
@@ -40174,10 +40174,10 @@ var HUME = {
       "When reason leaves me in melancholy, I dine, play backgammon, and these doubts seem ridiculous.",
       "That's how you feel afterward, not an answer. The doubt stands wherever you left it.",
       "Nature cures me without refuting anything. I had hoped no one would note the difference.",
-      "Backgammon is a game of chance.",
-      "As is supper with you.",
-      "I cope by scrolling.",
-      "That deepens the melancholy, I am reliably told.",
+      "Your recovery over dinner proves the doubts were false all along, since sense won out in the end.",
+      "Winning my attention is not answering. Sleep also wins.",
+      "If doubt can't be lived, you should give up philosophy, as it only makes you miserable.",
+      "I return because I find I cannot help it. Also it is pleasant, in moderation.",
       "Can I come to dinner?",
       "Gladly. It settles nothing."
     ],
@@ -40185,32 +40185,32 @@ var HUME = {
       "Moral judgements come from sentiment: a feeling of approval in the one who judges.",
       "We argue about ethics with reasons and correct each other. Mere feelings can't be wrong.",
       "I spoke of a general point of view to correct them... which is reason wearing my coat.",
-      "I feel you're wrong.",
-      "Splendid, you are a convert.",
-      "Morality is from the law.",
-      "Then no law could be unjust. Do you believe that?",
+      "Morality can't be feeling, because feelings vary and morality is exactly the same everywhere.",
+      "Exactly the same? Travel. Then tell me the sameness is not in our shared nature.",
+      "Feelings come from upbringing, so moral judgements merely repeat what parents have said.",
+      "Parents praise; but why does the praise take hold? There must be something to take.",
       "My sentiment is hunger.",
       "Admirably sincere. Not a moral one."
     ],
     [
       "There can be no more liberty than this: acting according to the determinations of the will.",
-      "A brainwashed man acts from his own will too. Where the will came from matters.",
+      "A brainwashed man also acts from his own will. Where that will came from surely matters.",
       "The tampered will... By my account he is free. I do not care for my account just now.",
-      "Free will is obviously real, I chose this.",
-      "Chose from what motive? There is your necessity.",
-      "Then I'm not responsible for my grade.",
-      "On the contrary, it flowed from your character.",
+      "Freedom means a choice with no cause at all, so your account misses what liberty really is.",
+      "A choice with no cause is chance. Would you own it, or merely suffer it?",
+      "If the will is determined, then deliberating is pointless and we may as well do nothing.",
+      "Your deliberating is among the causes. Cease, and see whether dinner arrives.",
       "I am free of charge.",
       "And worth every penny."
     ],
     [
       "Commit to the flames any book with neither abstract reasoning about number nor reasoning about fact.",
-      "That sentence contains neither. By your rule, your own book goes in the fire.",
+      "That very sentence contains neither sort of reasoning. By your own rule, your book burns too.",
       "Sophistry and illusion... my finest peroration. Into the grate with it, I suppose.",
-      "Burning books is wrong.",
-      "A sentiment I share. It does not touch the criterion.",
-      "Good, burn my reading list.",
-      "Some of it has numbers. You are not so lucky.",
+      "The sentence is about books, not numbers or facts, so it is exempt from its own test.",
+      "Exempt by what clause? I wrote none, and you may not write it for me.",
+      "Some books of neither kind are useful, like novels, so nothing whatever should be burned.",
+      "I spoke of school metaphysics posing as knowledge. A tale does not pose.",
       "This is a library, be careful!",
       "Calm yourself. It was rhetorical."
     ]
@@ -40234,12 +40234,12 @@ var KANT = {
   claims: claims([
     [
       "The only thing good without qualification is a good will.",
-      "A well-meaning fool can wreck lives. 'Good' surely has to answer to what gets done.",
+      "A well-meaning fool can wreck many lives. Surely 'good' has to answer to what actually gets done.",
       "I said the will shines like a jewel though it achieves nothing. To the drowned, a poor jewel.",
-      "Happiness is the only good.",
-      "The happiness of a villain? Does it please you to see it?",
-      "Good looks are good without qualification.",
-      "A handsome poisoner is thereby worse.",
+      "A good will matters, but only because people with good wills usually produce good results.",
+      "Then it is good for something, hence with qualification. You deny me and call it agreement.",
+      "Every virtue is good without limit, so courage and intelligence belong on your list as well.",
+      "The cool courage of a villain makes him worse. Did you not see him coming?",
       "Nothing is good, it's all relative.",
       "Is that judgement relative too? Then I need not attend."
     ],
@@ -40247,10 +40247,10 @@ var KANT = {
       "Act only on a maxim you could will to be a universal law.",
       "Narrow the maxim enough and nearly anything passes: 'lie when named Bob on a Tuesday.'",
       "I meant the real maxim of the act. Telling which one is real... my test does not tell me.",
-      "What if everyone did everything?",
-      "Then you have not stated a maxim, only a din.",
-      "Laws are made by parliament.",
-      "I speak of the law you give yourself. Parliament may rest.",
+      "The test fails because not everyone would actually follow a universal law even if you made one.",
+      "I ask what you could will, not what they will do. This is no forecast.",
+      "Universalising just asks what would happen if all did it, and whether we'd like the result.",
+      "Like! You turn my test of reason into a poll of your appetites.",
       "My maxim: nap always.",
       "You could will a universal nap? Who would fetch the pillows?"
     ],
@@ -40258,21 +40258,21 @@ var KANT = {
       "Never lie, not even to a murderer who asks where your friend is hiding.",
       "Then you help the murder to protect your own clean hands. My maxim can be 'deceive killers.'",
       "I wrote that the liar answers for what follows, and the truth-teller does not. It reads badly now.",
-      "Lying is fine whenever convenient.",
-      "Then no one can believe you, including now.",
-      "I'd just say 'no comment'.",
-      "An evasion. He takes it as yes and searches the cupboard.",
+      "Lying to him is fine because the consequences of the truth would be far worse for your friend.",
+      "From where I stand you have not argued, only weighed. Why may results suspend a duty?",
+      "He has lost his rights by being a murderer, so you owe him nothing and may do as you please.",
+      "Whether he is owed it is not my point. The lie wrongs humanity, I said. Answer that.",
       "What friend? I have none.",
       "Then you have told me a sad truth, but dodged the case."
     ],
     [
       "Treat humanity never merely as a means, but always also as an end.",
-      "It only shields rational agents. What about infants, or a suffering animal?",
+      "Then it only shields rational agents. What about human infants, or an animal that can suffer?",
       "I made kindness to dogs a training for kindness to men. The dog is owed nothing by me. Hm.",
-      "I use my barista as a means.",
-      "Also as an end, I trust, if you say thank you.",
-      "Ends justify the means.",
-      "You have inverted the sentence and lost the sense.",
+      "We use people constantly, so the principle condemns all trade and can't possibly be right.",
+      "Merely as a means, I wrote. You have dropped the one word that does the work.",
+      "People are ends because they can suffer, so whatever suffers has exactly the same standing.",
+      "A conclusion you may wish, but my ground is reason. Argue for yours; do not swap it in.",
       "I am an end. The end.",
       "Of this conversation, I hope not."
     ],
@@ -40280,76 +40280,76 @@ var KANT = {
       "An act has moral worth only if done from duty, not from inclination.",
       "Then someone who helps gladly is worth less than one who helps grudgingly. That's backward.",
       "Schiller teased me: I serve my friends, alas, with pleasure. You have revived the poet.",
-      "Duty is boring.",
-      "That is rather why it can be trusted.",
-      "I only do things I feel like.",
-      "Then you are pushed about like a turnspit.",
+      "Inclination is better, because people who help from love help more often and with more warmth.",
+      "More often, while the mood lasts. I asked what makes it moral, not frequent.",
+      "There is no such thing as duty, only inclinations we give a solemn name to sound important.",
+      "You assert it. The man who keeps his word at his own cost suggests otherwise.",
       "I did my duty, I recycled.",
       "Did you do it from duty, or to be seen? Look closely."
     ],
     [
       "You can never know things in themselves, only things as they appear to you.",
-      "You say they exist and cause our appearances. That is knowing something about them.",
+      "You say they exist and cause our appearances. But that is already knowing something about them.",
       "Cause is a category for appearances only, and I applied it beyond. Jacobi got there too.",
-      "I know things perfectly well.",
-      "As they appear. You have agreed with me loudly.",
-      "Then nothing is real.",
-      "Empirically quite real. You have not read the second edition.",
+      "We know things in themselves through science, which looks behind appearances to the atoms.",
+      "Your atoms are in space and time, and measured. Appearances still, only small ones.",
+      "If we can't know things in themselves, then we can't have any real knowledge of anything.",
+      "Real within experience, and necessarily so. You mourn a thing you never needed.",
       "I'd like to meet a thing in itself.",
       "It does not receive visitors."
     ],
     [
       "Space and time are not out there. They are forms our sensibility brings to experience.",
-      "That our minds represent them doesn't rule out that they're also features of things.",
+      "That our minds represent them doesn't rule out that they are also real features of things.",
       "The neglected alternative. Trendelenburg. Both might hold, and I ran past the door.",
-      "But I can see space.",
-      "You see things in space. Show me space alone.",
-      "Time is money.",
-      "Franklin. An American. No.",
+      "Space and time are obviously out there, since clocks and rulers measure them very precisely.",
+      "They measure what appears in them. My claim is left entirely where it was.",
+      "They're ideas we learn in childhood by moving about and noticing what comes before what.",
+      'To notice "before" you must already have time. You learn with the very thing.',
       "So I wasn't late, time is in my head.",
       "In all our heads alike. You were late in every one."
     ],
     [
       "Euclid's geometry is certain before all experience, for it is the form of space itself.",
-      "Other consistent geometries exist, and physics finds that space really does curve.",
+      "Other perfectly consistent geometries exist, and physics finds that space really does curve.",
       "Curved! I drew it so straight. Then which is true is for measurement... that is very bad.",
-      "I failed geometry.",
-      "A fact about you, not about space.",
-      "Triangles are a social construct.",
-      "Construct one with four sides and return.",
+      "Euclid is certain because every measurement ever taken has agreed with it to the last digit.",
+      'Measurement gives "so far", never "must". You throw away what I prize.',
+      "Geometry is only a game of definitions, so it says nothing at all about space, true or false.",
+      "Then why does the bridge stand? You must say how your game keeps matching the world.",
       "Parallel lines meet at my house.",
       "Invite me. I have never left K\xF6nigsberg, so no."
     ],
     [
       "Because you ought, you can. Morality would be empty otherwise, so you must think yourself free.",
-      "Needing to think you're free to act isn't the same as being free.",
+      "Needing to think of yourself as free in order to act isn't the same thing as actually being free.",
       "A standpoint, not a proof. I said as much, rather quietly, near the end of the Groundwork.",
-      "I ought to fly, so I can.",
-      "Who says you ought to fly?",
-      "Determinism is true, so ought is nonsense.",
-      "Then you ought not to assert it. Awkward.",
+      "Ought doesn't imply can; people are often obliged to do what is quite beyond their power.",
+      "Show me the duty to lift this library. Blame stops where power does.",
+      "We know we are free because we feel ourselves choosing, and that feeling settles the matter.",
+      "A turnspit that felt itself would say as much. Feeling is appearance.",
       "I can't even.",
       "You can. You merely decline."
     ],
     [
       "The judgement 'this is beautiful' is disinterested, yet rightly demands that everyone agree.",
-      "If no concept can prove it, you can't demand agreement, only hope for it.",
+      "If no concept can ever prove it, you can't demand that others agree. You can only hope they will.",
       "'Demands' as if I had a warrant... I leaned on a common sense I could only presuppose.",
-      "Beauty is just my taste.",
-      "Then say 'agreeable'. Canary wine is agreeable.",
-      "Everything is beautiful.",
-      "Then the word has nothing left to do.",
+      "Beauty is in the object's proportions, so anyone who measures them must agree it is beautiful.",
+      "Then prove me into delight with your ruler. No one is argued into finding it fair.",
+      "Since people disagree about beauty, no one is entitled to expect agreement about anything.",
+      '"Anything"? We were on beauty. And quarrelling over it shows we expect something.',
       "You're not so beautiful yourself.",
       "Irrelevant. I am punctual."
     ],
     [
       "Punishment must be exacted because the crime deserves it, even if society were about to dissolve.",
-      "Suffering that helps no one only adds a second harm. Desert alone can't justify that.",
+      "Suffering that helps nobody just adds a second harm to the first. Desert alone can't justify it.",
       "The last murderer on the island... I was very sure. You ask who is better for it.",
-      "Forgive everybody always.",
-      "Then you treat the criminal as a child who chose nothing.",
-      "Make him write an essay.",
-      "Cruel and unusual. I mean that sincerely.",
+      "Punishment is only justified if it deters others, so desert does not come into it at all.",
+      "Then hang an innocent man where it deters. Desert comes in at once, does it not?",
+      "Punishing the guilty is just the victim's revenge, carried out by officials in fine coats.",
+      "Revenge has no measure. The law gives like for like and stops.",
       "I plead not guilty.",
       "You have not been charged. Interesting that you plead."
     ],
@@ -40357,10 +40357,10 @@ var KANT = {
       "Perpetual peace can come through a federation of free republics.",
       "Republics go to war often enough, sometimes for popular causes. Consent doesn't guarantee peace.",
       "I supposed those who must bleed would refuse. I did not allow for how they can be roused.",
-      "Peace is impossible, give up.",
-      "Then do you fight me out of nature, or choice?",
-      "World empire is better.",
-      "A graveyard of freedom. I considered it.",
+      "Federations fail because states only obey when forced, so a single world ruler is required.",
+      "A despot over all, to secure freedom? The remedy swallows the patient.",
+      "Peace will come from trade, so there is no need for republics or federations of any kind.",
+      "Merchants help. I have seen them finance wars with equal cheer.",
       "Peace, man.",
       "Perpetual peace is also a sign over a churchyard."
     ]
@@ -40386,21 +40386,21 @@ var MILL = {
       "Actions are right as they tend to promote happiness, wrong as they tend to produce the reverse.",
       "Then you could frame one innocent man to calm a mob. That's monstrous even if it adds up.",
       "I should say rules of justice serve utility best... but in your case they do not. Uncomfortable.",
-      "Right is whatever's legal.",
-      "Then no law could ever want reforming. I reformed several.",
-      "Happiness is overrated.",
-      "Rated against what? Name your rival end.",
+      "Happiness matters, but so much that each person should pursue only their own and let others be.",
+      "I count all, and yours as one. You have shrunk the sum to a single term.",
+      "Happiness can't be the standard, since it means only pleasure, a doctrine fit for swine.",
+      "I rank pleasures, and the swine's low. You attack Bentham's shadow.",
       "I promote my own happiness.",
       "Each person's counts as one. Yours is not the sum."
     ],
     [
       "The only proof that something is desirable is that people actually desire it.",
-      "'Visible' means can be seen; 'desirable' means worth desiring. The parallel breaks.",
+      "'Visible' means able to be seen, but 'desirable' means worth desiring. So your parallel breaks.",
       "Mr Moore will make a career of that sentence. I leaned rather hard on a suffix.",
-      "I desire nothing.",
-      "You desired to say so.",
-      "I desire cake, so cake is moral.",
-      "It is some evidence that cake is a good to you. Do not inflate it.",
+      "It's proof enough, because whatever people want must be good for them, or why want it?",
+      "That they want it shows they want it. Some want what poisons them.",
+      "Desire proves nothing, since desires are just caused by advertising and by one's upbringing.",
+      "Caused they may be. So is your sight, and you still trust there is a lamp.",
       "Proofs are for math.",
       "I said ultimate ends admit no strict proof, but one may still give reasons."
     ],
@@ -40408,10 +40408,10 @@ var MILL = {
       "It is better to be Socrates dissatisfied than a fool satisfied.",
       "If pleasure is the only good, 'higher quality' brings in a second standard you can't explain.",
       "I appealed to those who know both. But why they prefer it... may not be pleasure at all.",
-      "I'd rather be the fool.",
-      "Because you know only your own side of the question.",
-      "Socrates wasn't even dissatisfied.",
-      "A biographical quibble. Take the principle.",
+      "Socrates is better off because wise people are always happier in the end than foolish ones.",
+      "Always? I spoke of dissatisfaction on purpose. You make him cheerful to dodge the cost.",
+      "It's better because knowledge is good in itself, entirely apart from whether anyone enjoys it.",
+      "Then you have left my standard for another. I was trying to stay within it.",
       "Pigs are very intelligent.",
       "Then the pig may complain of my example, not you."
     ],
@@ -40419,21 +40419,21 @@ var MILL = {
       "Society may restrain you only to prevent harm to others. Over yourself you are sovereign.",
       "Almost anything I do to myself affects others somehow. The line can't be drawn so cleanly.",
       "My family, my creditors... I spoke of assignable obligations. The border is all fog.",
-      "Government should ban bad habits.",
-      "For your own good? That is precisely what I deny.",
-      "I harm no one by singing.",
-      "Your neighbours have not testified.",
+      "Society may also restrain you for your own good, since you do not always know your interest.",
+      "Who knows it better, and by what warrant? The mistake he makes is at least his.",
+      "Liberty means no restraint at all, so even harm to others is no business of the law's.",
+      "Your fist ends where my nose begins. You have struck out the one exception.",
       "I'm sovereign, so no library fines.",
       "The book belongs to others. Pay."
     ],
     [
       "Never silence an opinion. It may be true, and if false, contest with it keeps truth alive.",
-      "Open contest doesn't reliably favour truth. Loud falsehoods can bury it for generations.",
+      "Open contest doesn't reliably favour the truth. Loud falsehoods can bury it for generations.",
       "I did call it a pleasant falsehood that truth always triumphs... and then I counted on it.",
-      "Ban what's wrong.",
-      "Infallibility! You assume it in a sentence.",
-      "All opinions are equally true.",
-      "Then mine that yours is false is true. Enjoy it.",
+      "Silence it if it's surely false, because hearing falsehoods only confuses ordinary people.",
+      "Surely? Every age was sure, and burned accordingly.",
+      "All views deserve equal respect, so no one should ever argue that another view is mistaken.",
+      "I ask that they be heard so that they may be contested. You ask them to be left alone.",
       "My opinion is silence.",
       "You are not maintaining it well."
     ],
@@ -40441,21 +40441,21 @@ var MILL = {
       "The general happiness is good to the aggregate, since each person's happiness is good to each.",
       "Each wanting their own doesn't give anyone a reason to want the total.",
       "Composition. I explained in a letter that I meant something less. Alas, I printed something more.",
-      "Aggregate is a kind of gravel.",
-      "It is also a sum. Attend.",
-      "I don't care about the aggregate.",
-      "Then you have described selfishness, not refuted morality.",
+      "It follows, because a society is nothing more than its members added up, so their goods add too.",
+      "Added, yes. Why each member should care for the sum, you have not said.",
+      "It fails since happiness differs for each person and so can never be added up at all.",
+      "You add it whenever you choose the dish most at table will like.",
       "Math checks out to me.",
       "Then you have not checked it."
     ],
     [
       "In the higher faculties, those who know both pleasures prefer the higher. Their verdict is final.",
-      "Many who know both pick the lower most evenings. Your judges don't vote as you say.",
+      "Plenty who know both still pick the lower one most evenings. Your judges don't vote as you say.",
       "Men lose the capacity, I said, from want of time. Every evening? Perhaps I was generous.",
-      "Poetry is objectively boring.",
-      "I was saved from despair by Wordsworth. Sit down.",
-      "Only experts get pleasure.",
-      "I did not say that. I said they may compare.",
+      "Their verdict isn't final, because experts are snobs who prefer whatever is hardest to get.",
+      "You impeach the judges by their motives. Show they have not known both.",
+      "No pleasure is higher than another; only the amount matters, so pushpin equals poetry.",
+      "Bentham's view, stoutly put. You have declared against me, not shown me wrong.",
       "I've known both, I choose snacks.",
       "Have you known the higher one? Be honest."
     ],
@@ -40463,10 +40463,10 @@ var MILL = {
       "The subjection of women is wrong in itself and a chief hindrance to human improvement.",
       "Agreed. Yet you expected most wives to keep the house. That keeps the dependence you attack.",
       "Harriet argued further than I did on that. I ought to have listened to the end.",
-      "Women had it fine.",
-      "Name the man who would trade places.",
-      "Sure, but improvement is a myth.",
-      "Then why are you in graduate school?",
+      "Women differ in nature, so their position reflects what they are suited for and want.",
+      "What is their nature, seen only under constraint? No one has yet had the chance to know.",
+      "It's wrong, but it hinders nothing, since men have made great progress under it for ages.",
+      "With half the minds locked in the pantry. You cannot count what was not permitted.",
       "I for one do all my own laundry.",
       "Commendable, and very recent, I suspect."
     ],
@@ -40474,32 +40474,32 @@ var MILL = {
       "Despotism is a legitimate way to govern barbarians, provided the end be their improvement.",
       "That hands the ruler the right to decide who's a child. It betrays your own principle.",
       "I spent thirty-five years at the East India Company. It is possible my vision was not disinterested.",
-      "Despotism is fine for everyone.",
-      "Then burn my book, and mind the sovereignty of the individual.",
-      "Who are you calling a barbarian?",
-      "A heated question, which deserves a cooler argument.",
+      "It's legitimate as long as the despot sincerely means well and believes he is improving them.",
+      "Sincerity! The inquisitor had it by the barrel.",
+      "No despotism is ever right because all cultures are equally advanced in every respect.",
+      "You defeat me by a claim you cannot show, and I had a better weak spot than that.",
       "Improvement sounds like homework.",
       "It is. You have some overdue."
     ],
     [
       "A good life can be calculated: more happiness, fairly counted, is always better.",
-      "A huge crowd of barely-content lives would then beat a small flourishing one.",
+      "Then a vast crowd of barely contented lives would beat a small group who truly flourish.",
       "Enough oysters outweigh a few poets... I had not thought to multiply the people.",
-      "Happiness can't be measured, so give up.",
-      "We judge more and less every day without a ruler.",
-      "I'd give my life an 8.",
-      "On whose scale? Show the units, or not at all.",
+      "It can't be calculated, because we never know enough, so happiness should not guide anything.",
+      "We never know enough to sail, and yet we do. Uncertainty is not ignorance.",
+      "Total happiness is wrong since only the worst-off matter and the rest count for nothing.",
+      "So a great joy to thousands weighs less than a pinprick to one. Are you prepared for that?",
       "Count me twice.",
       "Each counts for one. Bentham insisted."
     ],
     [
       "Names are nothing: a proper name denotes its object but connotes no attribute.",
-      "Then 'Tully is Cicero' would tell us nothing new, yet people learn it.",
+      "Then 'Tully is Cicero' could never tell us anything new, yet people really do learn from it.",
       "A man may know one mark and not the other... Frege will want two things where I gave one.",
-      "My name means 'gift'.",
-      "In another tongue. It does not say you are one.",
-      "Names are destiny.",
-      "Then every Smith would be at the forge.",
+      'Names do connote: "Dartmouth" tells you that the town stands at the mouth of the Dart.',
+      "It told the founders. Let the river shift and the town keeps its name.",
+      "A name means whatever the speaker pictures, so each man has his own Cicero in his head.",
+      "Then we never speak of the man, only of our portraits of him. He would object.",
       "What's in a name?",
       "A poet's question, and not an objection."
     ],
@@ -40507,10 +40507,10 @@ var MILL = {
       "In all doubts of conduct, ask what brings the greatest good, and the answer will guide you.",
       "No one can trace all consequences. The rule may give no guidance at all.",
       "Sailors use the Almanac and do not compute the heavens... but you ask who checked the Almanac.",
-      "I just flip a coin.",
-      "An admirably swift method of being wrong half the time.",
-      "Ask what mum would say.",
-      "Custom. Sometimes wise, never self-certifying.",
+      "Rules of thumb are useless, so each act must be calculated afresh from the very beginning.",
+      "And miss the drowning child while doing sums. The calculation itself advises rules.",
+      "The rule is wrong because conscience tells us directly what is right, with no weighing needed.",
+      "Whose conscience? Each age's told it something different, very directly.",
       "The greatest good is leaving now.",
       "For you, possibly. Count the rest of us."
     ]
@@ -40536,32 +40536,32 @@ var MARX = {
       "The history of all hitherto existing society is the history of class struggles.",
       "Religious and national conflicts often cut straight across class. It isn't all one struggle.",
       "Workers slaughtering workers under flags... I called it false consciousness, which is a convenient drawer.",
-      "History is mostly dates.",
-      "Dates of what? Who ploughed, and who took the sheaves?",
-      "My class struggles are at 9am.",
-      "Proletarian humour. It will not overthrow anything.",
+      "Class matters, but history is really driven by ideas, which come first and move the classes.",
+      "You stand me back on my head. Where did the ideas get their bread?",
+      "There were no classes before factories, so the claim cannot apply to most of human history.",
+      "Patrician and plebeian, lord and serf. Did you think they were on good terms?",
       "History is made by great men.",
       "Who fed them? Who carried their trunks?"
     ],
     [
       "It is not consciousness that determines being, but social being that determines consciousness.",
-      "Then your own theory is just a product of your position. Why should anyone believe it?",
+      "Then your own theory is only a product of your own position. So why should anyone believe it?",
       "I, a doctor of philosophy kept by a manufacturer's son... You may leave my rent out of it.",
-      "I decide what I think.",
-      "In a language you did not choose, after lunch you could afford.",
-      "Consciousness doesn't exist.",
-      "Then whom am I agitating?",
+      "Social being shapes us, but each person can simply step outside it by thinking hard enough.",
+      "Step out onto what? Even your hardest thought is in borrowed words.",
+      "If being determines consciousness, nobody can ever change anything, so why write pamphlets?",
+      "Men make history, though not as they please. You have left out half.",
       "My being determines naps.",
       "A materialism of the meanest kind."
     ],
     [
       "A commodity's value is the socially necessary labour time required to produce it.",
-      "A rare wine gains value sitting untouched. Demand and scarcity do work labour doesn't.",
+      "A rare wine gains value while sitting untouched. Demand and scarcity do work labour doesn't.",
       "Wine! I set such things aside as exceptions. You keep bringing the exceptions to the table.",
-      "Price is whatever it says on the tag.",
-      "Price! Did I not distinguish them for three hundred pages?",
-      "My essay took forever so it's valuable.",
-      "Socially necessary time, not your dawdling.",
+      "Value is set by how useful a thing is, since no one pays for what they have no use for.",
+      "Use is the condition. Air is most useful. What does it fetch?",
+      "Value is whatever buyer and seller agree on, so there's nothing behind the price to explain.",
+      "Why do they agree near the same sum year on year? Something holds it there.",
       "Everything is free if you're quick.",
       "That is primitive accumulation, and I disapprove."
     ],
@@ -40569,21 +40569,21 @@ var MARX = {
       "Profit is surplus value: the worker is paid less than the value their labour creates.",
       "Owners also risk, organise and wait. If those add value, the gap isn't all taken from workers.",
       "The capitalist as labourer of superintendence... I mocked him. I did not quite dismiss him.",
-      "Profit is greed, simple.",
-      "Simple! It is a relation, not a vice. The kindest owner extracts it.",
-      "Workers should be grateful.",
-      "Come and say it on the factory floor.",
+      "Profit comes from selling dear and buying cheap, so it is made in the market, not the workshop.",
+      "What one gains by cheating, another loses. A whole class cannot cheat itself rich.",
+      "There's no exploitation because the worker agreed to the wage and was free to refuse it.",
+      "Free to refuse, and free to starve. You have described the door, not the room.",
       "I make no profit and am happy.",
       "You are a graduate student. You make it for others."
     ],
     [
       "The rate of profit tends to fall, and with it capitalism undermines itself.",
-      "Cheaper machines and new industries can offset it for good. A tendency isn't a destiny.",
+      "Cheaper machines and whole new industries can offset it for good. A tendency isn't a destiny.",
       "Counteracting tendencies. I listed them honestly and then bet against them for Engels's money.",
-      "Profits are up, you're wrong.",
-      "One good quarter refutes nothing about a tendency.",
-      "What goes up must come down.",
-      "That is gravity. I require dialectics.",
+      "The rate can't fall, because capitalists would simply raise prices to keep it where it was.",
+      "All of them, against one another? Each undersells his neighbour.",
+      "Falling profits prove collapse must come within a few years, so nothing needs to be done.",
+      "Even I learned to stop naming the year. You outdo me in the wrong direction.",
       "My rate of everything is falling.",
       "Sympathies. Join a union."
     ],
@@ -40591,21 +40591,21 @@ var MARX = {
       "The workers will be driven to ever greater misery until they overthrow the system.",
       "Real wages rose for generations, and reforms took the edge off. Revolt didn't follow.",
       "They got the weekend and lost interest... I wrote of misery relative as well, but the barricades are thin.",
-      "Workers love their jobs.",
-      "Then why do they watch the clock?",
-      "Revolution happened, I saw it.",
-      "In the countries I least expected, you will note.",
+      "Misery won't bring revolt because workers are naturally content with whatever they are given.",
+      "Naturally? Then whence every strike? You explain too little by nature.",
+      "Revolt fails only because agitators have not yet explained the matter clearly enough.",
+      "I have explained it at enormous length. Do not flatter the pamphlet.",
       "I'm too miserable to revolt.",
       "Misery alone was never the plan. Organise."
     ],
     [
       "Religion is the opium of the people.",
-      "Faith has also fuelled revolts and abolition. It doesn't only sedate.",
+      "But faith has also fuelled revolts and the abolition of slavery. It doesn't only sedate people.",
       "M\xFCnzer and his peasants... Engels wrote a whole book. I cannot say I never read it.",
-      "Religion is great actually.",
-      "Is that an argument, or a dose?",
-      "Opium is illegal.",
-      "In my day it was at the chemist. Keep up.",
+      "Religion is opium, so abolish the churches and people will at once see their real condition.",
+      "Tear the flower from the chain and the chain remains. I said so in the same pages.",
+      "It isn't opium, since believers are often poorer and unhappier than those who do not believe.",
+      "The sickest take the most. You have argued for the drug's necessity.",
       "My opium is streaming.",
       "Precisely my point, and no objection to it."
     ],
@@ -40613,10 +40613,10 @@ var MARX = {
       "Under wage labour you are alienated: from your product, your work, your fellows and yourself.",
       "Some wage earners love and shape their work. The wage itself can't be what alienates.",
       "The contented craftsman on a salary... I should say he is lucky. Luck is not a category of mine.",
-      "I'm not alienated, I have a badge.",
-      "The badge is the first symptom.",
-      "Aliens aren't real.",
-      "Get out.",
+      "Alienation is just unhappiness, and a higher wage would cure it in nearly every case.",
+      "A better paid slave. The product still confronts him as a stranger's.",
+      "Work has always been miserable, so nothing about wage labour makes it any different.",
+      "The potter who owned his wheel and pot was tired, not estranged.",
       "I feel connected to my spreadsheet.",
       "Poor thing. That is the fetishism."
     ],
@@ -40624,10 +40624,10 @@ var MARX = {
       "The state is but a committee for managing the common affairs of the bourgeoisie.",
       "States have taxed owners and banned child labour against their will. It isn't just their tool.",
       "The Factory Acts. I praised them at length, which was awkward for the committee.",
-      "The government is just lizards.",
-      "Please do not bring that to my meeting.",
-      "I love committees.",
-      "You are alone in history.",
+      "The state is neutral because everyone gets one vote, whether they own a mill or sweep it.",
+      "One vote each, and who owns the newspapers? Equality at the box only.",
+      "States are run by greedy individuals, so electing better people would settle the matter.",
+      "A committee of saints must still keep credit sound, or fall.",
       "Abolish it by Tuesday.",
       "It withers. It is not snipped."
     ],
@@ -40635,32 +40635,32 @@ var MARX = {
       "Communism's theory may be summed up in one sentence: abolition of private property.",
       "Without prices or owners, who knows what to make, and how much? Planners can't gather it all.",
       "I declined to write recipes for the cook-shops of the future. You say the cooks will starve.",
-      "Then who gets my toothbrush?",
-      "Private property in means of production. Keep the toothbrush.",
-      "Sharing is caring.",
-      "Spare me. I am doing political economy.",
+      "Abolition is wrong because people will not work unless they can keep what they produce.",
+      "They do not keep it now. Look at who goes home with the cloth.",
+      "Property is natural, as even a child grabs a toy, so no system could ever do without it.",
+      "The child grabs; he does not collect rent on it from the other children.",
       "I already own nothing.",
       "Then you have nothing to lose, and are still sitting down."
     ],
     [
       "From each according to ability, to each according to needs.",
-      "Who judges ability and need? Whoever does holds enormous power over everyone.",
+      "And who judges each one's ability and need? Whoever does holds enormous power over everyone else.",
       "In the higher phase it judges itself... I did not say how. I rather hoped the phase would.",
-      "I need a yacht.",
-      "That is a want, and a vulgar one.",
-      "My ability is zero.",
-      "Then you shall be fed anyway, and take it seriously.",
+      "It can't work because people have no needs in common, so there is nothing to distribute.",
+      "Bread, roof, physic. You will find the list tediously alike.",
+      "To each according to effort would be fairer, so your formula simply rewards the idle.",
+      "That is my lower phase. You present me with my own first step as a wall.",
       "Each according to vibes.",
       "Utopian. I spent years shouting at utopians."
     ],
     [
       "Capitalism's fall and the victory of the proletariat are equally inevitable.",
-      "If it's inevitable, why organise? And if it needs organising, it can fail.",
+      "If it really is inevitable, why bother organising? And if it needs organising, it can fail.",
       "Midwives shorten the birth pangs, I said. But you ask whether there is certainly a child.",
-      "Nothing is inevitable except taxes.",
-      "And death. Franklin again, or close. No.",
-      "I'll wait for it at home.",
-      "And it will find you there, renting.",
+      "It isn't inevitable, because capitalism is the natural way for free people to trade.",
+      "Natural since when? Ask the monk, the serf, the guildsman.",
+      "It's inevitable only if workers are clever enough, and there is no sign that they are.",
+      "You insult my class and leave my logic unexamined.",
       "Capitalism won, game over.",
       "History has not filed its final draft."
     ]
@@ -40686,21 +40686,21 @@ var KIERKEGAARD = {
       "Truth is subjectivity: how passionately you hold it matters more than what you hold.",
       "A man can cling with all his heart to something false and cruel. Passion can't sort those.",
       "I said the heathen praying truly before an idol was nearer God... I did not ask which idol.",
-      "Truth is just facts.",
-      "You know a thousand facts. Have they told you how to live this afternoon?",
-      "I'm passionate about snacks.",
-      "An aesthetic passion. It will sour by evening.",
+      "Truth is objective fact, so passion only clouds it and the cool observer sees most clearly.",
+      "Of mathematics, yes. Does your cool observer know how to marry, or to die?",
+      "Every passionate belief is true for the one who holds it, so none of them can be mistaken.",
+      "I praised inwardness, not infallibility. You have made every fanatic right.",
       "There is no truth.",
       "Said with such indifference that even I cannot use you."
     ],
     [
       "Faith requires a leap. No amount of reasoning carries you across.",
-      "If reason can't guide the leap, why leap this way and not into any other faith?",
+      "If reason can't guide the leap at all, why leap this way and not into any other faith?",
       "Over seventy thousand fathoms, and you ask why these fathoms. I have only that I was called.",
-      "Just don't jump.",
-      "Refusing is also a leap. You have merely not looked down.",
-      "Science has bridged it.",
-      "Science approximates forever. One cannot base a life on the next edition.",
+      "Faith needs no leap, since the historical evidence, properly weighed, makes it very probable.",
+      "Very probable! Would you die for a sixty percent? The approximation never arrives.",
+      "Leaping is irrational, so a reasonable person should never commit to anything unproven.",
+      "Then never marry, never befriend, never rise. You are reasonably in bed.",
       "I have bad knees.",
       "Wit is the refuge of one who stands at the edge."
     ],
@@ -40708,32 +40708,32 @@ var KIERKEGAARD = {
       "Abraham, willing to sacrifice Isaac, is the knight of faith. Faith can suspend the ethical.",
       "A man who hears a command to kill has better grounds to doubt the voice than the ethics.",
       "I wrote that he could not speak, could justify nothing. You say: then perhaps he should not act.",
-      "Abraham was fine, it worked out.",
-      "The outcome! The lecturers' favourite hiding place.",
-      "That's messed up.",
-      "Yes. Feeling it is the start, not the whole of an argument.",
+      "Abraham is justified because God commands it, and whatever is commanded is simply ethical.",
+      "Then there is nothing to tremble at. You have abolished the fear and with it the faith.",
+      "He is just a murderer, because every act must be judged by the same public standard.",
+      "You say what the universal says. I asked whether there is anything above it. Argue that.",
       "I'd sacrifice my thesis.",
       "Would you? Without expecting it back? I thought not."
     ],
     [
       "Anxiety is the dizziness of freedom.",
-      "Much anxiety is body chemistry with no choice in sight. It can't all be freedom.",
+      "A good deal of anxiety is body chemistry with no choice anywhere in sight. Not all of it is freedom.",
       "You would give the dizziness to a physician. I had troubles he could not reach, but not all are mine.",
-      "Just relax.",
-      "The most anxious sentence in any language.",
-      "I'm not free, so I'm calm.",
-      "Calm like a stone. Is that your ambition?",
+      "Anxiety is fear of some particular danger, so finding the danger will make it go away.",
+      "Fear has an object. What I mean stares at possibility itself.",
+      "Anxiety is wholly bad, a defect to be removed so that people can choose in peace.",
+      "Remove it and you remove the sense that you could do otherwise.",
       "I'm dizzy, I skipped lunch.",
       "Then eat, and afterwards you will still have to choose."
     ],
     [
       "The crowd is untruth. Only the single individual matters.",
-      "We learn to be individuals from other people, and some truths are only checked together.",
+      "We learn to be individuals from other people, and some truths can only be checked together.",
       "I had a father, a language, a congregation... and wrote as though I hatched alone in Copenhagen.",
-      "Crowds are usually right.",
-      "They chose Barabbas.",
-      "I love crowds, especially concerts.",
-      "Where you may lose yourself. You say it as a merit.",
+      "The individual is untruth, since any single person errs far more often than many together.",
+      "At guessing the weight of an ox, perhaps. Who repents as a crowd?",
+      "Only the individual exists, so obligations to other people are merely the crowd in disguise.",
+      "The neighbour is an individual too. You use me to be rid of him.",
       "Then stop publishing to one.",
       "I wrote for 'that individual'. Though I did hope several would buy."
     ],
@@ -40741,10 +40741,10 @@ var KIERKEGAARD = {
       "Despair is the sickness unto death, and most are in it without knowing.",
       "If someone can despair while perfectly content, nothing could ever show you're wrong.",
       "The happiest the most sick... I have arranged it so no patient may contradict the doctor.",
-      "I'm fine, thanks.",
-      "The commonest symptom.",
-      "Death cures it.",
-      "The torment is precisely that it does not.",
+      "Despair is just sadness, so those who don't feel sad cannot possibly be in despair.",
+      "The merry man who will not be himself is deepest in. You have missed the sickness.",
+      "Everyone is in despair, so it isn't a sickness at all, merely what being alive is like.",
+      "Universal colds are still colds. And I spoke of a cure.",
       "Have you tried yoga?",
       "You would stretch the finite and leave the infinite cramped."
     ],
@@ -40752,65 +40752,65 @@ var KIERKEGAARD = {
       "The aesthetic life, chasing the interesting, ends in boredom. You must choose the ethical.",
       "'You must choose' argues nothing. An aesthete can ask why his values should count for less.",
       "Judge William sermonises and A yawns. I let neither win, you know. You have found the gap.",
-      "Fun never gets boring.",
-      "Said by one who has not yet reached his second season.",
-      "Boredom is the root of all evil.",
-      "You are quoting my pseudonym at me. Flattering, not refuting.",
+      "The ethical life is just as boring, with its duties, so it offers the aesthete nothing.",
+      "Dull from outside. The husband's repetition deepens; yours merely recurs.",
+      "The aesthete should seek better variety, rotating pleasures wisely, and boredom is cured.",
+      "You have reinvented my young man's crop rotation. See how it ended.",
       "I chose the aesthetic, look at this scarf.",
       "It is a good scarf. It will not love you."
     ],
     [
       "Life can only be understood backwards, but it must be lived forwards.",
-      "We test beliefs ahead too: predict, act, and see. Understanding isn't only hindsight.",
+      "We test beliefs going forward too: predict, act and see. Understanding isn't only hindsight.",
       "To forecast is a thin understanding, not of one's own life... yet not nothing. Very well.",
-      "I understand nothing either way.",
-      "Then you lag in both directions.",
-      "I live backwards, I nap first.",
-      "A sequence, not a philosophy.",
+      "We can understand forwards too, since science predicts what will happen with great precision.",
+      "It predicts eclipses. It cannot tell you what you will have meant.",
+      "Understanding isn't needed; a person should act on instinct and never look back at all.",
+      "Then you repeat yourself without knowing it. That is not living forwards.",
       "Time is an illusion.",
       "Your deadline disagrees."
     ],
     [
       "To love the neighbour is a duty. Only duty can make love secure against change.",
-      "A spouse who says 'I love you because I must' has missed what love is for.",
+      "A spouse who says 'I love you only because I must' has quite missed what love is for.",
       "I broke my engagement to keep the higher... and she married another. Do not ask me about love.",
-      "Love is chemicals.",
-      "Then thank your chemicals and see if they are obliged to stay.",
-      "I love my neighbour, he has a dog.",
-      "You love the dog. Admit it.",
+      "Love can't be a duty because feelings can't be commanded, and love is nothing but a feeling.",
+      '"Nothing but" is your whole argument, and the very thing I deny.',
+      "Duty makes love secure, but it should be owed only to those who deserve it by their conduct.",
+      "Then it changes when they do. You give back the security I offered.",
       "Duty and love never mix.",
       "An assertion. My Works of Love are some four hundred pages."
     ],
     [
       "Christendom is an illusion: where all are Christians by custom, no one is.",
-      "A faith lived quietly in ordinary habits can be real. Drama isn't the measure.",
+      "A faith lived quietly in ordinary habits can be perfectly real. Drama isn't the measure of it.",
       "My knight of faith looked like a tax collector... I forgot him when I attacked the pastors.",
-      "Everyone's born something.",
-      "Born! One is not born into inwardness.",
-      "I only go at Christmas.",
-      "You are the very thing I describe.",
+      "Christendom is real because most people sincerely say they believe, and we should trust them.",
+      "They say it as they give their address. Saying is what costs nothing.",
+      "It's an illusion because all religion is false, so no one anywhere can be a Christian.",
+      "You agree for a reason I would reject, which is no agreement at all.",
       "Churches have nice windows.",
       "So does this library. It saves no one."
     ],
     [
       "The system builder erects a vast palace and lives in a shed beside it.",
-      "A system can be incomplete and still shelter truths. Mockery doesn't show it's false.",
+      "A system can be unfinished and still shelter real truths. Mocking the builder won't show it false.",
       "Hegel... I have laughed so long at the man's house that I forgot to examine a single beam.",
-      "Sheds are nice.",
-      "Then you will be at home in philosophy.",
-      "I live in a shared flat.",
-      "Then you have not even a shed to be ashamed of.",
+      "Systems are fine; Hegel simply hadn't finished, and a completed one would include him too.",
+      "Completed existence! When he finishes, he will be dead, and unable to read it.",
+      "The builder lives in a shed because thinking is useless, so nobody should build anything.",
+      "I do not forbid thought. I ask the thinker to notice where he sleeps.",
       "Systems are always right.",
       "Then where do you stand within yours, existing individual?"
     ],
     [
       "Silence is better than chatter. The present age reflects endlessly and does nothing.",
-      "You wrote thousands of pages of reflection. By your own measure, what did you do?",
+      "Yet you wrote thousands of pages of reflection. By your own measure, what did you ever do?",
       "I attacked the Church in the street, at the end... After a great many pages. Yes. After.",
-      "Let's be silent then.",
-      "You may begin. You have been unable for some while.",
-      "I love chatting.",
-      "The age embraces you.",
+      "Silence is empty, and talking things over is how any age ever gets round to acting.",
+      "This age talks a revolution into a committee and a committee into a supper.",
+      "Action is what matters, so anyone doing something is better off than anyone reflecting.",
+      "The busiest man I know has never once been present. Doing is not yet deciding.",
       "I did something, I microwaved lunch.",
       "Decisive. History trembles."
     ]
@@ -40834,45 +40834,45 @@ var NIETZSCHE = {
   claims: claims([
     [
       "God is dead. And we have killed him. The old values stand on nothing now.",
-      "Values needn't have stood on God at all. Care and fairness can have their own grounds.",
+      "Values needn't ever have stood on God at all. Care and fairness can have grounds of their own.",
       "You would keep the shadow and say it never needed the body. The English say this. Hm... argue on.",
-      "God's not dead, he's in the next room.",
-      "Then why do they all live as though filling in forms?",
-      "Who's God?",
-      "The last man blinks, and asks.",
+      "Values survive without God because people will always be decent; it is simply human nature.",
+      'Always! You have put "nature" on the vacant throne and knelt again.',
+      "Without God there really are no values, so anything at all is as good as anything else.",
+      "That is the nihilist I warned of. You fall into the pit and call it my house.",
       "I didn't kill anyone.",
       "You read one pamphlet of science and put your name to it."
     ],
     [
       "There are no facts, only interpretations.",
-      "Is that a fact? If it's only your interpretation, I'm free to take another.",
+      "And is that a fact? If it is only your own interpretation, I am perfectly free to take another.",
       "And if it is only interpretation, so much the better! ...No. You have made it merely one more noise.",
-      "Facts are facts.",
-      "A tautology in hobnailed boots.",
-      "Then 2+2 is whatever.",
-      "Even falsehoods must be useful to live. Yours is not.",
+      "There are facts, since science has discovered them, and science has no point of view at all.",
+      "No point of view? Then from where does it look? The priest said the same.",
+      "If all is interpretation, then every interpretation is exactly as good as every other one.",
+      "Did I say equal? Some are sickly and some strong. You flatten what I rank.",
       "I interpret that I win.",
       "You lack the strength to impose it."
     ],
     [
       "Your morality of pity and meekness is slave morality, born of the resentment of the weak.",
-      "Where an idea came from doesn't show it's false. That's the genetic fallacy.",
+      "Showing where an idea came from doesn't show that it's false. That is the genetic fallacy.",
       "I dig up its grandmother and you say the girl may still be honest. Damnably sober of you.",
-      "Meekness is nice.",
-      "Nice! The tombstone of a whole civilisation.",
-      "I'm a master, obviously.",
-      "A master does not say 'obviously' while wearing that cardigan.",
+      "Pity is good because it helps people, and whatever helps people cannot come from resentment.",
+      "Cannot? Much help is a way of standing over the helped. Look again.",
+      "Master morality is obviously worse, since it lets the strong do whatever they like to others.",
+      "You judge it by the very morality whose pedigree is in question.",
       "You're just bitter.",
       "Physician, you diagnose without examining the argument."
     ],
     [
       "All living things seek not merely to survive but to grow and overpower: will to power.",
-      "If kindness, cruelty and hiding all count as power, the theory forbids nothing.",
+      "If kindness, cruelty and hiding away all count as power, then your theory rules nothing out.",
       "A key that opens every door... is perhaps no key but a crowbar. I swing it even at myself.",
-      "I just want to survive.",
-      "Then you are not even trying to be alive.",
-      "Power is bad.",
-      "Says the will to seem good, which also wants to win.",
+      "The drive to survive is deeper, since the dead cannot overpower anyone or grow at all.",
+      "Needed first is not deepest. Men throw away survival for a victory, daily.",
+      "People mostly seek pleasure, not power, and this is shown by how they spend an evening.",
+      "Man does not seek happiness; only the Englishman does.",
       "My laptop's power is low.",
       "So is your spirit."
     ],
@@ -40880,32 +40880,32 @@ var NIETZSCHE = {
       "Live so that you would will this very life to recur eternally, every pain and every joy.",
       "If it recurs identically I can't remember it, so it can add no weight to this one.",
       "The demon whispers, and you say: then he has told me nothing new. Cold! Cold as a clerk.",
-      "Eternal recurrence is just reruns.",
-      "You have reduced the abyss to an evening's viewing.",
-      "Physics says it won't happen.",
-      "It is a test of you, not a timetable.",
+      "It's a fine test, because knowing it will all return is what would finally make my acts matter.",
+      "Knowing? I offered a question, not a cosmology. You wait for proof before saying Yes.",
+      "No one could affirm a life with real suffering in it, so the test condemns everyone equally.",
+      "Condemns you. Some have said it from a sickbed. Do not universalise your weakness.",
       "I'd skip the last Tuesday.",
       "Then you have not said Yes. You have edited."
     ],
     [
       "The overman creates his own values and no longer borrows them.",
-      "Anything you 'create' can't bind you if you can uncreate it at whim.",
+      "A value you simply 'create' can't bind you if you are free to uncreate it at a whim.",
       "I speak of discipline over years, not whim... yet what holds him on the bad day? Style? Hm.",
-      "I created a value: nachos.",
-      "The last man has invented a snack and is pleased.",
-      "Superman is a comic.",
-      "Read less of your century.",
+      "The overman is impossible, since every value anyone holds was borrowed from somewhere.",
+      "Borrowed wood, a new ship. You mistake materials for the building.",
+      "Creating values means doing as you please, so it is only an excuse for selfishness.",
+      "He who cannot command himself is commanded. Your pleaser is a slave to his pleasing.",
       "Follow the rules, it's safer.",
       "Safety! The highest value of the cow."
     ],
     [
       "The will to truth is itself a prejudice. Why not untruth, if it serves life?",
-      "To know untruth serves life, you'd need that to be true. Truth sneaks back in.",
+      "To know that untruth serves life, you would need that to be true. So truth sneaks back in.",
       "So even we godless ones still take our fire from Plato's old flame. I wrote that. You use it on me.",
-      "Lying is wrong.",
-      "By which tablet? I have broken it.",
-      "Okay, I'll believe anything.",
-      "Then you are not a free spirit but an open drain.",
+      "Untruth never serves life, because people who believe falsehoods soon walk off cliffs.",
+      'Some falsehoods, some cliffs. The fiction of a lasting "I" has walked very far.',
+      "Truth is valuable because God is truth, and to deceive is therefore always to sin.",
+      "You answer my question with the corpse I buried in the last one.",
       "Truth is overrated.",
       "Do not agree with me. I cannot bear it."
     ],
@@ -40913,54 +40913,54 @@ var NIETZSCHE = {
       "The philosophers' 'real world' behind appearances is a fable. Only this world is.",
       "Then you owe an account of illusion. Without any contrast, 'appearance' means nothing.",
       "I said so! With the true world we abolished the apparent. You ask what is left to call it. Noon.",
-      "I prefer the other world.",
-      "Then go. It has no coffee.",
-      "Appearances are deceiving.",
-      "A proverb. My hammer rings hollow on it.",
+      "There is a true world, because mathematics shows us things that never change at all.",
+      "Plato's ghost, with a slate. You restate the fable with numbers in it.",
+      "Only this world is real, as physics proves, since matter is what truly lies behind it.",
+      '"Behind"! You have built a new back-world out of little billiard balls.',
       "The real world is after grad school.",
       "A fable also. The oldest of all."
     ],
     [
       "Without music, life would be a mistake. Art justifies existence.",
-      "A beautiful spectacle doesn't justify the suffering to the one who suffers it.",
+      "A beautiful spectacle does nothing to justify the suffering to the very one who suffers it.",
       "I, who could not leave my bed for the pain, said Yes anyway. You say my Yes does not speak for them.",
-      "I don't like music.",
-      "Then you are the mistake in question.",
-      "Which music? Wagner?",
-      "Do not say that name in this room.",
+      "Life without music would be fine, since what justifies existence is being of use to others.",
+      "Of use to others who are of use to others. At the end of this chain, who sings?",
+      "Art is only an escape, a pleasant lie that lets us forget how bad things really are.",
+      "Only? The Greek looked into the abyss and made tragedy. Did he look away?",
       "Podcasts justify existence.",
       "I have never wanted to be dead more, or God to be alive."
     ],
     [
       "Consciousness is a late, weak surface. The body does the real thinking.",
-      "Your late, weak consciousness wrote a very careful argument for that.",
+      "Yet your late, weak consciousness has just written a very careful argument for that.",
       "A surface writing about depths... I wrote it walking, with my legs! And yet the pen was not asleep.",
-      "My brain is in my head.",
-      "A geography lesson. Thank you.",
-      "So I needn't think.",
-      "You have anticipated the advice and overdone it.",
+      "Consciousness does all the thinking, since I can watch myself reasoning step by step.",
+      "You watch the captions. A thought comes when it wishes, not when you wish.",
+      "The body is mere machinery, so it can't think, and thought must be something else entirely.",
+      '"Mere"! There is more reason in your body than in your best wisdom.',
       "My body wants a nap.",
       "For once, obey a philosopher inside you."
     ],
     [
       "Praise selfishness! The pale cultivation of the neighbour is flight from oneself.",
-      "Your own great ones need teachers and friends. Fleeing others can cripple the self too.",
+      "Even your great ones need teachers and friends. Fleeing others can cripple the self as well.",
       "I praised friendship and walked alone in the Engadine. You have found where it chafed.",
-      "Selfish is rude.",
-      "Rude! I have been called worse by my sister's friends.",
-      "I'm already very selfish.",
-      "Petty, not great. There is an ocean between.",
+      "Selfishness is bad because society would collapse if everyone looked after only themselves.",
+      "You defend the herd by the needs of the herd. I did not ask what preserves it.",
+      "Praising selfishness is just more self-pity from a lonely man who could not keep friends.",
+      "You strike the man and miss the thought. Better men have struck lower.",
       "Love thy neighbour.",
       "You bring that to me? Unarmed?"
     ],
     [
       "Become who you are.",
-      "If I must become it, I'm not it yet; if I am it, there's nothing to do. Which is it?",
+      "If I must become it, I'm not it yet; if I already am it, there's nothing to do. Which is it?",
       "Both, as the acorn... no, that is Aristotle, curse him. You drive me into the Lyceum.",
-      "I already am who I am.",
-      "A stone could say so, and with more conviction.",
-      "I'd rather be someone else.",
-      "Amor fati! You have failed the first lesson.",
+      "You can't become anything, since character is fixed at birth and stays the same till death.",
+      'Then "who you are" is waiting and you have only to stop lying. You say less than you think.',
+      "It means be true to your inner self, which is already complete and only needs uncovering.",
+      "A kernel under the husk! There is no doer behind the deed. You sell greeting cards.",
       "Who am I?",
       "Not yet anyone who can trouble me."
     ]
@@ -40984,23 +40984,23 @@ var HEIDEGGER = {
   claims: claims([
     [
       "Philosophy since Plato has forgotten the question of Being and studied only beings.",
-      "You haven't shown it's a question. 'Being' may not name anything over and above what is.",
+      "You haven't shown there is a question. 'Being' may name nothing at all over and above what is.",
       "You side with those for whom 'is' is a mere copula. Yet you flinched when you said 'name'...",
-      "I never forgot, I never knew.",
-      "The deepest forgetfulness. It does not count as a reply.",
-      "Being is just existing.",
-      "You have said the word twice and thought it not once.",
+      "The question was answered long ago: to be is to be a physical thing located in space and time.",
+      'And "is" in "seven is prime"? You answer with one region of beings.',
+      "Being is the highest and most general being, so theology has never once forgotten about it.",
+      "That is precisely the forgetting: Being mistaken for one more being, a very large one.",
       "Beings? Like aliens?",
       "Out of my clearing."
     ],
     [
       "You are not a subject facing a world. You are Being-in-the-world, already involved in it.",
-      "You barely discuss the body, yet that's how one is in any world at all.",
+      "You barely discuss the body, yet having one is how anybody is in any world at all.",
       "Six lines on bodiliness in the whole book. The French noticed. Now you.",
-      "I'm in the library, yes.",
-      "Ontically. You miss the ontological entirely.",
-      "I'm a brain looking out.",
-      "Descartes' ghost. I dismissed him in section twenty-one.",
+      "We are subjects first, since we must perceive the world before we can get involved in it.",
+      "The infant reaches before it surveys. You put the spectator before the dwelling.",
+      "Being-in-the-world just means that our surroundings cause most of what we happen to think.",
+      "Causes between two things. I deny there were two to begin with.",
       "I'm mostly in my phone.",
       "Fallen. Thoroughly fallen."
     ],
@@ -41008,43 +41008,43 @@ var HEIDEGGER = {
       "A hammer is most itself when unnoticed in use. Only when it breaks do we stare at it.",
       "A scientist or artist studies things that work perfectly. Staring isn't only after breakdown.",
       "Mere presence-at-hand, I called it, a derivative mode... and derived it rather too quickly.",
-      "I don't own a hammer.",
-      "Nor a world, it seems.",
-      "Hammers are for Nietzsche.",
-      "Leave him. I wrote four volumes and have not recovered.",
+      "The hammer is most itself when examined, because only then do we learn what it's made of.",
+      "You learn of wood and iron. Has the carpenter less knowledge of it than the chemist?",
+      "Tools have no being of their own; they are whatever use each person chooses to give them.",
+      "Try choosing to hammer with a sponge. The tool belongs to a whole that precedes your choice.",
       "Broken things go in the bin.",
       "You dispose of the very disclosure."
     ],
     [
       "Mostly you live as 'they' live: you read what they read and are outraged as they are.",
-      "You say 'authentic' isn't better, yet every word you use sneers at the other side.",
+      "You say 'authentic' isn't meant as better, yet every word you choose sneers at the other side.",
       "Fallen, idle talk, publicness... I insisted none of it was disparaging. No one believed me either.",
-      "I'm nothing like them.",
-      "So they all say.",
-      "Who is 'they'?",
-      "Precisely no one. You cannot argue by asking for names.",
+      "Living like others is fine, since custom holds the wisdom of many and keeps people safe.",
+      "Safe from deciding. I did not call custom false. I asked whose life it is.",
+      "Authenticity means rejecting whatever most people do and choosing the opposite on principle.",
+      'Then "they" still steer you, only in reverse.',
       "I only read indie authors.",
       "As they do, who read indie authors."
     ],
     [
       "Only by anticipating your own death can you be authentically yourself.",
-      "Birth, love and others' deaths can shake us into owning our lives. Why crown only mine?",
+      "Birth, love and others' deaths can also shake us into owning our lives. Why crown only my own?",
       "My student Arendt set birth against it. And Levinas, the other's death. They ganged up.",
-      "I don't plan to die.",
-      "Flight. The purest flight.",
-      "Death is just a part of life.",
-      "So says 'they', to tranquillise.",
+      "Death is nothing to us, since where death is we are not, so it can't make anyone authentic.",
+      "Epicurus speaks of the event. I speak of living toward it now.",
+      "Thinking about death only paralyses people, and authentic life means forgetting about it.",
+      'Forgetting is what "they" prescribe. Anticipating is not brooding.',
       "Morbid much?",
       "Anxiety is not morbidity. Nor is that an argument."
     ],
     [
       "Truth is not correctness of statements. It is unconcealment.",
-      "If anything unconcealed counts, how do you tell a true disclosure from a false one?",
+      "If whatever gets unconcealed counts, how would you tell a true disclosure from a false one?",
       "Later I granted it was wrong to call unconcealment truth... You might have waited for that.",
-      "Truth is correct statements.",
-      "Merely correct. You repeat what I set out to ground.",
-      "Nothing is concealed from me.",
-      "Everything is, above all that.",
+      "Truth is whatever a culture agrees upon, so concealment and unconcealment do not enter in.",
+      "Agreement must be about something that has shown itself. You begin too late.",
+      "Statements are true when they match facts, and matching needs nothing to be unconcealed first.",
+      "Match it with what, if it lies hidden? You use what you deny.",
       "Is that like a surprise party?",
       "Alas, it is not."
     ],
@@ -41052,10 +41052,10 @@ var HEIDEGGER = {
       "Nothingness is not nothing. The Nothing itself nothings.",
       "'Nothing' isn't the name of something. You've turned a little word of negation into a thing.",
       "Carnap. You have brought Carnap into my hut. Logic was the very thing I meant to unseat... still.",
-      "Deep.",
-      "Do not flatter. It is a form of idle talk.",
-      "So nothing is something?",
-      "You ask it as a riddle. It is a mood.",
+      `"The Nothing" is fine, because physics too speaks of the vacuum, so it's an ordinary object.`,
+      "A vacuum is something measured. You make the Nothing a being, the one thing I forbid.",
+      "Nothing just means absence, which we learn from logic, so there is no experience of it.",
+      "In dread all things slip away together. Which operator did that?",
       "I did nothing all weekend.",
       "Not authentically."
     ],
@@ -41063,32 +41063,32 @@ var HEIDEGGER = {
       "Modern technology reveals everything, rivers and people alike, as mere standing-reserve.",
       "A windmill or a vaccine can serve care. Your one essence flattens very different tools.",
       "The essence of technology is nothing technological, I said, which spared me examining any tool.",
-      "Tech is great, I love my phone.",
-      "You are ordered, stocked and on call. Enjoy.",
-      "Just unplug.",
-      "A technician's solution to technology.",
+      "Technology is neutral, a mere set of means, and everything depends on who is using it.",
+      "The instrumental definition: correct, and not yet true. It already frames the user.",
+      "Technology is evil, so we ought to destroy the machines and return to working by hand.",
+      "You would manage their removal with great efficiency, I expect. Still enframed.",
       "Send me that as a voice note.",
       "No."
     ],
     [
       "Language is the house of Being. It is language that speaks, not man.",
-      "Then who's answerable for what gets said? People make claims, and can be held to them.",
+      "Then who is answerable for what gets said? People make claims, and they can be held to them.",
       "You ask who is answerable... In 1933 I spoke. I preferred afterwards that language had spoken.",
-      "I speak, I hear myself.",
-      "You hear idle talk.",
-      "My house has a landlord.",
-      "Being does not collect rent.",
+      "We invent language as a tool, so it is obviously man who speaks and language that serves.",
+      "With what words did you plan the invention? The tool was already at the bench.",
+      "Language is the house of Being, so whoever speaks most beautifully must know Being best.",
+      "The advertiser speaks prettily. Listening, not ornament, was my point.",
       "Ja, okay.",
       "Do not."
     ],
     [
       "The thing things. A jug gathers earth and sky, mortals and divinities.",
-      "That says how a jug may strike a reflective villager, not what any jug is.",
+      "That says how a jug may strike one reflective villager on a good day, not what any jug is.",
       "My jug holds the fourfold, your jug holds beer. I cannot compel the drinker.",
-      "A jug is a container.",
-      "The physicist's answer, which annihilates the thing.",
-      "Can it gather my laundry?",
-      "Only if your laundry is a mortal.",
+      "A jug is a shaped lump of clay, and the rest is poetry that adds nothing to what it is.",
+      "Your lump does not pour, gather or give. You have subtracted the jug.",
+      "The fourfold is true because poets say so, and poets see what ordinary people cannot.",
+      "I will not have it taken on a poet's say. Have you looked at the jug?",
       "I use a mug.",
       "A mug is... no. I will not be drawn."
     ],
@@ -41096,21 +41096,21 @@ var HEIDEGGER = {
       "Joining the party in 1933 was a mistake of thinking's passage, not something my thought must answer for.",
       "You praised it as your philosophy's moment and never honestly faced it. That demands an answer.",
       "I called it my greatest stupidity, in private... Silence. I have no hyphen for this.",
-      "Everyone was doing it.",
-      "'They' again. Is that the authenticity you were promised?",
-      "Let's separate art from artist.",
-      "You offer me the exit too cheaply.",
+      "It was a mistake, but a thinker's work and his politics are wholly separate, so it's no matter.",
+      "Wholly? I did not keep them so. You defend me better than the facts allow.",
+      "Every word he wrote is therefore worthless, and nothing in it needs to be read or answered.",
+      "A verdict without reading. Convenient: you need not refute a single line.",
       "Old news.",
       "It does not age."
     ],
     [
       "Only a god can save us now.",
-      "That asks us to wait. People can act, deliberate and repair what they built.",
+      "That asks us only to wait. People can still act, deliberate and repair what they have built.",
       "Releasement is not mere waiting... yet to the man with the poisoned well it looks like waiting.",
-      "Which god?",
-      "If I could say, I would not have to wait.",
-      "I'm already saved.",
-      "Then you have no care, and without care you are no one.",
+      "Right, we are helpless against technology, so the sensible thing is to carry on as before.",
+      "Carrying on is not waiting. You hear resignation where I asked for openness.",
+      "We can be saved by better engineering, which will fix whatever the last engineering broke.",
+      "More of the same framing, applied to itself. The very danger, as remedy.",
       "Call a plumber instead.",
       "Crude. Uncomfortably crude."
     ]
@@ -41136,10 +41136,10 @@ var WITTGENSTEIN = {
       "The world is everything that is the case: the totality of facts, not of things.",
       "Which facts are the simple ones? You never give a single example.",
       "I did not think it a logician's business to find one... and then nothing I said could be checked.",
-      "The world is made of atoms.",
-      "A fact about physics. I am doing logic.",
-      "In that case, what's in it?",
-      "You are playing with 'case'. Stop it.",
+      "The world is all the things in it, and facts are only what we say about those things afterwards.",
+      "List every thing and you still have not said how they stand. Lists are not worlds.",
+      "There are no facts at all, only words, so there is nothing for the world to be made up of.",
+      'Then "there are no facts" states none. Pick yourself up.',
       "The world is my oyster.",
       "Get out."
     ],
@@ -41147,21 +41147,21 @@ var WITTGENSTEIN = {
       "A proposition is a picture of a possible state of affairs.",
       "What does 'Ow!' or 'Pass the salt' picture? Much talk isn't description at all.",
       "Sraffa brushed his chin with his fingers and asked the logical form of that. You are Sraffa.",
-      "Pictures are worth a thousand words.",
-      "Then give me one of this sentence and be quiet.",
-      "My propositions are selfies.",
-      "I shall pretend you did not speak.",
+      "Propositions are true by convention, so they need not picture anything in order to have sense.",
+      "By convention it rains? The convention fixes the signs, not the weather.",
+      "A proposition can't picture because it looks nothing like what it says, being only marks.",
+      "A score looks nothing like the symphony. It is logical form, not likeness.",
       "Words can't picture anything.",
       "You pictured that rather successfully."
     ],
     [
       "Whereof one cannot speak, thereof one must be silent.",
-      "You spent a whole book speaking of what you say can't be said.",
+      "Yet you have just spent a whole book speaking about what you yourself say can't be said.",
       "The ladder. I said throw it away after climbing. You are asking how one climbed on nonsense.",
-      "I'll speak about anything.",
-      "I had noticed.",
-      "Shh.",
-      "Mockery is also not silence.",
+      "We can always speak of anything with enough care, so there is nothing that must be silent.",
+      "Care! Say how the picture pictures its own picturing. Carefully.",
+      "Silence shows you have nothing, so whatever cannot be said is nonsense and unimportant.",
+      "The unsaid was the important part. You read it like a man from Vienna's worst circle.",
       "Then why are you talking?",
       "Crude, but... no. Sharpen it and try again."
     ],
@@ -41169,10 +41169,10 @@ var WITTGENSTEIN = {
       "The meaning of a word is its use in the language.",
       "Two words can be used in all the same places yet mean differently, so use isn't the whole story.",
       "Show me the pair! ...By 'use' I did not mean only where it may stand. But I never drew the line.",
-      "Meaning is in the dictionary.",
-      "The dictionary records use. You have walked in a circle.",
-      "Meaning is a picture in my head.",
-      "Have your picture. How does it tell you how to apply it?",
+      "Meaning is the object a word names, so learning a language is learning what each word points to.",
+      'Point to "not". Point to "five". I will wait on the floor.',
+      "Meaning is whatever the speaker intends, so a word can mean anything its user wishes.",
+      `Say "it's cold" and mean "it's warm". Do it now. You see.`,
       "Use it or lose it.",
       "That is not even nonsense of an interesting kind."
     ],
@@ -41180,10 +41180,10 @@ var WITTGENSTEIN = {
       "There can be no private language that only its speaker could understand.",
       "A lone person could check a sign against memory and pattern. Why must others be needed?",
       "One ticket of the newspaper checked against another copy of the same... you say the copies may agree well.",
-      "I have a secret code with my cat.",
-      "The cat keeps no rules.",
-      "All language is private.",
-      "Then spare me yours.",
+      "Private language is possible because my pain is mine, and no one else can ever feel it.",
+      "I deny no pain. I ask what makes your word for it right the second time.",
+      "Public language is no better, since nobody can know what anyone else means by any word.",
+      "Yet you ask for salt and get salt. You doubt what you use.",
       "I talk to myself constantly.",
       "In English, which you did not invent."
     ],
@@ -41191,76 +41191,76 @@ var WITTGENSTEIN = {
       "Games share no one essence, only family resemblances. So it is with 'language' and much else.",
       "Resemblance alone never stops: anything resembles anything somehow. What draws the boundary?",
       "We draw one for a purpose... and who says whose purpose? The family has many doubtful cousins.",
-      "All games are fun.",
-      "Watch a man play patience and weep.",
-      "I resemble my uncle.",
-      "My condolences to the concept.",
+      "All games share one essence: each is an activity with rules that people do for amusement.",
+      "A child throwing a ball at a wall has which rules? Professionals have which amusement?",
+      'Since games share nothing, the word "game" is meaningless and we should stop using it.',
+      "You use it perfectly well. Look before you legislate.",
       "The essence is winning.",
       "Throw a ball against a wall and tell me who has won."
     ],
     [
       "No course of action is fixed by a rule, since any course can be made to accord with it.",
-      "If nothing fixes it, then you can't say what anyone meant, including you just now.",
+      "If nothing fixes a rule, then you can't say what anyone meant by it, including you just now.",
       "I call the answer practice, custom, what we do... You say the custom too is only finitely much.",
-      "I follow no rules.",
-      "You queued for coffee. Do not lie to me.",
-      "Rules are written down.",
-      "And the rule for reading the writing?",
+      "Rules are fixed by the mental act of meaning them, which settles every case in advance.",
+      "All the cases, in one flash, to a thousand places? A queer kind of act.",
+      "Rules are just habits, so whatever someone happens to do next counts as following the rule.",
+      "Then there is no getting it wrong, and so no rule. You keep the word and lose the thing.",
       "Plus two: 1000, 1004.",
       "That is my own pupil. You cannot use him against me unlearned."
     ],
     [
       "If a lion could talk, we could not understand him.",
-      "We share hunger, fear and play with lions. Some of his talk we would surely follow.",
+      "We share hunger, fear and play with lions. Surely some of his talk we would be able to follow.",
       "Some... yes, the growl at the meat. A form of life not wholly other. I was too fond of the sentence.",
-      "Lions can't talk.",
-      "I began with 'if'.",
-      "I'd understand: he'd say feed me.",
-      "You have put your words in his mouth.",
+      "We could understand him with a good enough dictionary of roars, patiently built up over time.",
+      "A dictionary pairs uses with uses. Which of ours would you pair?",
+      "Animals have no minds, so a talking lion would be saying nothing there was to understand.",
+      "I supposed that it could talk. You cannot refuse the supposition and also answer it.",
       "Roar.",
       "I have walked out of better seminars."
     ],
     [
       "Philosophical problems arise when language goes on holiday. They are dissolved, not solved.",
-      "Whether machines can suffer won't vanish by tidying words. Something real is at stake.",
+      "Whether machines can suffer won't vanish if we just tidy up words. Something real is at stake.",
       "You say the fly is not merely confused; there is a wall there. I cannot tell you there is none.",
-      "All problems are fake.",
-      "Some are your rent.",
-      "Let's solve them instead.",
-      "With what, a survey? Think.",
+      "Problems are solved by science, so the puzzles that remain are just waiting for more data.",
+      'Data on what "now" means? Bring a bucket of it.',
+      "Problems aren't linguistic, since they were troubling people before anyone had studied words.",
+      "Troubled in words. A man may be bewitched without having studied witchcraft.",
       "I'm going on holiday too.",
       "Good. Stay."
     ],
     [
       "Doubt presupposes certainty. Some things stand fast, like hinges on which the rest turns.",
-      "Yesterday's hinges, like an unmoving earth, have swung. How do you know which are which?",
+      "Yesterday's hinges, like an unmoving earth, have swung. So how do you tell which are which?",
       "The riverbed shifts, I wrote. So I have no way to say which stone will not. Damn.",
-      "I doubt that.",
-      "Using words you do not doubt. Lazy.",
-      "My door hinge squeaks.",
-      "Leave.",
+      "We should doubt everything until it's proven, hinges included, or we are merely dogmatists.",
+      "Prove it with what? If you doubt your words, your demand does not arrive.",
+      "Hinges are certain truths that have been proven beyond any possible doubt, once and for all.",
+      "Not proven. That is the point. No one proved to you the earth is old.",
       "Nothing is certain.",
       "Are you certain of the meaning of that?"
     ],
     [
       "My aim in philosophy is to show the fly the way out of the fly-bottle.",
-      "Some of us think the bottle is interesting. You haven't shown that leaving is better.",
+      "Some of us find the bottle interesting. You haven't yet shown that leaving it is any better.",
       "You wish to stay and study the glass! I have called that a disease. You call it a subject...",
-      "Flies are gross.",
-      "You have missed it entirely.",
-      "Use a swatter.",
-      "Barbarian.",
+      "The fly should stay, since puzzlement is the source of wisdom and ought to be preserved.",
+      "Puzzlement is not improved by being pickled.",
+      "Philosophy's aim is to build theories that explain what lies beneath our ordinary talk.",
+      "Nothing lies hidden. You want a second storey on a house with one.",
       "I'm already out.",
       "You are buzzing quite loudly for one who is out."
     ],
     [
       "'I know I have a hand' is nonsense in ordinary circumstances, not knowledge.",
-      "It's odd to say but still true. Oddness of saying it isn't falsehood or nonsense.",
+      "It is an odd thing to say, but still true. Being odd to say isn't being false or nonsense.",
       "Pointless to assert, therefore without sense... I slid between them. Moore would be unbearable.",
-      "I have two hands actually.",
-      "Do not show off.",
-      "Prove your hand.",
-      "You have joined the sceptics without reading them.",
+      "It is knowledge, the surest there is, since I can see my hand right in front of my face.",
+      'Could you be wrong? Then what does "I know" add? You answer by raising your voice.',
+      "It's nonsense because we can't know anything about the external world, hands included.",
+      "The sceptic's sentence is in the same bottle. You have joined him inside.",
       "Talk to the hand.",
       "I shall not recover from this century."
     ]
@@ -41286,10 +41286,10 @@ var SARTRE = {
       "Existence precedes essence. There is no human nature; you make yourself.",
       "We're born with bodies, needs and temperaments we never chose. That's quite a lot of nature.",
       "My 'facticity'. I put it all there and said you choose its meaning. A large suitcase, I admit.",
-      "My essence is coffee.",
-      "A choice you renew each morning. Do not blame nature.",
-      "God made my essence.",
-      "Then produce the craftsman.",
+      "There is a human nature, shown by the fact that people everywhere behave in much the same ways.",
+      "Much the same, and they might not. A habit of the many is not an essence.",
+      "We make ourselves completely, so anyone can become anything simply by wanting it enough.",
+      "Wanting is not choosing, and the cripple will not sprint. You inflate me.",
       "I don't exist before 10am.",
       "Bad faith, and it is nearly noon."
     ],
@@ -41297,21 +41297,21 @@ var SARTRE = {
       "You are condemned to be free. Even refusing to choose is a choice.",
       "Someone under torture or compulsion has no real options. Calling that free empties the word.",
       "I said the slave in chains is as free as his master. Later I blushed, and turned to Marx.",
-      "I'm not free, I have a schedule.",
-      "Who keeps it? Who could burn it tonight?",
-      "Freedom isn't free.",
-      "That is a slogan for a lorry.",
+      "Refusing to choose isn't a choice, because a choice requires picking one of the options.",
+      "And leaving them unpicked picks what follows. You have only defined your way out.",
+      "We aren't free at all, since every act has causes that stretch back before we were born.",
+      "A splendid excuse. Do you offer it to the man who robs you?",
       "Condemned by which court?",
       "A joke to avoid the vertigo. I recognise it."
     ],
     [
       "The waiter plays at being a waiter. To be wholly your role is bad faith.",
-      "Doing a job with care can be sincere. Skill isn't self-deception.",
+      "Doing a job with real care can be perfectly sincere. Skill at a role isn't self-deception.",
       "Perhaps he only wished to carry the tray well. I watched him for an hour and supplied the rest.",
-      "Waiters are great.",
-      "You tip to avoid the question.",
-      "I'm not a waiter.",
-      "Then you are playing at not being one.",
+      "The waiter is free to quit, so as long as he stays he is being perfectly honest with himself.",
+      "Free to quit, yes. My question is whether he pretends he is a waiter as a table is a table.",
+      "Bad faith is only lying to other people, since no one can really deceive their own self.",
+      "A liver at the wheel, then? You do it each morning with the alarm.",
       "Gar\xE7on! More coffee.",
       "You see? You have cast him again."
     ],
@@ -41319,10 +41319,10 @@ var SARTRE = {
       "When you choose for yourself, you choose for all humanity.",
       "Choosing to be a monk doesn't commit me to saying everyone should be. Choices can be personal.",
       "I borrowed the old K\xF6nigsberg coat for the lecture. It did not fit, and I never published the ethics.",
-      "I choose pizza for all humanity.",
-      "Some will not forgive you.",
-      "Humanity didn't ask me.",
-      "Nor did you ask to choose. Yet you do.",
+      "Choosing for all is obvious, since what is right for me must be right for every other person.",
+      "You assert the very step. Your taste in wives will not bind me.",
+      "It's false because no one is watching, so my choice affects nobody except for me alone.",
+      "The watching is beside it. In choosing, you hold up a picture of a man.",
       "I abstain.",
       "An abstention on behalf of all. Congratulations."
     ],
@@ -41330,76 +41330,76 @@ var SARTRE = {
       "If God does not exist, there are no values to find. You must invent them.",
       "Mathematicians find truths with no God needed. Moral truths might be found that way too.",
       "Values written in an intelligible heaven without a clerk... I assumed it, I did not show it.",
-      "Then everything's fine.",
-      "Everything is permitted and you must answer for all of it.",
-      "I believe in God, so no.",
-      "Then argue for him; do not wave him.",
+      "Without God, science can tell us what is valuable by showing what helps people survive.",
+      "It shows what helps you survive. That survival is worth it, you have chosen.",
+      "Values need God, and there are values, so he exists and your whole starting point fails.",
+      "Which values, found where? You assume what I deny and draw your prize from it.",
       "I'll invent 'sleep good'.",
       "Invent it, then. Commit. You will not."
     ],
     [
       "Under the look of another you become an object. Conflict is the root of relations.",
-      "A friend's gaze can also recognise you as free. Not every look is a contest.",
+      "A friend's gaze can also recognise you as a free being. Not every look is a contest to be won.",
       "Love I called a doomed project... Simone would say I never tried it on equal terms.",
-      "Don't look at me then.",
-      "Too late. You have been seen.",
-      "I love being looked at.",
-      "You love being a thing. Sad.",
+      "The look makes us objects, but we can end the conflict by simply agreeing not to look.",
+      "Two people with shut eyes. Each now wonders if the other is peeking.",
+      "There is no conflict, since other people don't affect who we are in the slightest degree.",
+      "Then why did you blush just now?",
       "Are you looking at me?",
       "Cinema. Not philosophy."
     ],
     [
       "Your past is not you. At each instant you may break with it entirely.",
-      "Then no promise could mean anything. I rely on your being who you were yesterday.",
+      "Then no promise could mean a thing. I rely on your being the same person who made it yesterday.",
       "The gambler meets his table fresh each night... and so does my pledge to a friend. H\xE9las.",
-      "My past is embarrassing anyway.",
-      "To disown it lightly is also bad faith.",
-      "I am my past, all of it.",
-      "Like an inkwell is ink? You are no inkwell.",
+      "The past fully determines us, so no one can ever break with what they have already been.",
+      "Never? You say so as one who would rather not try.",
+      "Breaking with the past is wrong, because a person should always stay true to who they were.",
+      "True to a corpse. You make loyalty out of mere persistence.",
       "I broke with breakfast.",
       "A modest revolt."
     ],
     [
       "Emotions are not things that happen to you. They are ways you choose to transform the world.",
-      "Panic hits before any choosing. Calling it chosen blames the sufferer.",
+      "Panic hits before any choosing can happen. Calling it chosen just blames the one who suffers.",
       "A magical conduct, I called it, chosen without reflection. Chosen by whom, you ask, if not reflected...",
-      "I feel nothing.",
-      "Chosen with great effort, I see.",
-      "My feelings are facts.",
-      "Facts you are busy interpreting.",
+      "Emotions are brain events that happen to us, so choice never comes into them in any way.",
+      "You describe the trembling and leave out what the trembling is about.",
+      "Emotions are fully in our control, so a sad person has simply decided not to cheer up.",
+      "Decided, as one orders coffee? I said unreflective. You make it a memo.",
       "Calm down.",
       "You dare? In Paris?"
     ],
     [
       "A man is the sum of his deeds. The novel he never wrote does not count.",
-      "Luck decides who gets to do the deed. The sick or poor aren't thereby less.",
+      "Luck decides who ever gets the chance to do the deed. The sick or poor aren't thereby lesser.",
       "Harsh, I said, for those who have not succeeded. I did not say for those who never could.",
-      "I've got a great novel in my head.",
-      "You are precisely the man of my example.",
-      "Deeds are overrated.",
-      "Is that a deed?",
+      "Intentions matter more than deeds, since luck often ruins what a good person tries to do.",
+      "The unattempted is safe from all luck. How convenient for you.",
+      "A man is what others remember of him, so deeds that go unnoticed count for nothing.",
+      "You hand him to the onlookers. I put him in what he did, seen or not.",
       "I did a deed: I flossed.",
       "Put it on the tombstone."
     ],
     [
       "An engaged writer must take sides. Silence, too, is a position.",
-      "Then you answer for yours: you defended regimes long after their camps were known.",
+      "Then you must answer for yours: you defended regimes long after their camps were known.",
       "One must not despair the workers, I said... and so said nothing where saying was needed. Yes.",
-      "I stay neutral.",
-      "The neutrality of one who is comfortable.",
-      "I posted about it once.",
-      "Engagement is not a click.",
+      "Writers should stay neutral, since art is ruined whenever it is made to serve a cause.",
+      "Neutral toward the camps? The blank page also serves.",
+      "Taking sides is only honest if you are certain your side is right beyond any doubt.",
+      "Then wait, and let the certain ones run everything. There is your side.",
       "Writers should write cookbooks.",
       "Even a cookbook chooses who eats."
     ],
     [
       "Consciousness is nothing: a hole in being, always beyond whatever it is.",
-      "A 'nothing' that acts, chooses and flees is doing a lot for something that isn't.",
+      "A 'nothing' that acts, chooses and flees is doing an awful lot for something that isn't there.",
       "I gave the hole all the verbs... A very busy absence. Merleau-Ponty snickered at this too.",
-      "My head is empty, agreed.",
-      "Not that emptiness. Do not be flattered.",
-      "I'm a full person, thanks.",
-      "Full like a chestnut tree. It gives me nausea.",
+      "Consciousness is a thing in the head, as solid as any other, only harder to get at.",
+      "A thing that is aware of things, by containing little pictures? Then who views those?",
+      "There is no consciousness at all, so there is nothing that needs to be described here.",
+      "Said by whom, noticing what?",
       "Holes can't think.",
       "You have not looked closely at your seminar."
     ],
@@ -41407,10 +41407,10 @@ var SARTRE = {
       "I refuse all prizes and honours. A writer must not let himself become an institution.",
       "Refusing loudly made you more of a monument. The gesture is an honour you gave yourself.",
       "The refusal is what they remember... I have been institutionalised by my own no. Merde.",
-      "Can I have the money?",
-      "No one may have it. That is the tragedy.",
-      "I'd accept any prize.",
-      "You will not be troubled by the offer.",
+      "Refusing prizes is vanity, since a serious writer should accept whatever honour is given.",
+      '"Whatever"? From any hand? You would be pinned like a butterfly.',
+      "Prizes do no harm, because nobody's work is changed by receiving a medal and a cheque.",
+      "A man with a medal writes to deserve it. Watch him.",
       "Institutions are nice.",
       "Say that in May 1968."
     ]
@@ -41835,6 +41835,8 @@ var DEFAULT_NAME = "Grad Student";
 var NAME_MAX = 16;
 var run = {
   name: DEFAULT_NAME,
+  /** Whether the title offers to continue. */
+  saved: false,
   x: SPAWN.x,
   y: SPAWN.y,
   /** Ids of philosophers who have conceded. */
@@ -41862,9 +41864,12 @@ function loadProgress() {
     run.x = x;
     run.y = y;
   }
+  return typeof p.name === "string";
 }
 function startOver() {
   game.save.remove("progress");
+  run.name = DEFAULT_NAME;
+  run.note = "";
   run.beaten = [];
   run.x = SPAWN.x;
   run.y = SPAWN.y;
@@ -41919,7 +41924,7 @@ var ROW = 32;
 var FLEE = { x: 24, y: 20, w: 120, h: 44 };
 var ANSWERS = { x: 404, y: 514, w: 852, h: 196 };
 var REPLY = { w: 421, h: 94 };
-var REPLY_CHARS = 38;
+var REPLY_CHARS = 36;
 var BOXES = [0, 1, 2, 3].map((i) => ({
   x: ANSWERS.x + i % 2 * (ANSWERS.w - REPLY.w),
   y: ANSWERS.y + deterministicMath.floor(i / 2) * (ANSWERS.h - REPLY.h)
@@ -42459,6 +42464,7 @@ var WALK2 = 250;
 var RUN = 390;
 var TALK = 92;
 var BUMP = 46;
+var LEAVE = 150;
 var FLASH = 0.75;
 var SHUT = 0.65;
 var Library = {
@@ -42568,7 +42574,7 @@ var Library = {
       say(run.name, run.note, null);
       run.note = "";
     }
-    let armed = true;
+    const resting = new Set(thinkers.filter((t) => deterministicMath.hypot(me.x - t.f.x, me.y - t.f.y) < LEAVE).map((t) => t.who.id));
     keepProgress();
     let due = 1;
     let clock = 0, solidViews = [];
@@ -42632,7 +42638,8 @@ var Library = {
       let closest = TALK;
       for (const t of thinkers) {
         const d = deterministicMath.hypot(me.x - t.f.x, me.y - t.f.y);
-        if (d < closest) {
+        if (d >= LEAVE) resting.delete(t.who.id);
+        if (d < closest && !resting.has(t.who.id)) {
           near = t;
           closest = d;
         }
@@ -42672,11 +42679,10 @@ var Library = {
           close();
           then?.();
         }
-      } else if (near && deterministicMath.hypot(me.x - near.f.x, me.y - near.f.y) < BUMP && armed && !run.beaten.includes(near.who.id)) {
-        armed = false;
+      } else if (near && closest < BUMP && !run.beaten.includes(near.who.id)) {
+        resting.add(near.who.id);
         challenge(near);
       } else if (near && pressed) challenge(near);
-      if (!near) armed = true;
       if (leaving) return;
       bang.visible = spot > 0;
       bang.x = target.f.x;
@@ -42702,7 +42708,11 @@ var Library = {
 // game/scenes/Title.ts
 var BOX = { x: 390, y: 376, w: 500, h: 72 };
 var START = { x: 500, y: 490, w: 280, h: 76 };
-var RESET = { x: 490, y: 634, w: 300, h: 42 };
+var CONTINUE = { x: 390, y: 356, w: 500, h: 80 };
+var NEW = { x: 440, y: 476, w: 400, h: 68 };
+var WARNING = { x: 300, y: 250, w: 680, h: 300 };
+var ERASE = { x: 350, y: 440, w: 280, h: 72 };
+var CANCEL = { x: 650, y: 440, w: 280, h: 72 };
 var inside = (a, x, y) => x >= a.x && x <= a.x + a.w && y >= a.y && y <= a.y + a.h;
 var Title = {
   name: "title",
@@ -42710,65 +42720,109 @@ var Title = {
     game.background.picture("arena", "stretch");
     const ui2 = game.graphics({ layer: "hud" });
     ui2.handle.z = 100;
-    const words2 = (t, x, y, style) => game.text(t, x, y, { z: 200, color: "#2a1c24", ...style });
-    const big = { color: "#fff3d6", stroke: { color: "#1c1420", width: 3 }, shadow: { color: "#000000aa", x: 4, y: 4 } };
-    words2("PHILOSOPHY ROYALE", W / 2, 170, { size: 72, font: "serif-bold", ...big });
-    words2("Your name", W / 2, 340, { size: 24, font: "serif-bold", ...big });
-    words2("Created by Matt Wetzel and Hersh Sangani", W - 24, H - 26, { size: 18, font: "sans-bold", align: "right", ...big });
-    const typed = words2("", W / 2, BOX.y + BOX.h / 2, { size: 30, font: "sans-bold" });
-    const go = words2("START", W / 2, START.y + START.h / 2, { size: 30, font: "serif-bold" });
-    words2("Type to change it \xB7 Enter to start", W / 2, 604, { size: 18, font: "sans-bold", ...big });
-    const reset = words2("", W / 2, RESET.y + RESET.h / 2, { size: 18, font: "sans-bold", ...big });
-    let saved = run.beaten.length > 0;
-    let sure = false;
-    const label = () => {
-      go.text = saved ? "CONTINUE" : "START";
-      reset.text = !saved ? "" : sure ? "Press again to erase progress" : `Start over (${run.beaten.length} of ${PHILOSOPHERS.length} refuted)`;
+    const texts = [];
+    const words2 = (t, x, y, style) => {
+      const made = game.text(t, x, y, { z: 200, color: "#2a1c24", ...style });
+      texts.push(made);
+      return made;
     };
-    label();
+    const big = { color: "#fff3d6", stroke: { color: "#1c1420", width: 3 }, shadow: { color: "#000000aa", x: 4, y: 4 } };
+    const middle = (a, t, size = 30) => words2(t, a.x + a.w / 2, a.y + a.h / 2, { size, font: "serif-bold" });
+    let mode = run.saved ? "saved" : "name";
+    let typed = null;
     let name = run.name;
     let fresh = true;
     let clock = 0;
-    const start = () => {
-      run.name = name.trim() || DEFAULT_NAME;
+    const show3 = (next) => {
+      mode = next;
+      texts.splice(0).forEach((t) => t.destroy());
+      typed = null;
+      words2("PHILOSOPHY ROYALE", W / 2, 170, { size: 72, font: "serif-bold", ...big });
+      words2("Created by Matt Wetzel and Hersh Sangani", W - 24, H - 26, { size: 18, font: "sans-bold", align: "right", ...big });
+      if (mode === "saved") {
+        middle(CONTINUE, `Continue as ${run.name}`);
+        middle(NEW, "Start new game", 26);
+        words2(`${run.beaten.length} of ${PHILOSOPHERS.length} philosophers refuted`, W / 2, 600, { size: 20, font: "sans-bold", ...big });
+      } else if (mode === "warn") {
+        words2("Are you sure you want to reset the game data?", W / 2, 330, { size: 28, font: "serif-bold" });
+        words2("Your name and progress will be erased.", W / 2, 380, { size: 20, font: "sans" });
+        middle(ERASE, "Yes, erase it", 26);
+        middle(CANCEL, "Cancel", 26);
+      } else {
+        words2("Your name", W / 2, 340, { size: 24, font: "serif-bold", ...big });
+        typed = words2("", W / 2, BOX.y + BOX.h / 2, { size: 30, font: "sans-bold" });
+        middle(START, "START");
+        words2("Type to change it \xB7 Enter to start", W / 2, 604, { size: 18, font: "sans-bold", ...big });
+      }
+    };
+    show3(mode);
+    const play2 = () => {
       keepProgress();
+      run.saved = true;
       game.sound.play("pick");
       game.scenes.go("library");
     };
-    run.look = () => ({ name });
+    run.look = () => ({ name, title: mode });
     game.step("title", (dt) => {
       clock += dt;
-      for (const c of game.input.text) {
-        if (fresh) {
-          name = "";
-          fresh = false;
-        }
-        if (name.length < NAME_MAX) name += c;
-      }
-      if (game.input.keyPressed("Backspace")) {
-        name = fresh ? "" : name.slice(0, -1);
-        fresh = false;
-      }
-      typed.text = name + (clock % 1 < 0.5 ? "|" : " ");
       const p = game.input.pointer;
-      const over = !!p && inside(START, p.x, p.y);
-      if (p?.pressed && inside(BOX, p.x, p.y)) fresh = false;
-      if (saved && p?.pressed && inside(RESET, p.x, p.y)) {
-        if (sure) {
-          startOver();
-          saved = false;
-        } else sure = true;
-        game.sound.play("move");
-        label();
-      }
+      const on = (a) => !!p && inside(a, p.x, p.y);
+      const clicked = (a) => !!p?.pressed && on(a);
+      const enter = game.input.keyPressed("Enter");
+      const button = (ctx, a) => panel(ctx, a.x, a.y, a.w, a.h, on(a) ? "#ffe08a" : "#f6efdc", on(a) ? "#c94b3a" : "#c99a4b");
       ui2.clear();
       ui2.draw((ctx) => {
         ctx.fillStyle = "#140d1866";
         ctx.fillRect(0, 0, W, H);
-        panel(ctx, BOX.x, BOX.y, BOX.w, BOX.h, "#fffaf0");
-        panel(ctx, START.x, START.y, START.w, START.h, over ? "#ffe08a" : "#f6efdc", over ? "#c94b3a" : "#c99a4b");
+        if (mode === "saved") {
+          button(ctx, CONTINUE);
+          button(ctx, NEW);
+        } else if (mode === "warn") {
+          panel(ctx, WARNING.x, WARNING.y, WARNING.w, WARNING.h);
+          button(ctx, ERASE);
+          button(ctx, CANCEL);
+        } else {
+          panel(ctx, BOX.x, BOX.y, BOX.w, BOX.h, "#fffaf0");
+          button(ctx, START);
+        }
       });
-      if (game.input.keyPressed("Enter") || p?.pressed && over) start();
+      if (mode === "saved") {
+        if (enter || clicked(CONTINUE)) play2();
+        else if (clicked(NEW)) {
+          game.sound.play("move");
+          show3("warn");
+        }
+      } else if (mode === "warn") {
+        if (clicked(ERASE)) {
+          startOver();
+          run.saved = false;
+          name = run.name;
+          fresh = true;
+          game.sound.play("pick");
+          show3("name");
+        } else if (clicked(CANCEL) || enter || game.input.keyPressed("Escape")) {
+          game.sound.play("move");
+          show3("saved");
+        }
+      } else {
+        for (const c of game.input.text) {
+          if (fresh) {
+            name = "";
+            fresh = false;
+          }
+          if (name.length < NAME_MAX) name += c;
+        }
+        if (game.input.keyPressed("Backspace")) {
+          name = fresh ? "" : name.slice(0, -1);
+          fresh = false;
+        }
+        if (clicked(BOX)) fresh = false;
+        if (typed) typed.text = name + (clock % 1 < 0.5 ? "|" : " ");
+        if (enter || clicked(START)) {
+          run.name = name.trim() || DEFAULT_NAME;
+          play2();
+        }
+      }
     });
   }
 };
@@ -42809,7 +42863,7 @@ await game.assets.load([
   ...PORTRAIT_IDS.map((id2) => ({ kind: "image", key: `portrait-${id2}`, url: `portraits/${id2}.webp` }))
 ]);
 await game.start();
-loadProgress();
+run.saved = loadProgress();
 game.scenes.go("title");
 /*!
  * Phaser AE kernel (https://phaser.io)
