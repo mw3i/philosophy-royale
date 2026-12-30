@@ -3173,12 +3173,12 @@ var KernelInput = class {
     this.padsBlocked = true;
     for (const code of this.keys) this.blockedKeys.add(code);
     for (const p of this.ptrs.values()) this.blockedPointers.add(p.id);
-    let cancelled = false;
+    let cancelled2 = false;
     return { get cancelled() {
-      return cancelled;
+      return cancelled2;
     }, cancel: () => {
-      if (cancelled) return;
-      cancelled = true;
+      if (cancelled2) return;
+      cancelled2 = true;
       this.captures.delete(token);
     } };
   }
@@ -3194,11 +3194,11 @@ var KernelInput = class {
   consume(layer, c) {
     const list2 = this.consumers[layer];
     list2.push(c);
-    let cancelled = false;
+    let cancelled2 = false;
     return { get cancelled() {
-      return cancelled;
+      return cancelled2;
     }, cancel: () => {
-      cancelled = true;
+      cancelled2 = true;
       const i = list2.indexOf(c);
       if (i >= 0) list2.splice(i, 1);
     } };
@@ -3255,11 +3255,11 @@ var KernelInput = class {
     const o = { tapMaxDuration: 0.25, tapTolerance: 8, doubleTapDelay: 0.3, doubleTapDistance: 16, longPressDelay: 0.6, longPressTolerance: 8, swipeMinDistance: 20, swipeMinVelocity: 300, panThreshold: 4, ...opts };
     const sub = { layer, h, o };
     this.gestureSubs.push(sub);
-    let cancelled = false;
+    let cancelled2 = false;
     return { get cancelled() {
-      return cancelled;
+      return cancelled2;
     }, cancel: () => {
-      cancelled = true;
+      cancelled2 = true;
       const i = this.gestureSubs.indexOf(sub);
       if (i >= 0) this.gestureSubs.splice(i, 1);
     } };
@@ -5759,16 +5759,16 @@ var Game = class {
     const s = { name, before: order.before, after: order.after, step: fn, scope: this.scenes.current || void 0 };
     this.steps.push(s);
     this.stepOrder = null;
-    let cancelled = false;
+    let cancelled2 = false;
     const g = this;
     return {
       get cancelled() {
-        return cancelled;
+        return cancelled2;
       },
       // `removed` too, so a step cancelled mid-walk does not run later in that walk.
       cancel() {
-        if (cancelled) return;
-        cancelled = true;
+        if (cancelled2) return;
+        cancelled2 = true;
         s.removed = true;
         g.steps = g.steps.filter((x) => x !== s);
         g.stepOrder = null;
@@ -5786,18 +5786,18 @@ var Game = class {
    */
   frame(name, fn) {
     const scope = this.scenes.current || void 0;
-    let cancelled = false;
+    let cancelled2 = false;
     const off = this.hooks.on("frame.render", ({ alpha }) => {
-      if (!cancelled && (!scope || !this.scenes.isSuspended(scope))) fn(alpha);
+      if (!cancelled2 && (!scope || !this.scenes.isSuspended(scope))) fn(alpha);
     });
     const cancel = () => {
-      if (cancelled) return;
-      cancelled = true;
+      if (cancelled2) return;
+      cancelled2 = true;
       off.cancel();
     };
     this.frameHooks.push({ name, scope, cancel });
     return { get cancelled() {
-      return cancelled;
+      return cancelled2;
     }, cancel };
   }
   frameHooks = [];
@@ -35038,7 +35038,7 @@ function backdrops() {
           }
         }
       };
-      const ease2 = (live, slot, to, dur, curve) => {
+      const ease3 = (live, slot, to, dur, curve) => {
         endEasings(live, slot);
         const from = slot === "fade" ? live.fade : live.values[slot];
         if (dur <= 0 || live.removed) {
@@ -35163,13 +35163,13 @@ function backdrops() {
             tween(to, opts) {
               const dur = durationOf(opts), curve = backdropEase(opts?.ease);
               const ps = Object.entries(to).map(([key, x]) => [paramAt(key), finite2(name, `param "${key}"`, x)]);
-              return Promise.all(ps.map(([i, x]) => ease2(live, i, x, dur, curve))).then(() => void 0);
+              return Promise.all(ps.map(([i, x]) => ease3(live, i, x, dur, curve))).then(() => void 0);
             },
             show(opts) {
-              return ease2(live, "fade", 1, durationOf(opts), backdropEase(opts?.ease));
+              return ease3(live, "fade", 1, durationOf(opts), backdropEase(opts?.ease));
             },
             hide(opts) {
-              return ease2(live, "fade", 0, durationOf(opts), backdropEase(opts?.ease));
+              return ease3(live, "fade", 0, durationOf(opts), backdropEase(opts?.ease));
             },
             get fade() {
               return live.fade;
@@ -38830,6 +38830,102 @@ function walls() {
     p.rect(6, 37, 20, 1, WOOD_LIT);
     p.rect(0, height - 5, 32, 5, WOOD_DEEP);
   });
+  paintPix("gate-leaf", 52, MID_H / PX, (p) => {
+    const height = MID_H / PX;
+    p.rect(0, 0, 52, height, WOOD_DARK);
+    for (let x = 3; x < 52; x += 10) {
+      p.rect(x, 2, 8, height - 4, WOOD);
+      p.rect(x, 2, 1, height - 4, WOOD_LIT);
+    }
+    for (const y of [9, height - 14]) {
+      p.rect(0, y, 52, 5, "#3b3440");
+      p.rect(0, y, 52, 1, "#6d6473");
+      for (let x = 5; x < 52; x += 10) p.rect(x, y + 2, 2, 2, BRASS_LIT);
+    }
+    p.oval(44, height / 2, 4, 4, BRASS);
+    p.oval(44, height / 2, 2, 2, WOOD_DARK);
+    p.outline(INK);
+  });
+  paintPix("study-leaf", 52, 64, (p) => {
+    p.rect(0, 0, 52, 64, WOOD_DEEP);
+    p.rect(3, 3, 46, 58, WOOD);
+    for (const y of [8, 36]) {
+      p.rect(9, y, 34, 21, WOOD_DARK);
+      p.rect(11, y + 2, 30, 17, WOOD);
+      p.rect(11, y + 18, 30, 1, WOOD_LIT);
+    }
+    p.oval(45, 33, 3, 3, BRASS);
+    p.rect(44, 33, 2, 4, BRASS_LIT);
+    p.outline(INK);
+  });
+  paintPix("doorway", 104, 64, (p) => {
+    p.rect(0, 0, 104, 64, "#3b2416");
+    p.rect(8, 4, 88, 60, "#8a5a2c");
+    p.rect(20, 10, 64, 54, "#e0a44c");
+    p.rect(34, 18, 36, 46, "#ffe0a0");
+  });
+  paintPix("podium", 56, 48, (p) => {
+    p.rect(4, 0, 48, 8, WOOD_LIT);
+    p.rect(4, 6, 48, 3, BRASS);
+    p.rect(12, 9, 32, 31, WOOD);
+    p.rect(17, 14, 22, 21, WOOD_DARK);
+    p.oval(28, 24, 6, 6, BRASS);
+    p.oval(28, 24, 3, 3, BRASS_LIT);
+    p.rect(6, 40, 44, 8, WOOD_DARK);
+    p.rect(6, 40, 44, 2, WOOD_LIT);
+    p.outline(INK);
+  });
+  paintPix("diploma", 36, 15, (p) => {
+    p.rect(3, 3, 30, 9, "#f6efdc");
+    p.rect(3, 10, 30, 2, "#d9c7a0");
+    p.oval(4, 7.5, 3, 5, "#e8dcbc");
+    p.oval(32, 7.5, 3, 5, "#e8dcbc");
+    p.rect(16, 2, 4, 11, "#8c2f3b");
+    p.rect(15, 11, 2, 4, "#8c2f3b");
+    p.rect(19, 11, 2, 4, "#8c2f3b");
+    p.oval(18, 7, 3, 3, BRASS_LIT);
+    p.outline(INK);
+  });
+  paintPix("study-room", 640, 360, (p) => {
+    p.rect(0, 0, 640, 360, "#8d5e38");
+    for (let y = 90; y < 360; y += 12) {
+      p.rect(0, y, 640, 1, "#6b4128");
+      for (let x = y * 7 % 160; x < 640; x += 160) p.rect(x, y, 1, 12, "#6b4128");
+    }
+    p.rect(0, 0, 640, 90, "#4d2f45");
+    p.rect(0, 0, 640, 5, WOOD_DEEP);
+    p.rect(0, 5, 640, 2, BRASS);
+    p.rect(0, 66, 640, 24, WOOD);
+    p.rect(0, 66, 640, 2, WOOD_LIT);
+    p.rect(0, 87, 640, 3, WOOD_DEEP);
+    for (const x of [130, 250, 390, 510]) {
+      p.rect(x - 14, 14, 28, 44, BRASS);
+      p.rect(x - 11, 17, 22, 38, "#1d2b55");
+      p.oval(x + 3, 26, 4, 4, "#f4eecb");
+    }
+    p.rect(0, 90, 12, 270, WOOD_DARK);
+    p.rect(628, 90, 12, 270, WOOD_DARK);
+    p.rect(0, 346, 640, 14, WOOD_DEEP);
+    p.rect(284, 346, 72, 14, "#e0a44c");
+    p.rect(280, 180, 80, 166, "#c99a4b");
+    p.rect(284, 184, 72, 162, "#8c2f3b");
+    p.oval(320, 190, 110, 44, "#c99a4b");
+    p.oval(320, 190, 104, 40, "#8c2f3b");
+  });
+  paintPix("sconce", 11, 24, (p, frame) => {
+    p.rect(1, 20, 9, 2, BRASS);
+    p.rect(4, 22, 3, 2, BRASS);
+    p.rect(1, 20, 9, 1, BRASS_LIT);
+    p.rect(3, 10, 5, 10, frame ? "#f4ead2" : "#9d96a0");
+    p.rect(3, 10, 2, 10, frame ? "#fffaf0" : "#b4adb6");
+    p.rect(5, 8, 1, 2, INK);
+    if (frame) {
+      const lean = frame === 1 ? 0 : 1;
+      p.oval(5 + lean * 0.5, 5, 2.5, 4, "#ff8a3a");
+      p.oval(5, 6, 1.5, 2.5, "#ffe08a");
+    }
+    p.outline(INK);
+  }, 3);
   paintPix("pillar", 22, 76, (p) => {
     p.rect(3, 6, 16, 66, "#c9bfae");
     p.rect(3, 6, 4, 66, "#e8e0d0");
@@ -39135,7 +39231,7 @@ var SOCRATES = {
   pace: 80,
   look: { skin: "#e2ac82", hair: "#c9c4c0", style: "bald", beard: "full", wear: "toga", cloth: "#cbb89a", trim: "#8a6a48" },
   greet: "Ah, a student! You must know so much. I know nothing at all. Would you teach me?",
-  beaten: "I have been thinking about what you said. I now have several hundred questions.",
+  rematch: "Now I truly know nothing, including how to get up. Will you examine me once more?",
   opening: "Wonderful. I shall ask, and you shall surely enlighten me.",
   concede: "Now I am truly perplexed. How delightful. Pour me something that is not hemlock.",
   claims: claims([
@@ -39285,7 +39381,7 @@ var PLATO = {
   pace: 80,
   look: { skin: "#e8b48a", hair: "#8a7f78", style: "short", beard: "long", wear: "toga", cloth: "#8c3b46", trim: "#e3b04b" },
   greet: "You have spent your life watching shadows. Shall I turn your head?",
-  beaten: "I have written a new dialogue in which I win. Would you care to audition?",
+  rematch: "Leave me in the cave a while. Unless you want a rematch in the light?",
   opening: "Let no one ignorant of geometry answer me. You may answer anyway.",
   concede: "Perhaps the cave has more in it than I allowed. Do not tell my students.",
   claims: claims([
@@ -39434,7 +39530,7 @@ var ARISTOTLE = {
   y: 2896,
   pace: 80,
   greet: "All men by nature desire to know. You, apparently, desire an extension. Come, let us reason!",
-  beaten: "I have revised my lecture notes. Speak with me again if you wish to lose properly this time.",
+  rematch: "You have refuted me, and I have filed it under Misfortunes. Do you want a rematch, or have you come to gloat?",
   opening: "A student! Good. I shall state my positions. Answer each, if you can.",
   concede: "It seems I reasoned well from things I never checked. Very well. Cite me carefully.",
   claims: claims([
@@ -39628,7 +39724,7 @@ var CONFUCIUS = {
   pace: 80,
   look: { skin: "#e9bd8c", hair: "#3a3436", style: "topknot", beard: "long", wear: "robe", cloth: "#2f5d57", trim: "#c99a4b" },
   greet: "Is it not a pleasure to learn, and to practise what one has learned? You look unpractised.",
-  beaten: "A gentleman is not ashamed to be corrected twice. Come.",
+  rematch: "I was corrected, and I am trying not to mind. Shall we speak again? Go gently this time.",
   opening: "I transmit, I do not invent. Answer what I transmit.",
   concede: "When three walk together, one is my teacher. Today it is you.",
   claims: claims([
@@ -39778,7 +39874,7 @@ var DESCARTES = {
   pace: 80,
   look: { skin: "#f0c4a0", hair: "#2e2226", style: "long", moustache: "small", beard: "goatee", wear: "coat", cloth: "#2b2a38", trim: "#f4f0e8" },
   greet: "Are you truly there, or am I dreaming you? Either way, it is before noon. Unacceptable.",
-  beaten: "I have meditated a seventh time. Try me again.",
+  rematch: "I doubt everything now, mostly myself. A rematch? Perhaps you were only a dream.",
   opening: "Let us demolish everything and begin from the foundations.",
   concede: "I doubt. Specifically, I doubt my arguments. Pray let me lie down.",
   claims: claims([
@@ -39928,7 +40024,7 @@ var LOCKE = {
   pace: 80,
   look: { skin: "#f0c4a0", hair: "#d8d4cc", style: "long", wear: "coat", cloth: "#5a3d2e", trim: "#f4f0e8" },
   greet: "Your mind was once white paper. I see someone has since scribbled.",
-  beaten: "I have revised the Essay. Fourth edition. Shall we?",
+  rematch: "My mind is a blank slate again, and not by choice. A rematch, perhaps?",
   opening: "Let us proceed in the historical, plain method.",
   concede: "I must withdraw my assent in proportion to your evidence. It is considerable.",
   claims: claims([
@@ -40078,7 +40174,7 @@ var HUME = {
   pace: 80,
   look: { skin: "#f4c8a8", hair: "#e6e2da", style: "wig", wear: "coat", cloth: "#8c2f3b", trim: "#e3b04b" },
   greet: "Come, dine with me. We shall doubt causation and then play backgammon.",
-  beaten: "Custom leads me to expect you will ask again. I cannot justify it.",
+  rematch: "Custom taught me to expect to win. Custom was mistaken. Another round, if you must?",
   opening: "Show me the impression from which your idea is derived.",
   concede: "You have awakened me from a very comfortable dogmatic slumber. Rude.",
   claims: claims([
@@ -40228,7 +40324,7 @@ var KANT = {
   pace: 80,
   look: { skin: "#f4c8a8", hair: "#d8d4cc", style: "wig", wear: "coat", cloth: "#2f4a7a", trim: "#e3b04b" },
   greet: "It is half past three. I walk at half past three. You have one argument's worth of delay.",
-  beaten: "I have allotted you another slot. Do not be late.",
+  rematch: "This was not on the schedule. Nothing after it is on the schedule. Do you... want a rematch?",
   opening: "Sapere aude. Dare to use your own understanding, if you have brought it.",
   concede: "My antinomies now include you. I shall have to adjust my walk.",
   claims: claims([
@@ -40378,7 +40474,7 @@ var MILL = {
   pace: 80,
   look: { skin: "#f4c8a8", hair: "#6a5a50", style: "bald", wear: "suit", cloth: "#3a3f46", trim: "#f4f0e8" },
   greet: "I read Greek at three. What were you doing at three? Never mind. Let us maximise something.",
-  beaten: "A fair hearing for every opinion, even yours, twice.",
+  rematch: "I feel a great deal of the lower sort of unhappiness. Still, would you like to hear my side again?",
   opening: "He who knows only his own side of the case knows little of that.",
   concede: "You have corrected me, which by my own principle does me a great service.",
   claims: claims([
@@ -40528,7 +40624,7 @@ var MARX = {
   pace: 80,
   look: { skin: "#e8b48a", hair: "#8a848c", style: "wild", beard: "long", moustache: "walrus", wear: "suit", cloth: "#2b2a38", trim: "#8c2f3b" },
   greet: "A graduate student! Teaching sections for a pittance, and calling it an honour. Sit.",
-  beaten: "History repeats itself. The second time as your rematch.",
+  rematch: "A temporary setback in the dialectic. Very temporary. Rematch?",
   opening: "Philosophers have only interpreted you. The point is to change you.",
   concede: "I am not a Marxist, and today I am barely Marx.",
   claims: claims([
@@ -40678,7 +40774,7 @@ var KIERKEGAARD = {
   pace: 80,
   look: { skin: "#f4c8a8", hair: "#a87840", style: "wild", wear: "coat", cloth: "#3d4a3a", trim: "#f4f0e8" },
   greet: "Do it, or do not do it; you will regret both. Shall we?",
-  beaten: "Repetition is the reality of life. Let us repeat.",
+  rematch: "I despair, which is at least familiar. Would you like to repeat my humiliation?",
   opening: "I shall speak under a pseudonym, so I may disown whatever you defeat.",
   concede: "You have made yourself a single individual. How inconvenient for me.",
   claims: claims([
@@ -40828,7 +40924,7 @@ var NIETZSCHE = {
   pace: 80,
   look: { skin: "#f0c4a0", hair: "#3a2a22", style: "parted", moustache: "walrus", wear: "suit", cloth: "#4a3b34", trim: "#f4f0e8" },
   greet: "You have the pale look of one who reads commentaries. Come, let me philosophise with a hammer.",
-  beaten: "Would you live that defeat again, eternally? Once more will do.",
+  rematch: "What does not kill me... give me a moment. Do you want to live this again?",
   opening: "I am no man, I am dynamite. Mind your footnotes.",
   concede: "What does not kill me... has nevertheless given me a migraine.",
   claims: claims([
@@ -40978,7 +41074,7 @@ var HEIDEGGER = {
   pace: 80,
   look: { skin: "#e8b48a", hair: "#2e2a28", style: "parted", moustache: "small", wear: "suit", cloth: "#5a5346", trim: "#8a6a48" },
   greet: "You ask where the books are. But have you asked what it is for a book to BE?",
-  beaten: "We are still not yet thinking. Let us not yet think again.",
+  rematch: "I lie here, thrown. Would you disturb my Being-on-the-floor with a rematch?",
   opening: "The question of Being has been forgotten. Above all, by you.",
   concede: "You have disclosed something. I shall need a new hyphen for it.",
   claims: claims([
@@ -41128,7 +41224,7 @@ var WITTGENSTEIN = {
   pace: 80,
   look: { skin: "#f4c8a8", hair: "#5a4030", style: "curly", wear: "coat", cloth: "#8a8578", trim: "#f4f0e8" },
   greet: "I doubt you will understand. Only one or two will. Possibly none. Sit on the floor.",
-  beaten: "No, no. Come. We have only scratched it.",
+  rematch: "Whereof one has lost, thereof one must be silent. ...Again?",
   opening: "Say what can be said clearly. Otherwise, do not waste my afternoon.",
   concede: "Now the fly has shown ME the way out of the bottle. Intolerable.",
   claims: claims([
@@ -41278,7 +41374,7 @@ var SARTRE = {
   pace: 80,
   look: { skin: "#e8b48a", hair: "#4a3628", style: "short", glasses: true, wear: "suit", cloth: "#1f1b2e", trim: "#8a6a48" },
   greet: "You pretend to be a student with such care. A little too much the student, no?",
-  beaten: "You are free to try again. You are not free to be unfree.",
+  rematch: "You chose to beat me. You are wholly responsible. Are you going to choose it again?",
   opening: "Sit. We have no exit until one of us concedes.",
   concede: "Hell is other people's counterarguments.",
   claims: claims([
@@ -41862,6 +41958,9 @@ var run = {
   y: SPAWN.y,
   /** Ids of philosophers who have conceded. */
   beaten: [],
+  /** A win just now, to be shown on returning: who falls, and which gate opens. Not saved. */
+  felled: null,
+  opened: null,
   /** Who the battle scene is against. */
   foe: "aristotle",
   /** A line to show on returning to the library. */
@@ -41893,6 +41992,7 @@ function startOver() {
   run.name = DEFAULT_NAME;
   run.girl = false;
   run.note = "";
+  run.felled = run.opened = null;
   run.beaten = [];
   run.x = SPAWN.x;
   run.y = SPAWN.y;
@@ -41926,6 +42026,7 @@ function wrap(line, chars) {
 }
 var hit = (codes) => codes.some((c) => game.input.keyPressed(c));
 var confirmed = () => hit(["Enter", "Space", "KeyE", "KeyJ", "KeyZ"]);
+var cancelled = () => hit(["Escape", "Backspace", "KeyX"]);
 var arrows = () => ({
   x: Number(hit(["ArrowRight", "KeyD"])) - Number(hit(["ArrowLeft", "KeyA"])),
   y: Number(hit(["ArrowDown", "KeyS"])) - Number(hit(["ArrowUp", "KeyW"]))
@@ -41964,6 +42065,22 @@ function drawPad(ctx, axis2) {
     ctx.lineTo(base.x + dy * 18, base.y - dx * 18);
     ctx.fill();
   }
+}
+
+// game/gates.ts
+var GUARDS = ROOMS.map((r) => PHILOSOPHERS.filter((p) => p.y >= r.y && p.y < r.y + r.h));
+var GATES = ROOMS.length - 1;
+var STUDY = GATES;
+var graduated = () => PHILOSOPHERS.every((p) => run.beaten.includes(p.id));
+var unlocked = (door) => door === STUDY ? graduated() : cleared(door);
+var cleared = (room2) => GUARDS[room2].every((p) => run.beaten.includes(p.id));
+function beat(id2) {
+  if (run.beaten.includes(id2)) return;
+  run.beaten.push(id2);
+  run.felled = id2;
+  const room2 = GUARDS.findIndex((g) => g.some((p) => p.id === id2));
+  run.opened = graduated() ? STUDY : room2 >= 0 && room2 < GATES && cleared(room2) ? room2 : null;
+  keepProgress();
 }
 
 // game/scenes/Battle.ts
@@ -42012,11 +42129,11 @@ var Battle = {
     const myDais = game.spawn({ id: "my-dais", texture: "dais", layer: "hud", x: -300, y: here.dais, z: 10, scale: 1.25 });
     const them = game.spawn({ id: "them", texture: `portrait-${foe.id}`, layer: "hud", x: W + 300, y: there.y, z: 20, scale: THEIR_SCALE });
     const me = game.spawn({ id: "me", texture: `portrait-${playerArt()}`, layer: "hud", x: -300, y: here.y, z: 30, scale: MY_SCALE });
-    const ease2 = { duration: 0.9, ease: "easeOutBack" };
-    game.tween.to(them, { x: there.x }, ease2);
-    game.tween.to(foeDais, { x: there.x }, ease2);
-    game.tween.to(me, { x: here.x }, { ...ease2, delay: 0.25 });
-    game.tween.to(myDais, { x: here.x }, { ...ease2, delay: 0.25 });
+    const ease3 = { duration: 0.9, ease: "easeOutBack" };
+    game.tween.to(them, { x: there.x }, ease3);
+    game.tween.to(foeDais, { x: there.x }, ease3);
+    game.tween.to(me, { x: here.x }, { ...ease3, delay: 0.25 });
+    game.tween.to(myDais, { x: here.x }, { ...ease3, delay: 0.25 });
     game.sound.play("whoosh");
     const boxes = game.graphics({ layer: "hud" });
     boxes.handle.z = 100;
@@ -42105,8 +42222,7 @@ var Battle = {
           text: `${foe.name} conceded! Added to your bibliography.`,
           then: () => {
             game.sound.play("win");
-            if (!run.beaten.includes(foe.id)) run.beaten.push(foe.id);
-            keepProgress();
+            beat(foe.id);
             game.particles.burst({ x: W / 2, y: 120, count: 90, spread: 360, layer: "hud", frame: "particle:square", speed: [100, 420], lifespan: [1, 2], size: [8, 16], gravityY: 300, color: ["#f7d67a", "#7ee08a", "#7fd4ff", "#ff7a9c"] });
           }
         },
@@ -42383,7 +42499,7 @@ function moveBody(at, dx, dy) {
 
 // game/library.ts
 function buildLibrary() {
-  const lib = { covers: [], flames: [], lights: [], motes: [] };
+  const lib = { gates: [], covers: [], flames: [], lights: [], motes: [] };
   const random = seeded(41);
   for (let cy = 0; cy * CHUNK < WORLD_H; cy++) for (let cx = 0; cx * CHUNK < WORLD_W; cx++) {
     game.spawn({ id: "floor", texture: `floor-${cx}-${cy}`, layer: "floor", x: (cx + 0.5) * CHUNK, y: (cy + 0.5) * CHUNK, z: -1e5 });
@@ -42443,7 +42559,40 @@ function buildLibrary() {
       from = gap + ARCH_W;
     }
     for (const side of [-1, 1]) stand("pillar", ARCH_X + side * (ARCH_W / 2 + 14), wallY + 8, [40, 30]);
+    const gate = { leaves: [], candles: [], glows: [], solid: addSolid(ARCH_X, wallY, ARCH_W, 30), y: wallY };
+    for (const side of [-1, 1]) {
+      const s = game.spawn({ id: "gate", texture: "gate-leaf", layer: "world", x: ARCH_X, y: wallY - MID_H / 2 });
+      s.z = -2;
+      s.sx = -side;
+      gate.leaves.push(s);
+    }
+    GUARDS[step].forEach((_, i) => {
+      const x = ARCH_X + ARCH_W / 2 + 62 + i * 40, y = wallY - 50;
+      const candle = game.spawn({ id: "sconce", texture: "sconce", layer: "world", x, y });
+      candle.z = wallY + 1 - (y + candle.height / 2);
+      gate.candles.push(candle);
+      const glow = game.spawn({ id: "light", texture: "glow", layer: "fx", x, y: y - 14, width: 100, height: 100, tint: "#ffc36b", alpha: 0, blend: "add", z: 2e5 });
+      gate.glows.push(glow);
+      lib.covers.push({ sprite: candle, x, baseY: wallY, halfW: 20, height: MID_H });
+    });
+    setGate(gate, 0);
+    lib.gates.push(gate);
   }
+  const study = { leaves: [], candles: [], glows: [], solid: null, y: BACK };
+  const onWall = (texture, x, y, z) => game.spawn({ id: texture, texture, layer: "floor", x, y, z });
+  onWall("doorway", ARCH_X, BACK - 64, -89e3);
+  for (const side of [-1, 1]) {
+    const leaf = onWall("study-leaf", ARCH_X, BACK - 64, -88e3);
+    leaf.sx = -side;
+    study.leaves.push(leaf);
+  }
+  GUARDS[STUDY].forEach((_, i, all) => {
+    const x = ARCH_X + (i - (all.length - 1) / 2) * 44;
+    study.candles.push(onWall("sconce", x, 24, -87e3));
+    study.glows.push(game.spawn({ id: "light", texture: "glow", layer: "fx", x, y: 10, width: 90, height: 90, tint: "#ffc36b", alpha: 0, blend: "add", z: 2e5 }));
+  });
+  setGate(study, 0);
+  lib.gates.push(study);
   for (const room2 of ROOMS) {
     const x = room2.y > BACK ? ARCH_X - 300 : ARCH_X + 260, y = room2.y - MID_H / 2;
     game.spawn({ id: "plaque", layer: "world", x, y, width: room2.name.length * 10 + 36, height: 30, tint: "#1c1420", z: 2e3 });
@@ -42504,6 +42653,25 @@ function buildLibrary() {
   }
   return lib;
 }
+function setGate(gate, open) {
+  const half = ARCH_W / 2, width = half * (1 - open * 0.86);
+  gate.leaves.forEach((leaf, i) => {
+    const side = i ? 1 : -1;
+    leaf.x = ARCH_X + side * (half - width / 2);
+    leaf.sx = -side * width / half;
+  });
+  if (open >= 1 && gate.solid) {
+    solids.splice(solids.indexOf(gate.solid), 1);
+    gate.solid = null;
+  }
+}
+function setCandles(gate, count, clock) {
+  gate.candles.forEach((c, i) => {
+    const lit = i < count;
+    c.setFrame(lit ? 1 + deterministicMath.floor(clock * 7 + i) % 2 : 0);
+    gate.glows[i].alpha = lit ? 0.3 + deterministicMath.sin(clock * 11 + i * 2) * 0.04 : 0;
+  });
+}
 function stirLibrary(lib, x, y, clock, dt) {
   for (const c of lib.covers) {
     const hidden = y < c.baseY - 4 && y > c.baseY - c.height && deterministicMath.abs(x - c.x) < c.halfW;
@@ -42527,6 +42695,13 @@ var BUMP = 46;
 var LEAVE = 150;
 var FLASH = 0.75;
 var SHUT = 0.65;
+var FALL = 0.7;
+var SCENE = { pan: 0.8, arrive: 2, light: 2.3, swing: 2.9, open: 4.3, leave: 4.9, done: 6.1 };
+var REMATCH = [{ x: 640, y: 636, w: 200, h: 42, label: "1  Rematch" }, { x: 860, y: 636, w: 200, h: 42, label: "2  Not now" }];
+var ease2 = (k) => {
+  const t = deterministicMath.min(1, deterministicMath.max(0, k));
+  return t * t * (3 - 2 * t);
+};
 var Library = {
   name: "library",
   enter() {
@@ -42563,6 +42738,18 @@ var Library = {
         f.flip = false;
       }
     };
+    const fell = (f, k) => {
+      const side = f.x > ARCH_X ? -1 : 1;
+      f.sprite.setFrame(figureFrame("down", false, 0));
+      f.sprite.sx = 1;
+      f.sprite.rot = side * deterministicMath.PI / 2 * k;
+      f.sprite.x = f.x + side * 8 * k;
+      f.sprite.y = f.y - lift + (lift - 14) * k;
+      f.sprite.z = f.y - (f.sprite.y + f.sprite.height / 2);
+      f.shadow.x = f.sprite.x;
+      f.shadow.y = f.y - 2;
+      f.shadow.width = 52 + 40 * k;
+    };
     const me = figure(playerArt(), run.x, run.y);
     me.dir = run.x === SPAWN.x && run.y === SPAWN.y ? "up" : "down";
     const thinkers = PHILOSOPHERS.map((who) => ({ who, f: figure(who.id, who.x, who.y), goal: who.x + who.pace, wait: 2 }));
@@ -42594,9 +42781,27 @@ var Library = {
       const texts = [game.text(name, 324, 518, { size: 22, font: "serif-bold", color: "#f7d67a", z: 210 })];
       wrap(line, 68).forEach((row, i) => texts.push(game.text(row, 228, 576 + i * 32, { size: 23, font: "serif", align: "left", color: "#2a1c24", z: 210 })));
       texts.push(game.text(touching() ? "\u25BC Tap" : "\u25BC E / Space", 1056, 668, { size: 15, align: "right", color: "#8a6d4a", z: 210 }));
-      speech = { texts, then };
+      speech = { texts, then, choice: null };
       help.visible = false;
       game.sound.play("blip");
+    };
+    const offer = (name, line, yes) => {
+      say(name, line, yes);
+      speech.texts.pop().destroy();
+      const choice = {
+        at: 0,
+        draw: () => {
+          ui2.clear();
+          ui2.draw((ctx) => {
+            panel(ctx, 190, 520, 900, 170);
+            panel(ctx, 214, 492, 220, 52, "#33263f");
+            REMATCH.forEach((b, i) => panel(ctx, b.x, b.y, b.w, b.h, i === choice.at ? "#ffe08a" : "#fffaf0", i === choice.at ? "#c94b3a" : "#c99a4b"));
+          });
+        }
+      };
+      for (const b of REMATCH) speech.texts.push(game.text(b.label, b.x + b.w / 2, b.y + b.h / 2, { size: 18, font: "sans-bold", color: "#2a1c24", z: 210 }));
+      speech.choice = choice;
+      choice.draw();
     };
     function close() {
       speech?.texts.forEach((t) => t.destroy());
@@ -42607,12 +42812,11 @@ var Library = {
     let leaving = null;
     let spot = 0;
     let target = thinkers[0];
-    let nextBattleTalk = "";
     const challenge = (t) => {
       me.walking = t.f.walking = false;
       face(me, t.f.x - me.x, t.f.y - me.y);
-      face(t.f, me.x - t.f.x, me.y - t.f.y);
       const beaten = run.beaten.includes(t.who.id);
+      if (!beaten) face(t.f, me.x - t.f.x, me.y - t.f.y);
       const fight = () => {
         leaving = { t: 0, id: t.who.id };
         where.visible = goal.visible = help.visible = prompt.visible = bang.visible = false;
@@ -42624,18 +42828,26 @@ var Library = {
         target = t;
         game.sound.play("spot");
         say(t.who.name, t.who.greet, fight);
-      } else if (nextBattleTalk === t.who.id) {
-        nextBattleTalk = "";
-        fight();
-      } else {
-        nextBattleTalk = t.who.id;
-        say(t.who.name, t.who.beaten, null);
-      }
+      } else offer(t.who.name, t.who.rematch, fight);
     };
-    if (run.note) {
-      say(run.name, run.note, null);
-      run.note = "";
+    const felled = thinkers.find((t) => t.who.id === run.felled) ?? null;
+    const opening = run.opened;
+    run.felled = run.opened = null;
+    lib.gates.forEach((g, i) => setGate(g, unlocked(i) && i !== opening || i < STUDY && me.y < g.y ? 1 : 0));
+    const note = run.note;
+    run.note = "";
+    const arrive = () => {
+      if (note) say(run.name, note, null);
+    };
+    let fallen = felled ? 0 : 1;
+    let scene = opening === null ? null : 0;
+    const viewY = (y) => deterministicMath.min(WORLD_H - H / 2, deterministicMath.max(H / 2, y));
+    if (scene === null) arrive();
+    else {
+      game.rig.follow(null);
+      help.visible = false;
     }
+    const passed = (at, dt) => scene !== null && scene >= at && scene - dt < at;
     const resting = new Set(thinkers.filter((t) => deterministicMath.hypot(me.x - t.f.x, me.y - t.f.y) < LEAVE).map((t) => t.who.id));
     keepProgress();
     let due = 1;
@@ -42646,11 +42858,32 @@ var Library = {
       draw(me, 0);
       game.camera.snap(x, y - lift);
     };
-    run.look = () => ({ player: { x: deterministicMath.round(me.x), y: deterministicMath.round(me.y) }, thinkers: thinkers.map((t) => ({ id: t.who.id, x: deterministicMath.round(t.f.x), y: deterministicMath.round(t.f.y) })), speaking: !!speech, leaving: !!leaving });
+    run.look = () => ({ player: { x: deterministicMath.round(me.x), y: deterministicMath.round(me.y) }, thinkers: thinkers.map((t) => ({ id: t.who.id, x: deterministicMath.round(t.f.x), y: deterministicMath.round(t.f.y) })), speaking: !!speech, leaving: !!leaving, scene, gates: lib.gates.map((g) => g.solid ? "shut" : "open") });
     game.step("library", (dt) => {
       clock += dt;
       stirLibrary(lib, me.x, me.y, clock, dt);
       spot -= dt;
+      if (felled && fallen < 1 && (fallen = deterministicMath.min(1, fallen + dt / FALL)) === 1) game.sound.play("thud");
+      lib.gates.forEach((g, i) => {
+        const late = scene !== null && i === opening && scene < SCENE.light ? 1 : 0;
+        setCandles(g, GUARDS[i].filter((p) => run.beaten.includes(p.id)).length - late, clock);
+      });
+      if (scene !== null) {
+        scene += dt;
+        const g = lib.gates[opening];
+        const away = ease2((scene - SCENE.pan) / (SCENE.arrive - SCENE.pan)) - ease2((scene - SCENE.leave) / (SCENE.done - SCENE.leave));
+        const home = viewY(me.y - lift);
+        game.camera.snap(W / 2, home + (viewY(g.y) - home) * away);
+        if (passed(SCENE.light, dt)) game.sound.play("light");
+        if (passed(SCENE.swing, dt)) game.sound.play("gate");
+        if (scene >= SCENE.swing) setGate(g, ease2((scene - SCENE.swing) / (SCENE.open - SCENE.swing)));
+        if (scene >= SCENE.done) {
+          scene = null;
+          game.rig.follow(me.sprite);
+          help.visible = true;
+          arrive();
+        }
+      }
       if (leaving) {
         leaving.t += dt;
         const t = leaving.t;
@@ -42683,10 +42916,20 @@ var Library = {
         }
         return;
       }
+      const atDoor = deterministicMath.abs(me.x - ARCH_X) < 100 && me.y < BACK + 60;
+      if (scene === null && !speech && atDoor && me.y < BACK + 40 && deterministicMath.abs(me.x - ARCH_X) < 70 && graduated()) {
+        run.x = ARCH_X;
+        run.y = BACK + 90;
+        keepProgress();
+        stopHall();
+        game.sound.play("whoosh");
+        game.scenes.go("study");
+        return;
+      }
       const touch = touching();
       const steer = padAxis();
       const keys = game.controls.axis("move");
-      const axis2 = speech ? { x: 0, y: 0 } : steer.x || steer.y ? steer : keys;
+      const axis2 = speech || scene !== null ? { x: 0, y: 0 } : steer.x || steer.y ? steer : keys;
       const size = deterministicMath.hypot(axis2.x, axis2.y);
       const speed = game.input.keyDown("ShiftLeft") || game.input.keyDown("ShiftRight") ? RUN : WALK2;
       me.walking = size > 0.15;
@@ -42710,6 +42953,10 @@ var Library = {
           closest = d;
         }
         t.f.walking = false;
+        if (run.beaten.includes(t.who.id)) {
+          fell(t.f, t === felled ? ease2(fallen) : 1);
+          continue;
+        }
         if (speech || near === t) {
           if (near === t && !speech) face(t.f, me.x - t.f.x, me.y - t.f.y);
         } else if ((t.wait -= dt) <= 0) {
@@ -42740,7 +42987,25 @@ var Library = {
       }
       const tap = game.input.pointers.some((p) => p.pressed && !(touch && !speech && onPad(p)));
       const pressed = confirmed() || tap;
-      if (speech) {
+      if (scene !== null) {
+      } else if (speech?.choice) {
+        const c = speech.choice;
+        const over = (p) => REMATCH.findIndex((b) => p.x >= b.x && p.x <= b.x + b.w && p.y >= b.y && p.y <= b.y + b.h);
+        const tapped = game.input.pointers.map((p) => p.pressed ? over(p) : -1).find((i) => i >= 0) ?? -1;
+        const number = ["Digit1", "Digit2"].findIndex((k) => game.input.keyPressed(k));
+        const move2 = arrows();
+        if (move2.x || move2.y) {
+          c.at = 1 - c.at;
+          c.draw();
+          game.sound.play("move");
+        }
+        const picked = tapped >= 0 ? tapped : number >= 0 ? number : cancelled() ? 1 : confirmed() ? c.at : -1;
+        if (picked >= 0) {
+          const then = speech.then;
+          close();
+          if (picked === 0) then?.();
+        }
+      } else if (speech) {
         if (pressed) {
           const then = speech.then;
           close();
@@ -42754,22 +43019,160 @@ var Library = {
       bang.visible = spot > 0;
       bang.x = target.f.x;
       bang.y = target.f.y - 118 - deterministicMath.sin(deterministicMath.min(1, (0.7 - spot) * 5) * deterministicMath.PI) * 14;
-      prompt.text = near && !speech && !leaving ? `${touch ? "Tap to" : "E \xB7"} talk to ${near.who.name}` : "";
+      prompt.text = near && !speech && !leaving && scene === null ? `${touch ? "Tap to" : "E \xB7"} talk to ${near.who.name}` : "";
       if (touch && help.visible) help.visible = false;
       pad.clear();
-      if (touch && !speech) pad.draw((ctx) => drawPad(ctx, steer));
+      if (touch && !speech && scene === null) pad.draw((ctx) => drawPad(ctx, steer));
+      if (!near && atDoor && !graduated() && !speech && scene === null) {
+        prompt.text = "Sealed until every philosopher concedes";
+        prompt.x = ARCH_X;
+        prompt.y = BACK + 24;
+      }
       if (near) {
         prompt.x = near.f.x;
         prompt.y = near.f.y - 110;
       }
       const room2 = ROOMS.find((r) => me.x >= r.x && me.x < r.x + r.w && me.y >= r.y && me.y < r.y + r.h);
       if (room2 && where.text !== room2.name) where.text = room2.name;
-      const line = `Philosophers refuted: ${run.beaten.length} / ${PHILOSOPHERS.length}` + (run.beaten.length ? "" : "  \xB7  Walk north to travel forward in time");
+      const line = `Philosophers refuted: ${run.beaten.length} / ${PHILOSOPHERS.length}` + (graduated() ? "  \xB7  The door at the far end is open" : "") + (run.beaten.length ? "" : "  \xB7  Refute everyone in a room to open its gate");
       if (goal.text !== line) goal.text = line;
       solidViews.splice(0).forEach((v) => v.destroy());
       if (run.colliders) {
         solidViews = solids.map((s) => game.spawn({ id: "solid", layer: "fx", x: s.x + s.w / 2, y: s.y + s.h / 2, width: s.w, height: s.h, tint: "#ff3355", alpha: 0.45, z: 5e5 }));
         solidViews.push(game.spawn({ id: "feet", layer: "fx", x: me.x, y: me.y - BODY_H / 2, width: BODY_W, height: BODY_H, tint: "#55ffee", alpha: 0.7, z: 500001 }));
+      }
+    });
+  }
+};
+
+// game/scenes/Study.ts
+var PODIUM = { x: W / 2, y: 400 };
+var WALK3 = 250;
+var REACH = 130;
+var Study = {
+  name: "study",
+  enter() {
+    clearSolids();
+    addSolid(W / 2, 190, W, 190);
+    addSolid(PODIUM.x, PODIUM.y, 104, 40);
+    game.rig.follow(null);
+    game.rig.bounds(null);
+    game.camera.snap(W / 2, H / 2, 1);
+    game.spawn({ id: "study-room", texture: "study-room", layer: "floor", x: W / 2, y: H / 2 });
+    const halo = game.spawn({ id: "light", texture: "glow", layer: "fx", x: PODIUM.x, y: PODIUM.y - 110, width: 340, height: 340, tint: "#ffe2a8", alpha: 0.5, blend: "add", z: 2e5 });
+    game.spawn({ id: "podium", texture: "podium", layer: "world", x: PODIUM.x, y: PODIUM.y - 48, z: 0 });
+    const diploma = game.spawn({ id: "diploma", texture: "diploma", layer: "world", x: PODIUM.x, y: PODIUM.y - 104, z: 90 });
+    const stand = (texture, x, y, w) => {
+      const s = game.spawn({ id: texture, texture, layer: "world", x, y, frame: texture === "shelf" ? deterministicMath.floor(x / 100) % 6 : 0 });
+      s.y = y - s.height / 2;
+      addSolid(x, y, w, 34);
+    };
+    for (const x of [110, 246, 1034, 1170]) stand("shelf", x, 230, 128);
+    for (const x of [400, 880]) stand("candelabrum", x, 420, 30);
+    for (const x of [120, 1160]) stand("plant", x, 620, 44);
+    const lift = (FIG_H / 2 - FOOT_PAD) * PX;
+    const me = { x: W / 2, y: 650, dir: "up", flip: false, travel: 0, clock: 0 };
+    const sprite = game.spawn({ id: "me", texture: playerArt(), layer: "world", x: me.x, y: me.y - lift });
+    const words2 = { size: 17, font: "sans-bold", color: "#ffffff", stroke: { color: "#1c1420", width: 2 }, z: 300 };
+    const prompt = game.text("", PODIUM.x, PODIUM.y + 40, words2);
+    const help = game.text("Walk out of the bottom door to leave", W / 2, H - 14, words2);
+    const pad = game.graphics({ layer: "hud" });
+    pad.handle.z = 90;
+    const paper = game.graphics({ layer: "hud" });
+    paper.handle.z = 400;
+    let lines = [];
+    const shut = () => {
+      paper.clear();
+      lines.splice(0).forEach((t) => t.destroy());
+    };
+    const open = () => {
+      game.sound.play("win");
+      prompt.text = "";
+      help.visible = false;
+      pad.clear();
+      paper.draw((ctx) => {
+        ctx.fillStyle = "#140d18cc";
+        ctx.fillRect(0, 0, W, H);
+        panel(ctx, 190, 50, 900, 620);
+        ctx.strokeStyle = "#8c2f3b";
+        ctx.lineWidth = 4;
+        ctx.strokeRect(226, 86, 828, 548);
+        ctx.strokeRect(236, 96, 808, 528);
+        ctx.fillStyle = "#8c2f3b";
+        for (const s of [-1, 1]) {
+          ctx.beginPath();
+          ctx.moveTo(640, 540);
+          ctx.lineTo(640 + s * 44, 610);
+          ctx.lineTo(640 + s * 14, 604);
+          ctx.fill();
+        }
+        ctx.fillStyle = "#d9a441";
+        ctx.beginPath();
+        ctx.arc(640, 540, 38, 0, deterministicMath.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = "#f7d67a";
+        ctx.beginPath();
+        ctx.arc(640, 540, 26, 0, deterministicMath.PI * 2);
+        ctx.fill();
+      });
+      const line = (t, x, y, size, font = "serif") => lines.push(game.text(t, x, y, { size, font, color: "#2a1c24", z: 410 }));
+      line("THE ROYALE ACADEMY", W / 2, 138, 26, "serif-bold");
+      line("by the grudging consent of fifteen philosophers, confers upon", W / 2, 188, 20);
+      line(run.name, W / 2, 252, 52, "serif-bold");
+      line("the degree of", W / 2, 312, 20);
+      line("DOCTOR OF PHILOSOPHY", W / 2, 362, 44, "serif-bold");
+      line("for refuting every one of them, and living to be insufferable about it.", W / 2, 420, 20);
+      line("Socrates", 420, 532, 28, "serif-bold");
+      line("Chancellor, from the floor", 420, 566, 15);
+      line("Aristotle", 860, 532, 28, "serif-bold");
+      line("Registrar, under protest", 860, 566, 15);
+      line(touching() ? "Tap to close" : "E or Esc to close", W / 2, 696, 16, "sans-bold");
+      lines[lines.length - 1].color = "#f6efdc";
+    };
+    game.step("study", (dt) => {
+      me.clock += dt;
+      const touch = touching();
+      const press = game.input.pointers.find((p) => p.pressed && !(touch && !lines.length && onPad(p)));
+      diploma.y = PODIUM.y - 104 + deterministicMath.sin(me.clock * 2) * 3;
+      halo.alpha = 0.45 + deterministicMath.sin(me.clock * 3) * 0.08;
+      if (lines.length) {
+        if (press || confirmed() || cancelled()) shut();
+        return;
+      }
+      const steer = padAxis(), keys = game.controls.axis("move");
+      const axis2 = steer.x || steer.y ? steer : keys;
+      const size = deterministicMath.hypot(axis2.x, axis2.y);
+      const walking = size > 0.15;
+      if (walking) {
+        const move2 = WALK3 * dt / deterministicMath.max(1, size);
+        moveBody(me, axis2.x * move2, axis2.y * move2);
+        me.travel += move2;
+        if (deterministicMath.abs(axis2.x) > deterministicMath.abs(axis2.y)) {
+          me.dir = "side";
+          me.flip = axis2.x < 0;
+        } else {
+          me.dir = axis2.y < 0 ? "up" : "down";
+          me.flip = false;
+        }
+      }
+      sprite.x = me.x;
+      sprite.y = me.y - lift;
+      sprite.z = me.y - (sprite.y + sprite.height / 2);
+      sprite.setFrame(figureFrame(me.dir, walking, deterministicMath.floor(walking ? me.travel / 17 : me.clock * 1.6)));
+      sprite.sx = me.flip ? -1 : 1;
+      pad.clear();
+      if (touch) pad.draw((ctx) => drawPad(ctx, steer));
+      help.visible = !touch;
+      const near = deterministicMath.hypot(me.x - PODIUM.x, me.y - PODIUM.y) < REACH;
+      prompt.text = near ? `${touch ? "Tap" : "E \xB7"} read your diploma` : "";
+      const clicked = !!press && deterministicMath.abs(press.x - PODIUM.x) < 70 && press.y > PODIUM.y - 140 && press.y < PODIUM.y;
+      if (clicked || near && (confirmed() || !!press)) {
+        open();
+        return;
+      }
+      if (me.y > H - 34 && deterministicMath.abs(me.x - W / 2) < 70) {
+        game.sound.play("whoosh");
+        game.scenes.go("library");
       }
     });
   }
@@ -42934,6 +43337,8 @@ function defineSounds() {
     sip: { notes: [330, 392, 494], duration: 0.3, type: "triangle", volume: 0.35 },
     win: { notes: [523, 523, 523, 659, 784, 659, 784, 1047], duration: 1.4, type: "square", volume: 0.28 },
     lose: { notes: [392, 330, 262, 196], duration: 1.1, type: "triangle", volume: 0.4 },
+    light: { notes: [659, 988], duration: 0.35, type: "triangle", volume: 0.35 },
+    gate: { type: "noise", duration: 1.3, filter: { type: "lowpass", freq: 420, freqEnd: 110 }, volume: 0.5 },
     hall: [{ type: "triangle", tempo: 66, notes: "A3 E4 C4 E4 G3 E4 B3 E4 F3 C4 A3 C4 E3 B3 G#3 B3", volume: 0.12 }],
     duel: [
       { type: "square", tempo: 150, notes: "A4 - C5 A4 E5 - D5 C5 G4 - B4 G4 D5 - C5 B4 F4 - A4 F4 C5 - B4 A4 E4 G#4 B4 E5 D5 B4 G#4 E4", volume: 0.09 },
@@ -42948,6 +43353,7 @@ defineSounds();
 game.scenes.register(Title);
 game.scenes.register(Library);
 game.scenes.register(Battle);
+game.scenes.register(Study);
 await game.assets.load([
   { kind: "image", key: "portrait-student", url: "portraits/student.webp" },
   { kind: "image", key: "portrait-student-girl", url: "portraits/student-girl.webp" },
