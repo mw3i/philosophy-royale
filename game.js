@@ -2233,7 +2233,7 @@ var KernelRoster = class {
   *inRect(x, y, w, h) {
     this.rebuildHash();
     const c = this.cell;
-    const seen = /* @__PURE__ */ new Set();
+    const seen2 = /* @__PURE__ */ new Set();
     for (const [qx, qy] of this.images(x + w / 2, y + h / 2, w / 2, h / 2)) {
       const rx = qx - w / 2, ry2 = qy - h / 2;
       const x0 = deterministicMath.floor(rx / c), x1 = deterministicMath.floor((rx + w) / c), y0 = deterministicMath.floor(ry2 / c), y1 = deterministicMath.floor((ry2 + h) / c);
@@ -2241,12 +2241,12 @@ var KernelRoster = class {
         const bucket = this.hash.get(cellKey(cx, cy));
         if (!bucket) continue;
         for (const hh of bucket) {
-          if (seen.has(hh)) continue;
+          if (seen2.has(hh)) continue;
           const s = hh.slotOrNeg1();
           if (s < 0 || this.flags[s] & F_FROZEN) continue;
           const hw = this.width[s] * deterministicMath.abs(this.sx[s]) * 0.5, hh2 = this.height[s] * deterministicMath.abs(this.sy[s]) * 0.5;
           if (this.x[s] + hw >= rx && this.x[s] - hw <= rx + w && this.y[s] + hh2 >= ry2 && this.y[s] - hh2 <= ry2 + h) {
-            seen.add(hh);
+            seen2.add(hh);
             yield hh;
           }
         }
@@ -4869,10 +4869,10 @@ var KernelAssets = class {
       return url === it.url ? it : { ...it, url };
     });
     const retries = opts.retries ?? 2, retryDelay = opts.retryDelay ?? 0.5, concurrency = deterministicMath.max(1, opts.concurrency ?? 6);
-    const seen = /* @__PURE__ */ new Set();
+    const seen2 = /* @__PURE__ */ new Set();
     for (const it of items) {
-      if (seen.has(it.key)) throw new Error(`assets.load: key "${it.key}" listed twice`);
-      seen.add(it.key);
+      if (seen2.has(it.key)) throw new Error(`assets.load: key "${it.key}" listed twice`);
+      seen2.add(it.key);
     }
     const total = items.length, failed = [], inFlight = [];
     let loaded = 0, finished = false, aborted = false, next = 0;
@@ -8473,11 +8473,11 @@ function installWebGl2(k, deferRegistration = false) {
   const uploadRects = (src, rects) => {
     uploadCanvas ??= new OffscreenCanvas(1, 1);
     const ctx = uploadCanvas.getContext("2d");
-    const seen = /* @__PURE__ */ new Set();
+    const seen2 = /* @__PURE__ */ new Set();
     for (const r of rects) {
       const key = `${r.x}:${r.y}:${r.w}:${r.h}`;
-      if (seen.has(key)) continue;
-      seen.add(key);
+      if (seen2.has(key)) continue;
+      seen2.add(key);
       if (uploadCanvas.width !== r.w) uploadCanvas.width = r.w;
       if (uploadCanvas.height !== r.h) uploadCanvas.height = r.h;
       ctx.clearRect(0, 0, r.w, r.h);
@@ -9474,12 +9474,12 @@ function follow(opts = {}) {
     attach(k) {
       const cam = k.camera;
       let targets = [];
-      let seen = null;
+      let seen2 = null;
       const rig = {
         follow(h) {
           const next = h === null ? [] : Array.isArray(h) ? [...h] : [h];
           targets = next;
-          seen = null;
+          seen2 = null;
           k.own(() => {
             if (targets === next) targets = [];
           });
@@ -9519,8 +9519,8 @@ function follow(opts = {}) {
           maxY = deterministicMath.max(maxY, oy);
         }
         const cx = a.x + (minX + maxX) / 2, cy = a.y + (minY + maxY) / 2;
-        const mx = seen && seen.n === live.length ? dX(cx, seen.x) : 0, my = seen && seen.n === live.length ? dY(cy, seen.y) : 0;
-        seen = { x: cx, y: cy, n: live.length };
+        const mx = seen2 && seen2.n === live.length ? dX(cx, seen2.x) : 0, my = seen2 && seen2.n === live.length ? dY(cy, seen2.y) : 0;
+        seen2 = { x: cx, y: cy, n: live.length };
         const jumped = rig.snapDistance > 0 && deterministicMath.hypot(mx, my) > rig.snapDistance;
         const lead = jumped || dt <= 0 ? 0 : rig.lookAhead / dt;
         const gx = cx + rig.offset.x + mx * lead, gy = cy + rig.offset.y + my * lead;
@@ -11057,13 +11057,13 @@ __export(font_face_transfer_runtime_exports, {
 function snapshotSerializedFontFace(font, fonts) {
   const registered = getRegisteredFontData(font);
   const rasters = [];
-  const seen = /* @__PURE__ */ new Set();
+  const seen2 = /* @__PURE__ */ new Set();
   const resourceIdentities = /* @__PURE__ */ new Set();
   for (const variant of fonts) {
     const fontResources = immutableFontResources(variant);
     const rasterKey2 = fontResources.raster.rasterKey;
-    if (seen.has(rasterKey2)) continue;
-    seen.add(rasterKey2);
+    if (seen2.has(rasterKey2)) continue;
+    seen2.add(rasterKey2);
     const source = registered.rasterSources.get(rasterKey2);
     for (const identity of source.resourceIdentities) resourceIdentities.add(identity);
     const resources = Object.freeze(
@@ -12263,9 +12263,9 @@ function validationError(code, message, cause) {
 }
 function hasValidationIssue(error, code) {
   let current = error;
-  const seen = /* @__PURE__ */ new Set();
-  while (isNonArrayObject2(current) && !seen.has(current)) {
-    seen.add(current);
+  const seen2 = /* @__PURE__ */ new Set();
+  while (isNonArrayObject2(current) && !seen2.has(current)) {
+    seen2.add(current);
     if (Array.isArray(current.issues) && current.issues.some((issue) => isNonArrayObject2(issue) && issue.code === code)) {
       return true;
     }
@@ -13030,15 +13030,15 @@ var init_loader = __esm({
           }
           return { reference, raster };
         }).filter(({ raster }) => !excluded.has(raster));
-        const seen = /* @__PURE__ */ new Set();
+        const seen2 = /* @__PURE__ */ new Set();
         for (const { raster } of selected) {
-          if (seen.has(raster.id)) {
+          if (seen2.has(raster.id)) {
             throw new TypographyFontError(
               "FONT_FACE_FORMAT_AMBIGUOUS",
               `font advertises more than one ${JSON.stringify(raster.kind)} variant; declare the exact format contract`
             );
           }
-          seen.add(raster.id);
+          seen2.add(raster.id);
         }
         return Promise.all(selected.map(({ reference, raster }) => this.#loadReference(reference, raster)));
       }
@@ -17460,7 +17460,7 @@ var techniqueSchemaBrand = Symbol("glyph.technique-schema");
 var techniqueSchemaInstances = /* @__PURE__ */ new WeakSet();
 function defineCodecBuffers(buffers) {
   if (!isNonArrayObject4(buffers)) throw new TypeError("codec buffers need a declaration object");
-  const seen = /* @__PURE__ */ new Set();
+  const seen2 = /* @__PURE__ */ new Set();
   const owned = /* @__PURE__ */ Object.create(null);
   for (const [name, buffer] of Object.entries(buffers)) {
     if (name.length === 0) throw new TypeError("codec buffer names must not be empty");
@@ -17479,8 +17479,8 @@ function defineCodecBuffers(buffers) {
     if (!Number.isSafeInteger(id2) || id2 <= 0 || id2 > 65535) {
       throw new RangeError(`codec buffer "${name}" needs a nonzero u16 id`);
     }
-    if (seen.has(id2)) throw new TypeError(`codec buffer "${name}" reuses id ${id2}`);
-    seen.add(id2);
+    if (seen2.has(id2)) throw new TypeError(`codec buffer "${name}" reuses id ${id2}`);
+    seen2.add(id2);
     if (scalar !== "f32" && scalar !== "u32") {
       throw new TypeError(`codec buffer "${name}" needs an f32 or u32 scalar kind`);
     }
@@ -21491,10 +21491,10 @@ function equalTextPropertyObjects(previous, next, previousToNext, nextToPrevious
     return equalTextPropertyObjects(previousValue, nextValue, previousToNext, nextToPrevious);
   });
 }
-function deepFreeze2(value, seen = /* @__PURE__ */ new WeakSet()) {
-  if (typeof value !== "object" || value === null || seen.has(value)) return value;
-  seen.add(value);
-  for (const key of Reflect.ownKeys(value)) deepFreeze2(Reflect.get(value, key), seen);
+function deepFreeze2(value, seen2 = /* @__PURE__ */ new WeakSet()) {
+  if (typeof value !== "object" || value === null || seen2.has(value)) return value;
+  seen2.add(value);
+  for (const key of Reflect.ownKeys(value)) deepFreeze2(Reflect.get(value, key), seen2);
   return Object.freeze(value);
 }
 var MAX_U325 = 4294967295;
@@ -24100,13 +24100,13 @@ var PlanTransport = class {
     const byteLength = checkedProduct5(stableIds.length, Uint32Array.BYTES_PER_ELEMENT, "glyph copy stable ids");
     const encoded = new Uint8Array(byteLength);
     const view = new DataView(encoded.buffer);
-    const seen = /* @__PURE__ */ new Set();
+    const seen2 = /* @__PURE__ */ new Set();
     for (let index = 0; index < stableIds.length; index += 1) {
       const stableId = stableIds[index];
       if (stableId === void 0) throw new RangeError(`glyph stable id ${index} is missing`);
       const validated = uint32Handle(stableId, `glyph stable id ${index}`);
-      if (seen.has(validated)) throw new RangeError(`glyph stable id ${index} duplicates ${validated}`);
-      seen.add(validated);
+      if (seen2.has(validated)) throw new RangeError(`glyph stable id ${index} duplicates ${validated}`);
+      seen2.add(validated);
       view.setUint32(index * Uint32Array.BYTES_PER_ELEMENT, validated, true);
     }
     this.#invalidate();
@@ -33172,11 +33172,11 @@ function ui() {
          * picture shows as it is.
          */
         placeIconBack(st, x, y, size, visible) {
-          const name = this._icon, engine = isEngineIcon(name), seen = (c) => rgba(c) >>> 24 !== 0;
+          const name = this._icon, engine = isEngineIcon(name), seen2 = (c) => rgba(c) >>> 24 !== 0;
           const want = engine ? [
-            st.textDepth > 0 && seen(st.textDepthColor) ? { grow: st.textStroke, color: st.textDepthColor, dx: 0, dy: st.textDepth } : null,
-            st.textStroke > 0 && seen(st.textStrokeColor) ? { grow: st.textStroke, color: st.textStrokeColor, dx: 0, dy: 0 } : null,
-            (st.textShadowX || st.textShadowY) && seen(st.textShadowColor) ? { grow: 0, color: st.textShadowColor, dx: st.textShadowX, dy: st.textShadowY } : null
+            st.textDepth > 0 && seen2(st.textDepthColor) ? { grow: st.textStroke, color: st.textDepthColor, dx: 0, dy: st.textDepth } : null,
+            st.textStroke > 0 && seen2(st.textStrokeColor) ? { grow: st.textStroke, color: st.textStrokeColor, dx: 0, dy: 0 } : null,
+            (st.textShadowX || st.textShadowY) && seen2(st.textShadowColor) ? { grow: 0, color: st.textShadowColor, dx: st.textShadowX, dy: st.textShadowY } : null
           ] : [null, null, null];
           const full = size * (64 + ICON_PAD * 2) / 64, z = this.iconPart.z;
           want.forEach((w, i) => {
@@ -37934,14 +37934,14 @@ function collision() {
         return { x: flip * dx / d * p, y: flip * dy / d * p };
       };
       let continuous = false;
-      const seen = /* @__PURE__ */ new WeakMap();
-      const wasAt = (h) => seen.get(h) ?? { x: h.prev.x, y: h.prev.y };
+      const seen2 = /* @__PURE__ */ new WeakMap();
+      const wasAt = (h) => seen2.get(h) ?? { x: h.prev.x, y: h.prev.y };
       const mark = (h) => {
-        const s = seen.get(h);
+        const s = seen2.get(h);
         if (s) {
           s.x = h.x;
           s.y = h.y;
-        } else seen.set(h, { x: h.x, y: h.y });
+        } else seen2.set(h, { x: h.x, y: h.y });
       };
       const probe = (h, x, y) => {
         const p = { x, y, prev: h.prev, width: h.width, height: h.height, sx: h.sx, sy: h.sy };
@@ -41908,6 +41908,41 @@ var arrows = () => ({
   y: Number(hit(["ArrowDown", "KeyS"])) - Number(hit(["ArrowUp", "KeyW"]))
 });
 
+// game/touch.ts
+var PAD = { x: W - 150, y: H - 150, r: 108, grab: 140, dead: 24 };
+var ARM = 68;
+var seen = false;
+function touching() {
+  if (!seen) seen = game.input.pointers.some((p) => p.isTouch && (p.down || p.pressed || p.released));
+  return seen;
+}
+var fromPad = (x, y) => deterministicMath.hypot(x - PAD.x, y - PAD.y);
+var onPad = (p) => fromPad(p.startX, p.startY) <= PAD.grab;
+function padAxis() {
+  const p = game.input.pointers.find((p2) => p2.down && p2.isTouch && onPad(p2));
+  if (!p || fromPad(p.x, p.y) < PAD.dead) return { x: 0, y: 0 };
+  const a = deterministicMath.round(deterministicMath.atan2(p.y - PAD.y, p.x - PAD.x) / (deterministicMath.PI / 4)) * (deterministicMath.PI / 4);
+  return { x: deterministicMath.round(deterministicMath.cos(a)), y: deterministicMath.round(deterministicMath.sin(a)) };
+}
+function drawPad(ctx, axis2) {
+  const { x, y, r } = PAD, half = ARM / 2;
+  ctx.fillStyle = "#140d1855";
+  ctx.fillRect(x - half, y - r, ARM, r * 2);
+  ctx.fillRect(x - r, y - half, r - half, ARM);
+  ctx.fillRect(x + half, y - half, r - half, ARM);
+  for (const [dx, dy] of [[0, -1], [1, 0], [0, 1], [-1, 0]]) {
+    const held = dx && axis2.x === dx || dy && axis2.y === dy;
+    const tip = { x: x + dx * (r - 16), y: y + dy * (r - 16) };
+    const base = { x: x + dx * (r - 40), y: y + dy * (r - 40) };
+    ctx.fillStyle = held ? "#ffe08aee" : "#f6efdcaa";
+    ctx.beginPath();
+    ctx.moveTo(tip.x, tip.y);
+    ctx.lineTo(base.x - dy * 18, base.y + dx * 18);
+    ctx.lineTo(base.x + dy * 18, base.y - dx * 18);
+    ctx.fill();
+  }
+}
+
 // game/scenes/Battle.ts
 var COMPOSURE = 100;
 var CONVICTION = 100;
@@ -42125,13 +42160,13 @@ var Battle = {
       if (line.big) {
         const cx = ANSWERS.x + ANSWERS.w / 2;
         rowTexts = rows.map((_, i) => write("", ANSWERS.x + 44, ANSWERS.y + 70 + (i - (rows.length - 1) / 2) * 40 + 16, { size: 28, font: "serif" }));
-        write("\u25BC E / Space", cx, ANSWERS.y + ANSWERS.h - 26, { size: 15, align: "center", color: "#8a6d4a" });
+        write(touching() ? "\u25BC Tap" : "\u25BC E / Space", cx, ANSWERS.y + ANSWERS.h - 26, { size: 15, align: "center", color: "#8a6d4a" });
         return;
       }
       const b = bubble();
       if (line.who) write(line.who, b.x + 156, b.y - 2, { size: 20, font: "serif-bold", color: "#f7d67a", align: "center" });
       rowTexts = rows.map((_, i) => write("", b.x + 26, b.y + 40 + i * ROW, { size: 23, font: "serif" }));
-      if (s.mode === "talk") write("\u25BC E / Space", b.x + b.w - 24, b.y + b.h - 22, { size: 14, align: "right", color: "#8a6d4a" });
+      if (s.mode === "talk") write(touching() ? "\u25BC Tap" : "\u25BC E / Space", b.x + b.w - 24, b.y + b.h - 22, { size: 14, align: "right", color: "#8a6d4a" });
       if (s.mode !== "choose") return;
       buttons = replies.map((r, i) => ({ ...BOXES[i], ...REPLY, pick: () => answer(r) }));
       replies.forEach((r, i) => {
@@ -42522,6 +42557,8 @@ var Library = {
     const where = game.text("", 24, 24, { size: 22, font: "serif-bold", align: "left", baseline: "top", color: "#f6efdc", shadow: { color: "#000000cc", x: 2, y: 2 }, z: 200 });
     const goal = game.text("", W - 24, 24, { size: 17, align: "right", baseline: "top", color: "#f6efdc", shadow: { color: "#000000cc", x: 2, y: 2 }, z: 200 });
     const help = game.text("WASD / arrows move \xB7 Shift run \xB7 E or Space talk", W / 2, H - 22, { size: 17, color: "#f6efdc", shadow: { color: "#000000cc", x: 2, y: 2 }, z: 200 });
+    const pad = game.graphics({ layer: "hud" });
+    pad.handle.z = 90;
     let speech = null;
     const say = (name, line, then) => {
       close();
@@ -42531,7 +42568,7 @@ var Library = {
       });
       const texts = [game.text(name, 324, 518, { size: 22, font: "serif-bold", color: "#f7d67a", z: 210 })];
       wrap(line, 68).forEach((row, i) => texts.push(game.text(row, 228, 576 + i * 32, { size: 23, font: "serif", align: "left", color: "#2a1c24", z: 210 })));
-      texts.push(game.text("\u25BC E / Space", 1056, 668, { size: 15, align: "right", color: "#8a6d4a", z: 210 }));
+      texts.push(game.text(touching() ? "\u25BC Tap" : "\u25BC E / Space", 1056, 668, { size: 15, align: "right", color: "#8a6d4a", z: 210 }));
       speech = { texts, then };
       help.visible = false;
       game.sound.play("blip");
@@ -42592,6 +42629,7 @@ var Library = {
       if (leaving) {
         leaving.t += dt;
         const t = leaving.t;
+        pad.clear();
         ui2.clear();
         ui2.draw((ctx) => {
           if (t < FLASH) {
@@ -42620,7 +42658,10 @@ var Library = {
         }
         return;
       }
-      const axis2 = speech ? { x: 0, y: 0 } : game.controls.axis("move");
+      const touch = touching();
+      const steer = padAxis();
+      const keys = game.controls.axis("move");
+      const axis2 = speech ? { x: 0, y: 0 } : steer.x || steer.y ? steer : keys;
       const size = deterministicMath.hypot(axis2.x, axis2.y);
       const speed = game.input.keyDown("ShiftLeft") || game.input.keyDown("ShiftRight") ? RUN : WALK2;
       me.walking = size > 0.15;
@@ -42672,7 +42713,8 @@ var Library = {
           keepProgress();
         }
       }
-      const pressed = confirmed() || !!game.input.pointer?.pressed;
+      const tap = game.input.pointers.some((p) => p.pressed && !(touch && !speech && onPad(p)));
+      const pressed = confirmed() || tap;
       if (speech) {
         if (pressed) {
           const then = speech.then;
@@ -42687,7 +42729,10 @@ var Library = {
       bang.visible = spot > 0;
       bang.x = target.f.x;
       bang.y = target.f.y - 118 - deterministicMath.sin(deterministicMath.min(1, (0.7 - spot) * 5) * deterministicMath.PI) * 14;
-      prompt.text = near && !speech && !leaving ? `E \xB7 talk to ${near.who.name}` : "";
+      prompt.text = near && !speech && !leaving ? `${touch ? "Tap to" : "E \xB7"} talk to ${near.who.name}` : "";
+      if (touch && help.visible) help.visible = false;
+      pad.clear();
+      if (touch && !speech) pad.draw((ctx) => drawPad(ctx, steer));
       if (near) {
         prompt.x = near.f.x;
         prompt.y = near.f.y - 110;
@@ -42733,10 +42778,11 @@ var Title = {
     let name = run.name;
     let fresh = true;
     let clock = 0;
+    let hint = null;
     const show3 = (next) => {
       mode = next;
       texts.splice(0).forEach((t) => t.destroy());
-      typed = null;
+      typed = hint = null;
       words2("PHILOSOPHY ROYALE", W / 2, 170, { size: 72, font: "serif-bold", ...big });
       words2("Created by Hersh Sangani and Matt Wetzel", W - 24, H - 26, { size: 18, font: "sans-bold", align: "right", ...big });
       if (mode === "saved") {
@@ -42752,7 +42798,7 @@ var Title = {
         words2("Your name", W / 2, 340, { size: 24, font: "serif-bold", ...big });
         typed = words2("", W / 2, BOX.y + BOX.h / 2, { size: 30, font: "sans-bold" });
         middle(START, "START");
-        words2("Type to change it \xB7 Enter to start", W / 2, 604, { size: 18, font: "sans-bold", ...big });
+        hint = words2("Type to change it \xB7 Enter to start", W / 2, 604, { size: 18, font: "sans-bold", ...big });
       }
     };
     show3(mode);
@@ -42765,6 +42811,7 @@ var Title = {
     run.look = () => ({ name, title: mode });
     game.step("title", (dt) => {
       clock += dt;
+      if (touching() && hint) hint.text = "Tap START to begin";
       const p = game.input.pointer;
       const on = (a) => !!p && inside(a, p.x, p.y);
       const clicked = (a) => !!p?.pressed && on(a);
