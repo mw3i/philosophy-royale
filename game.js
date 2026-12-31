@@ -41993,32 +41993,45 @@ function addMuteButton() {
   const draw = () => {
     g.clear();
     g.draw((ctx) => {
-      const { x, y, size } = BUTTON;
-      panel(ctx, x, y, size, size);
-      ctx.fillStyle = ctx.strokeStyle = "#2a1c24";
-      ctx.fillRect(x + 9, y + 15, 6, 10);
-      ctx.beginPath();
-      ctx.moveTo(x + 14, y + 15);
-      ctx.lineTo(x + 22, y + 9);
-      ctx.lineTo(x + 22, y + 31);
-      ctx.lineTo(x + 14, y + 25);
-      ctx.fill();
-      ctx.lineWidth = 3;
-      ctx.beginPath();
-      if (off) {
-        ctx.strokeStyle = "#c94b3a";
-        ctx.moveTo(x + 25, y + 15);
-        ctx.lineTo(x + 34, y + 25);
-        ctx.moveTo(x + 34, y + 15);
-        ctx.lineTo(x + 25, y + 25);
-        ctx.stroke();
-      } else {
-        for (const r of [5, 10]) {
+      const { x, y } = BUTTON;
+      const speaker = () => {
+        ctx.beginPath();
+        ctx.moveTo(x + 3, y + 15);
+        ctx.lineTo(x + 9, y + 15);
+        ctx.lineTo(x + 18, y + 7);
+        ctx.lineTo(x + 18, y + 33);
+        ctx.lineTo(x + 9, y + 25);
+        ctx.lineTo(x + 3, y + 25);
+        ctx.closePath();
+      };
+      const marks = (width, color2) => {
+        ctx.lineWidth = width;
+        ctx.strokeStyle = color2;
+        if (off) {
           ctx.beginPath();
-          ctx.arc(x + 23, y + 20, r, -0.8, 0.8);
+          ctx.moveTo(x + 23, y + 14);
+          ctx.lineTo(x + 35, y + 26);
+          ctx.moveTo(x + 35, y + 14);
+          ctx.lineTo(x + 23, y + 26);
           ctx.stroke();
+        } else {
+          for (const r of [6, 12, 18]) {
+            ctx.beginPath();
+            ctx.arc(x + 20, y + 20, r, -0.8, 0.8);
+            ctx.stroke();
+          }
         }
-      }
+      };
+      ctx.lineJoin = ctx.lineCap = "round";
+      speaker();
+      ctx.lineWidth = 5;
+      ctx.strokeStyle = "#000000";
+      ctx.stroke();
+      marks(6, "#000000");
+      speaker();
+      ctx.fillStyle = "#ffffff";
+      ctx.fill();
+      marks(2.5, "#ffffff");
     });
   };
   draw();
