@@ -1,1 +1,31 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Philosophy Royale</title><style>html,body,#game{margin:0;width:100%;height:100%;overflow:hidden;background:#101820}#game{display:flex}canvas{display:block;flex:none;margin:auto}</style></head><body><div id="game"></div><script type="module" src="./game.js"></script></body></html>
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Philosophy Royale</title><style>html,body,#game{margin:0;width:100%;height:100%;overflow:hidden;background:#101820}#game{display:flex}canvas{display:block;flex:none;margin:auto}</style></head><body><div id="game"></div><script type="module" src="./game.js"></script><script data-goatcounter="https://matw.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+// Milestones for the visitor counter, read from the game's saved progress. Each is sent once per browser.
+(() => {
+    const SAVE = 'philosopher-limbo-claude:progress', SENT = 'philosophy-royale:counted';
+    const rooms = [
+        ['ancients', ['socrates', 'plato', 'aristotle', 'confucius']],
+        ['early-moderns', ['descartes', 'locke', 'hume', 'kant']],
+        ['nineteenth-century', ['kierkegaard', 'mill', 'marx', 'nietzsche']],
+        ['twentieth-century', ['wittgenstein', 'heidegger', 'sartre']],
+    ];
+    setInterval(() => {
+        try {
+            const save = JSON.parse(localStorage.getItem(SAVE));
+            const count = window.goatcounter && window.goatcounter.count;
+            if (!save || !count) return;
+            const beaten = save.beaten || [];
+            const done = rooms.filter(([, ids]) => ids.every(id => beaten.includes(id))).map(([name]) => 'cleared-' + name);
+            const reached = ['started', ...(beaten.length ? ['first-win'] : []), ...done, ...(done.length === rooms.length ? ['graduated'] : [])];
+            const sent = JSON.parse(localStorage.getItem(SENT)) || [];
+            for (const name of reached) {
+                if (sent.includes(name)) continue;
+                count({ path: name, title: name, event: true });
+                sent.push(name);
+                localStorage.setItem(SENT, JSON.stringify(sent));
+            }
+        } catch {}
+    }, 3000);
+})();
+</script>
+</body></html>
