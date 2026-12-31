@@ -41989,6 +41989,7 @@ function restoreSound() {
 function addMuteButton() {
   const g = game.graphics({ layer: "hud" });
   g.handle.z = 500;
+  g.handle.alpha = 0.8;
   let off = game.save.read(KEY, false) === true;
   const draw = () => {
     g.clear();
