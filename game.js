@@ -41944,6 +41944,94 @@ function paintArt() {
   paintPortraits();
 }
 
+// game/ui/kit.ts
+var W = 1280;
+var H = 720;
+function panel(ctx, x, y, w, h, fill = "#f6efdc", edge = "#c99a4b") {
+  const box2 = (inset, color2) => {
+    ctx.fillStyle = color2;
+    ctx.fillRect(x + inset + 4, y + inset, w - inset * 2 - 8, h - inset * 2);
+    ctx.fillRect(x + inset, y + inset + 4, w - inset * 2, h - inset * 2 - 8);
+  };
+  box2(0, "#1c1420");
+  box2(4, edge);
+  box2(10, "#1c1420");
+  box2(13, fill);
+}
+function wrap(line, chars) {
+  const rows = [];
+  let row = "";
+  for (const word of line.split(" ")) {
+    if (row && row.length + 1 + word.length > chars) {
+      rows.push(row);
+      row = word;
+    } else row = row ? `${row} ${word}` : word;
+  }
+  if (row) rows.push(row);
+  return rows;
+}
+var hit = (codes) => codes.some((c) => game.input.keyPressed(c));
+var confirmed = () => hit(["Enter", "Space", "KeyE", "KeyJ", "KeyZ"]);
+var cancelled = () => hit(["Escape", "Backspace", "KeyX"]);
+var arrows = () => ({
+  x: Number(hit(["ArrowRight", "KeyD"])) - Number(hit(["ArrowLeft", "KeyA"])),
+  y: Number(hit(["ArrowDown", "KeyS"])) - Number(hit(["ArrowUp", "KeyW"]))
+});
+
+// game/mute.ts
+var BUTTON = { x: W - 46, y: H - 46, size: 40 };
+var REACH = 4;
+var KEY = "muted";
+var onMute = (p) => p.x >= BUTTON.x - REACH && p.y >= BUTTON.y - REACH;
+function restoreSound() {
+  if (game.save.read(KEY, false) === true) game.commands.mute();
+}
+function addMuteButton() {
+  const g = game.graphics({ layer: "hud" });
+  g.handle.z = 500;
+  let off = game.save.read(KEY, false) === true;
+  const draw = () => {
+    g.clear();
+    g.draw((ctx) => {
+      const { x, y, size } = BUTTON;
+      panel(ctx, x, y, size, size);
+      ctx.fillStyle = ctx.strokeStyle = "#2a1c24";
+      ctx.fillRect(x + 9, y + 15, 6, 10);
+      ctx.beginPath();
+      ctx.moveTo(x + 14, y + 15);
+      ctx.lineTo(x + 22, y + 9);
+      ctx.lineTo(x + 22, y + 31);
+      ctx.lineTo(x + 14, y + 25);
+      ctx.fill();
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      if (off) {
+        ctx.strokeStyle = "#c94b3a";
+        ctx.moveTo(x + 25, y + 15);
+        ctx.lineTo(x + 34, y + 25);
+        ctx.moveTo(x + 34, y + 15);
+        ctx.lineTo(x + 25, y + 25);
+        ctx.stroke();
+      } else {
+        for (const r of [5, 10]) {
+          ctx.beginPath();
+          ctx.arc(x + 23, y + 20, r, -0.8, 0.8);
+          ctx.stroke();
+        }
+      }
+    });
+  };
+  draw();
+  game.step("mute", () => {
+    if (!game.input.pointers.some((p) => p.pressed && onMute(p))) return;
+    off = !off;
+    if (off) game.commands.mute();
+    else game.commands.unmute();
+    game.save.write(KEY, off);
+    draw();
+  });
+}
+
 // game/run.ts
 var DEFAULT_NAME = "Grad Student";
 var NAME_MAX = 16;
@@ -41997,40 +42085,6 @@ function startOver() {
   run.x = SPAWN.x;
   run.y = SPAWN.y;
 }
-
-// game/ui/kit.ts
-var W = 1280;
-var H = 720;
-function panel(ctx, x, y, w, h, fill = "#f6efdc", edge = "#c99a4b") {
-  const box2 = (inset, color2) => {
-    ctx.fillStyle = color2;
-    ctx.fillRect(x + inset + 4, y + inset, w - inset * 2 - 8, h - inset * 2);
-    ctx.fillRect(x + inset, y + inset + 4, w - inset * 2, h - inset * 2 - 8);
-  };
-  box2(0, "#1c1420");
-  box2(4, edge);
-  box2(10, "#1c1420");
-  box2(13, fill);
-}
-function wrap(line, chars) {
-  const rows = [];
-  let row = "";
-  for (const word of line.split(" ")) {
-    if (row && row.length + 1 + word.length > chars) {
-      rows.push(row);
-      row = word;
-    } else row = row ? `${row} ${word}` : word;
-  }
-  if (row) rows.push(row);
-  return rows;
-}
-var hit = (codes) => codes.some((c) => game.input.keyPressed(c));
-var confirmed = () => hit(["Enter", "Space", "KeyE", "KeyJ", "KeyZ"]);
-var cancelled = () => hit(["Escape", "Backspace", "KeyX"]);
-var arrows = () => ({
-  x: Number(hit(["ArrowRight", "KeyD"])) - Number(hit(["ArrowLeft", "KeyA"])),
-  y: Number(hit(["ArrowDown", "KeyS"])) - Number(hit(["ArrowUp", "KeyW"]))
-});
 
 // game/touch.ts
 var PAD = { x: W - 150, y: H - 150, r: 108, grab: 140, dead: 24 };
@@ -42097,8 +42151,8 @@ var BUBBLE = { x: 390, w: 420, h: 260, middle: 318 };
 var BUBBLE_CHARS = 32;
 var ROW = 32;
 var FLEE = { x: 24, y: 20, w: 120, h: 44 };
-var ANSWERS = { x: 404, y: 514, w: 852, h: 196 };
-var REPLY = { w: 421, h: 94 };
+var ANSWERS = { x: 398, y: 514, w: 830, h: 196 };
+var REPLY = { w: 411, h: 94 };
 var REPLY_CHARS = 36;
 var BOXES = [0, 1, 2, 3].map((i) => ({
   x: ANSWERS.x + i % 2 * (ANSWERS.w - REPLY.w),
@@ -42107,6 +42161,7 @@ var BOXES = [0, 1, 2, 3].map((i) => ({
 var Battle = {
   name: "battle",
   enter() {
+    addMuteButton();
     const foe = PHILOSOPHERS.find((p) => p.id === run.foe) ?? PHILOSOPHERS[0];
     const s = {
       mode: "intro",
@@ -42397,7 +42452,7 @@ var Battle = {
         render();
       }
       const pointer2 = game.input.pointer;
-      const press = !!pointer2?.pressed;
+      const press = !!pointer2?.pressed && !onMute(pointer2);
       if (s.mode !== "intro" && line) {
         const total = rows.join("").length;
         const before = deterministicMath.floor(typed);
@@ -42705,6 +42760,7 @@ var ease2 = (k) => {
 var Library = {
   name: "library",
   enter() {
+    addMuteButton();
     clearSolids();
     const lib = buildLibrary();
     const lift = (FIG_H / 2 - FOOT_PAD) * PX;
@@ -42985,7 +43041,7 @@ var Library = {
           keepProgress();
         }
       }
-      const tap = game.input.pointers.some((p) => p.pressed && !(touch && !speech && onPad(p)));
+      const tap = game.input.pointers.some((p) => p.pressed && !onMute(p) && !(touch && !speech && onPad(p)));
       const pressed = confirmed() || tap;
       if (scene !== null) {
       } else if (speech?.choice) {
@@ -43048,10 +43104,11 @@ var Library = {
 // game/scenes/Study.ts
 var PODIUM = { x: W / 2, y: 400 };
 var WALK3 = 250;
-var REACH = 130;
+var REACH2 = 130;
 var Study = {
   name: "study",
   enter() {
+    addMuteButton();
     clearSolids();
     addSolid(W / 2, 190, W, 190);
     addSolid(PODIUM.x, PODIUM.y, 104, 40);
@@ -43132,7 +43189,7 @@ var Study = {
     game.step("study", (dt) => {
       me.clock += dt;
       const touch = touching();
-      const press = game.input.pointers.find((p) => p.pressed && !(touch && !lines.length && onPad(p)));
+      const press = game.input.pointers.find((p) => p.pressed && !onMute(p) && !(touch && !lines.length && onPad(p)));
       diploma.y = PODIUM.y - 104 + deterministicMath.sin(me.clock * 2) * 3;
       halo.alpha = 0.45 + deterministicMath.sin(me.clock * 3) * 0.08;
       if (lines.length) {
@@ -43163,7 +43220,7 @@ var Study = {
       pad.clear();
       if (touch) pad.draw((ctx) => drawPad(ctx, steer));
       help.visible = !touch;
-      const near = deterministicMath.hypot(me.x - PODIUM.x, me.y - PODIUM.y) < REACH;
+      const near = deterministicMath.hypot(me.x - PODIUM.x, me.y - PODIUM.y) < REACH2;
       prompt.text = near ? `${touch ? "Tap" : "E \xB7"} read your diploma` : "";
       const clicked = !!press && deterministicMath.abs(press.x - PODIUM.x) < 70 && press.y > PODIUM.y - 140 && press.y < PODIUM.y;
       if (clicked || near && (confirmed() || !!press)) {
@@ -43191,6 +43248,7 @@ var inside = (a, x, y) => x >= a.x && x <= a.x + a.w && y >= a.y && y <= a.y + a
 var Title = {
   name: "title",
   enter() {
+    addMuteButton();
     game.background.picture("arena", "stretch");
     const ui2 = game.graphics({ layer: "hud" });
     ui2.handle.z = 100;
@@ -43215,7 +43273,7 @@ var Title = {
       typed = hint = null;
       figures.splice(0).forEach((f) => f.destroy());
       words2("PHILOSOPHY ROYALE", W / 2, 170, { size: 72, font: "serif-bold", ...big });
-      words2("Created by Hersh Sangani and Matt Wetzel", W - 24, H - 26, { size: 18, font: "sans-bold", align: "right", ...big });
+      words2("Created by Hersh Sangani and Matt Wetzel", W - 62, H - 26, { size: 18, font: "sans-bold", align: "right", ...big });
       if (mode === "saved") {
         middle(CONTINUE, `Continue as ${run.name}`);
         middle(NEW, "Start new game", 26);
@@ -43360,6 +43418,7 @@ await game.assets.load([
   ...PORTRAIT_IDS.map((id2) => ({ kind: "image", key: `portrait-${id2}`, url: `portraits/${id2}.webp` }))
 ]);
 await game.start();
+restoreSound();
 run.saved = loadProgress();
 game.scenes.go("title");
 /*!
